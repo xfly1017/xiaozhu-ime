@@ -1,0 +1,223 @@
+# 专注输入法 — 主输入方案（原创）
+#
+# ⚠️ 原创 schema，不基于 rime-prelude / rime-ice / 朙月拼音。
+#    许可证：本文件为专注输入法自有版权，可闭源商业分发。
+#
+# 词典来源：scripts/convert-aosp-dict.py 从 AOSP PinyinIME 词频表
+#           确定性转换而来（Apache-2.0），见同目录 ../dictionary/LICENSE。
+
+schema:
+  schema_id: focus
+  name: 专注输入法
+  # ⚠️ 改这个数字 = 让已经装过的机器**重新编译**方案与词典。
+  #    librime 的 SchemaUpdate 会用 ConfigFileUpdate 比对 "schema/version"
+  #    （lever/deployment_tasks.cc:343），不一致就重跑本方案的部署任务。
+  #    1.2：词典 ü → v（修「lv 打不出绿/率」），必须触发重建。
+  #    1.3：补顿号 / 省略号 / ￥，`-` `=` 归还给字符（翻页改 when: has_menu）。
+  # 1.4: 导入 Android 端相同的 general_pinyin 通用补充词库。
+  # 1.5: 导入由 shared_words.tsv 生成的两端共享增补词条。
+  # 1.6: 拼音首字母及 zh/ch/sh 简写，供电脑端验证手机的简拼体验。
+  version: 1.6
+  author:
+    - 专注输入法
+  description: |
+    专注输入法 Windows 版自有输入方案。
+    基于 librime 引擎，方案配置为本项目原创，不依赖任何 LGPL 预设。
+
+engine:
+  processors:
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    # ⚠️ 只用 script_translator（拼音的正确翻译器），**不要加 table_translator**。
+    #
+    #    带 " ☯ " 的候选全部来自 table_translator，且只有它会产生：
+    #      · SentenceTranslation::PrepareSentence()  sentence_->set_comment(kUnitySymbol)
+    #        （table_translator.cc:478，整句合成候选必带）
+    #      · TableTranslation::Peek()  is_constructed(e) ? kUnitySymbol : e->comment
+    #        （table_translator.cc:69/78，用户词典里被短语编码器写过前缀的构造词）
+    #    kUnitySymbol 全仓只出现在 table_translator.cc，script_translator 根本不引用。
+    #    所以「彻底关掉 ☯」最干净的做法不是调开关，是把这条路整个去掉。
+    #    table_translator 本来也不是拼音用的（它按表码查，拼音会走歪）。
+    - script_translator
+    # ⚠️ 不要加 fallback_translator —— librime 1.17.0 **没有**这个组件：
+    #    src/rime/gear/gears_module.cc:68-78 的注册列表里只有
+    #    echo/punct/table/script/r10n/reverse_lookup/schema_list/switch/history，
+    #    全文搜 fallback_translator 零命中。
+    #    写了会在引擎装配时报ERROR：
+    #      engine.cc:312] error creating translator: 'fallback_translator'
+    #    该错误是**非致命**的（continue 跳过），script_translator 仍能工作，
+    #    所以此前 probe 能出候选但错误被日志级别掩盖了。
+    #    注意区分：fallback_**segmentor** 是存在的（gears_module.cc:65），
+    #    两者名字相近但不是一回事。
+  filters:
+    # ⚠️ 暂不启用 simplifier：它需要 OpenCC 的 t2s.json 转换表，
+    #   而本项目尚未部署 OpenCC 数据（opencc_data）。缺表会导致
+    #   schema 编译失败，进而让整个 workspace update 失败。
+    #   繁简转换留待 G5 引入 OpenCC 数据后再开。
+    - uniquifier
+
+# --- 拼写 -------------------------------------------------------------------
+#
+# ⚠️ ü 一律写成 v（lv = lü）。理由见 scripts/convert-aosp-dict.py 的说明：
+#    librime prism 的音节索引 alphabet 是 a-z，ü 进不了索引；
+#    而且真实键盘上打不出 ü。luna_pinyin 也是这么做的。
+speller:
+  # 显式给出 alphabet（含 v），不依赖从词典反推。
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+  # 音节分隔符：允许 "xi'an" 这种手动切音。
+  delimiter: " '"
+  algebra:
+    # 与手机端 PinyinDictionary 的单音节首字母及 zh/ch/sh 缩写规则对齐。
+    - abbrev/^([a-z]).+$/$1/
+    - abbrev/^([zcs]h).+$/$1/
+    # 用 v 打 j/q/x/y + ü：jv → 居、qv → 去、xv → 需、yv → 鱼。
+    # AOSP 词典里它们写作 ju/qu/xu/yu，这里派生一份 v 拼法。
+    - derive/^([jqxy])u$/$1v/
+    # lüe / nüe：词典写作 lue / nue（略/虐），补一份 ve 拼法（lve/nve）。
+    - derive/^([nl])ue$/$1ve/
+
+# --- 切音 -------------------------------------------------------------------
+segmentation:
+  tag: focus
+  abc_segmentor:
+    comment_type: buffer
+    max_candidates: 5
+  fallback_segmentor:
+    noise: /^[a-zA-ZüÜ]*$/
+
+# --- 转换 -------------------------------------------------------------------
+# ⚠️ dictionary 的位置有两种读法，必须同时满足：
+#
+#   1) 运行期  src/rime/dict/dictionary.cc:430
+#        config->GetString(ticket.name_space + "/dictionary", &dict_name)
+#      engine.cc 用 `Ticket(this)` 构造 translator → name_space 是**空字符串**
+#      → 运行时要求顶层 `dictionary:`（否则报 translator/dictionary not specified）
+#
+#   2) 部署期  src/rime/lever/deployment_tasks.cc:350
+#        config->GetString("translator/dictionary", &dict_name)
+#      这是**固定键** translator/dictionary，与 ticket 无关
+#      → 部署期要求 translator: 段下的 dictionary（否则词典**根本不编译**，
+#        .table.bin/.prism.bin 不生成，候选必然为空）
+#
+#   结论：两处都写。只写一处会出现「schema 编译成功但词典没编译」的隐蔽失败。
+dictionary: focus_aosp
+
+# ⚠️ 下面所有开关必须写在 translator: 段里。
+#
+#    engine.cc:354 构造翻译器用的命名空间是 "translator"：
+#      CreateComponentsFromList<Translator>(this, config, "engine/translators",
+#                                          "translator", translators_);
+#    翻译器读配置一律是 name_space + "/xxx"，写在顶层会被静默忽略。
+#
+#    历史教训：这些开关曾经写在顶层 → enable_sentence 一直是默认值 true，
+#    于是整句合成器把「中过」这类拼出来的串混进候选，还带 ☯ 注释，
+#    表现为「第一个候选不是我要的」。
+translator:
+  dictionary: focus_aosp
+  # 关掉整句合成（用户 2026-10-26 决定）。
+  # 本项目没有语言模型（全盘无 *.gram），整句只能按词条权重硬拼，质量不稳定。
+  # 注：这是 table_translator 的开关；即使该翻译器已移除，保留此项作为
+  #     「将来有人把它加回来」时的兜底。
+  enable_sentence: false
+  # 关掉短语编码器：它会往用户词典里写带前缀标记的"构造词"，即 ☯ 的另一条来源。
+  enable_encoder: false
+  # 允许未打完就补全（zhongg → 中国）。
+  enable_completion: true
+  # 记住用户选过的词，越用越顺。
+  enable_user_dict: true
+  enable_charset_filter: false
+  max_phrase_length: 12
+  max_phrase_gram: 4
+  # 组合串显示时把 v 还原成 ü：打 "lv" 界面上显示 "lü"（和微软/搜狗一致）。
+  # 只影响**显示**，不影响输入码 —— 用户按的永远是 v。
+  preedit_format:
+    - xform/([nljqxy])v/$1ü/
+
+# 标点转换：本地自定义，不依赖 rime-prelude 的 punctuation.yaml
+#
+# ⚠️ 方向必须是「按键 → 输出」。librime 的查表是
+#    PunctConfig::GetPunctDefinition(key) → config->GetMap("punctuator/half_shape")->Get(按下的键)
+#    （third_party/librime/src/rime/gear/punctuator.cc:30,52）
+#    早期版本写成了「中文标点 → 半角键」，键永远不可能被按出来，
+#    于是标点在中文模式下全部原样透传成 , . ? —— 这是「打不出中文标点」的根因。
+#
+# half_shape 指的是「键盘是半角形态」时按这些键输出什么（即中文标点）。
+# 全角形态（full_shape）本项目不启用。
+punctuator:
+  # ⚠️ 不要写 `import_preset: none` —— librime 会把它当成
+  #    "include 一个名为 none 的节"，报：
+  #      failed to include section none:key_binder
+  #    不写该字段即为不 import（librime 默认行为）。
+  half_shape:
+    ',': '，'
+    '.': '。'
+    '?': '？'
+    '!': '！'
+    ':': '：'
+    ';': '；'
+    '(': '（'
+    ')': '）'
+    '[': '【'
+    ']': '】'
+    '<': '《'
+    '>': '》'
+    # 成对切换：librime 的 pair 语义是「第一次出左、紧接着再按出右」，
+    # 靠 PunctTranslator::TranslatePairedPunct 生成两条候选 +
+    # Punctuator::PairPunct 交替选中（punctuator.cc:219,414）。
+    '"': { pair: ['“', '”'] }
+    "'": { pair: ['‘', '’'] }
+    # 顿号：和微信 / 搜狗 / 微软一致，挂在反斜杠键上（回车键上方）。
+    # 2026-10-26 用户实测确认微信输入法此键输出「、」。
+    '\': '、'
+    # Shift+4：微信输入法出全角「￥」，不是半角 $（实测确认）。
+    '$': '￥'
+    # 破折号只能挂在 Shift 后的下划线上：'-' 已归还给字符（见下方 key_binder）。
+    '_': '——'
+    # 省略号：Shift+6。punctuator 的映射键可以是任意单键，值可以是多字符，
+    # 所以「一个键出两个省略号字符」不需要自定义 processor（此前注释判断有误）。
+    '^': '……'
+    # `-` `=` 没候选窗时必须出原字符（有候选时由 key_binder 抢先翻页，
+    # 这里写「原样输出」不会影响翻页）。显式写出来的好处是探针能直接验证。
+    '-': '-'
+    '=': '='
+
+# --- 按键绑定 ---------------------------------------------------------------
+# 全部在此显式定义，不 import rime-prelude 的 key_bindings.yaml。
+# 与 src/tsf/FocusKeyMap.h 保持一致（该文件是行为的单一事实源）。
+key_binder:
+  # 同 punctuator：不写 import_preset 即默认不 import。
+  #
+  # 翻页：`-`/`=` **只在候选窗出现时**翻页，否则输出原字符（对齐微信输入法）。
+  # ⚠️ 必须带 `when: has_menu`。不带的话 librime 在任何状态下都当成翻页，
+  #    没候选时 `-` 就永远打不出来 —— 这是 2026-10-26 之前的行为。
+  # ⚠️ 逗号原本被绑成「有候选时上一页」——那会让「你好，」必须
+  #    先空格上屏再打逗号，且候选一弹出就永远打不出逗号。已移除（用户决定保留）。
+  # ⚠️ 方括号原本绑成翻页，但 punctuator 现在要用它们输出【】，
+  #    同一个键不能既翻页又打标点，故移除翻页绑定。
+  bindings:
+    - { when: has_menu, accept: minus, send: Page_Down }
+    - { when: has_menu, accept: equal, send: Page_Up }
+    - { accept: Escape, when: composing, send: Escape }
+
+# --- 菜单 -------------------------------------------------------------------
+menu:
+  alternative_select_keys: "1234567"
+  page_size: 7
+
+# --- 提示 -------------------------------------------------------------------
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [中文, 英文]

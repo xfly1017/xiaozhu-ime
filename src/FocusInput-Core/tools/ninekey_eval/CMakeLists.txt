@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(NineKeyEvaluation LANGUAGES CXX)
+set(FOCUS_CORE_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+add_subdirectory("${CMAKE_CURRENT_LIST_DIR}/../.." core)
+add_executable(legacy_ninekey_probe legacy_probe.cpp)
+target_link_libraries(legacy_ninekey_probe PRIVATE focus_input_core)

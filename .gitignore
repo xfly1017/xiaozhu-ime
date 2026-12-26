@@ -1,0 +1,13 @@
+.env*
+*.jks
+*.keystore
+local.properties
+build*/
+.gradle/
+*.log
+*.db
+*.userdb/
+*.apk
+*.exe
+*.dll
+*.so

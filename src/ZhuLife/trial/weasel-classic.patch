@@ -1,0 +1,284 @@
+diff --git a/WeaselTSF/CandidateList.cpp b/WeaselTSF/CandidateList.cpp
+index 7c1e850..4f65498 100644
+--- a/WeaselTSF/CandidateList.cpp
++++ b/WeaselTSF/CandidateList.cpp
+@@ -11,6 +11,8 @@ using namespace weasel;
+ CCandidateList::CCandidateList(com_ptr<WeaselTSF> pTextService)
+     : _ui(make_unique<UI>()), _tsf(pTextService), _pbShow(TRUE) {
+   _cRef = 1;
++  classic.pick=[this](size_t i){ _tsf->HandleUICallback(&i,nullptr,nullptr,nullptr); };
++  classic.settings=[this](){ _tsf->m_client.TrayCommand(40008); };
+ }
+ 
+ CCandidateList::~CCandidateList() {}
+@@ -74,6 +76,10 @@ STDMETHODIMP CCandidateList::GetGUID(GUID* pguid) {
+ }
+ 
+ STDMETHODIMP CCandidateList::Show(BOOL showCandidateWindow) {
++  if (classic.active) {
++    classic.window.Show(showCandidateWindow != FALSE);
++    return S_OK;
++  }
+   if (showCandidateWindow)
+     _ui->Show();
+   else
+@@ -82,7 +88,7 @@ STDMETHODIMP CCandidateList::Show(BOOL showCandidateWindow) {
+ }
+ 
+ STDMETHODIMP CCandidateList::IsShown(BOOL* pIsShow) {
+-  *pIsShow = _ui->IsShown();
++  *pIsShow = classic.active ? classic.window.visible() : _ui->IsShown();
+   return S_OK;
+ }
+ 
+@@ -208,6 +214,15 @@ void CCandidateList::UpdateUI(const Context& ctx, const Status& status) {
+   /// In UWP, candidate window will only be shown
+   /// if it is owned by active view window
+   //_UpdateOwner();
++  if (_pbShow && status.composing && status.schema_id==L"rime_ice" &&
++      !ctx.cinfo.empty() && (classic.window.alive() || classic.Create(g_hInst,_GetActiveWnd()))) {
++    if (_ui->IsShown()) _ui->Hide();
++    _ui->ctx()=ctx;
++    classic.Update(_tsf->m_client,ctx);
++    Show(TRUE);
++    return;
++  }
++  if (classic.active) classic.Reset();
+   _ui->Update(ctx, status);
+   if (_pbShow == FALSE)
+     _UpdateUIElement();
+@@ -223,6 +238,8 @@ void CCandidateList::UpdateStyle(const UIStyle& sty) {
+ }
+ 
+ void CCandidateList::UpdateInputPosition(RECT const& rc) {
++  classic.caret=rc;
++  if (classic.active) classic.Position();
+   _ui->UpdateInputPosition(rc);
+ }
+ 
+@@ -329,6 +346,8 @@ com_ptr<ITfContext> CCandidateList::GetContextDocument() {
+ }
+ 
+ void CCandidateList::_DisposeUIWindow() {
++  classic.Reset();
++  classic.window.Destroy();
+   if (_ui == nullptr) {
+     return;
+   }
+@@ -337,6 +356,8 @@ void CCandidateList::_DisposeUIWindow() {
+ }
+ 
+ void CCandidateList::_DisposeUIWindowAll() {
++  classic.Reset();
++  classic.window.Destroy();
+   if (_ui == nullptr) {
+     return;
+   }
+diff --git a/WeaselTSF/CandidateList.h b/WeaselTSF/CandidateList.h
+index 648732c..58ed9bd 100644
+--- a/WeaselTSF/CandidateList.h
++++ b/WeaselTSF/CandidateList.h
+@@ -1,6 +1,7 @@
+ #pragma once
+ #include <WeaselUI.h>
+ #include "ctffunc.h"
++#include "ClassicCandidates.h"
+ 
+ class WeaselTSF;
+ 
+@@ -64,6 +65,7 @@ class CCandidateList : public ITfIntegratableCandidateListUIElement,
+   }
+ 
+   weasel::UIStyle& style();
++  ClassicCandidates classic;
+ 
+  private:
+   // void _UpdateOwner();
+diff --git a/WeaselTSF/KeyEventSink.cpp b/WeaselTSF/KeyEventSink.cpp
+index c885ddd..0140a8a 100644
+--- a/WeaselTSF/KeyEventSink.cpp
++++ b/WeaselTSF/KeyEventSink.cpp
+@@ -8,6 +8,15 @@ static weasel::KeyEvent prevKeyEvent;
+ static BOOL prevfEaten = FALSE;
+ static int keyCountToSimulate = 0;
+ 
++bool WeaselTSF::_ClassicKey(WPARAM key, LPARAM flags) {
++  if (!_cand || !_cand->classic.active || !_status.composing ||
++      (key!=VK_PRIOR && key!=VK_DOWN && key!=VK_UP && key!=VK_SPACE && (key<'1'||key>'9')) ||
++      (_isToOpenClose && !_IsKeyboardOpen()) || _IsKeyboardDisabled() ||
++      ((GetKeyState(VK_CONTROL)|GetKeyState(VK_MENU)|GetKeyState(VK_SHIFT)) & 0x8000))
++    return false;
++  return _cand->classic.Key(UINT(key), (flags & 0x80000000)!=0, (flags & 0x40000000)!=0);
++}
++
+ void WeaselTSF::_ProcessKeyEvent(WPARAM wParam, LPARAM lParam, BOOL* pfEaten) {
+   // when _IsKeyboardDisabled don't eat the key,
+   // when keyboard closable and keyboard closed, don't eat the key
+@@ -92,8 +101,11 @@ STDAPI WeaselTSF::OnTestKeyDown(ITfContext* pContext,
+     *pfEaten = TRUE;
+     return S_OK;
+   }
+-  _ProcessKeyEvent(wParam, lParam, pfEaten);
+-  _UpdateComposition(pContext);
++  if (_ClassicKey(wParam,lParam)) *pfEaten=TRUE;
++  else {
++    _ProcessKeyEvent(wParam, lParam, pfEaten);
++    _UpdateComposition(pContext);
++  }
+   if (*pfEaten)
+     _fTestKeyDownPending = TRUE;
+   return S_OK;
+@@ -107,6 +119,8 @@ STDAPI WeaselTSF::OnKeyDown(ITfContext* pContext,
+   if (_fTestKeyDownPending) {
+     _fTestKeyDownPending = FALSE;
+     *pfEaten = TRUE;
++  } else if (_ClassicKey(wParam,lParam)) {
++    *pfEaten=TRUE;
+   } else {
+     _ProcessKeyEvent(wParam, lParam, pfEaten);
+     _UpdateComposition(pContext);
+@@ -123,6 +137,11 @@ STDAPI WeaselTSF::OnTestKeyUp(ITfContext* pContext,
+     *pfEaten = TRUE;
+     return S_OK;
+   }
++  if (_ClassicKey(wParam,lParam)) {
++    *pfEaten=TRUE;
++    _fTestKeyUpPending=TRUE;
++    return S_OK;
++  }
+   _ProcessKeyEvent(wParam, lParam, pfEaten);
+   _UpdateComposition(pContext);
+   if (*pfEaten)
+@@ -138,6 +157,8 @@ STDAPI WeaselTSF::OnKeyUp(ITfContext* pContext,
+   if (_fTestKeyUpPending) {
+     _fTestKeyUpPending = FALSE;
+     *pfEaten = TRUE;
++  } else if (_ClassicKey(wParam,lParam)) {
++    *pfEaten=TRUE;
+   } else {
+     _ProcessKeyEvent(wParam, lParam, pfEaten);
+     if (!_async_edit)
+diff --git a/WeaselTSF/WeaselTSF.h b/WeaselTSF/WeaselTSF.h
+index 696d3cc..8e5c57e 100644
+--- a/WeaselTSF/WeaselTSF.h
++++ b/WeaselTSF/WeaselTSF.h
+@@ -19,6 +19,7 @@ class WeaselTSF : public ITfTextInputProcessorEx,
+                   public ITfEditSession,
+                   public ITfDisplayAttributeProvider {
+  public:
++  friend class CCandidateList;
+   WeaselTSF();
+   ~WeaselTSF();
+ 
+@@ -170,6 +171,7 @@ class WeaselTSF : public ITfTextInputProcessorEx,
+   BOOL _InitKeyEventSink();
+   void _UninitKeyEventSink();
+   void _ProcessKeyEvent(WPARAM wParam, LPARAM lParam, BOOL* pfEaten);
++  bool _ClassicKey(WPARAM key, LPARAM flags);
+ 
+   BOOL _InitPreservedKey();
+   void _UninitPreservedKey();
+diff --git a/WeaselTSF/WeaselTSF.vcxproj b/WeaselTSF/WeaselTSF.vcxproj
+index 3257ea6..643c7b1 100644
+--- a/WeaselTSF/WeaselTSF.vcxproj
++++ b/WeaselTSF/WeaselTSF.vcxproj
+@@ -425,6 +425,9 @@
+   </ItemDefinitionGroup>
+   <ItemGroup>
+     <ClCompile Include="CandidateList.cpp" />
++    <ClCompile Include="$(SolutionDir)..\..\FocusInput-Windows\src\ui\CandidateWindow.cpp" />
++    <ClCompile Include="$(SolutionDir)..\..\FocusInput-Windows\src\ui\CandidateListViewModel.cpp" />
++    <ClCompile Include="$(SolutionDir)..\..\FocusInput-Windows\src\common\Logger.cpp" />
+     <ClCompile Include="Compartment.cpp" />
+     <ClCompile Include="Composition.cpp" />
+     <ClCompile Include="DisplayAttribute.cpp" />
+diff --git a/WeaselTSF/ClassicCandidates.h b/WeaselTSF/ClassicCandidates.h
+new file mode 100644
+--- /dev/null
++++ b/WeaselTSF/ClassicCandidates.h
+@@ -0,0 +1,85 @@
++#pragma once
++#include "ui/CandidateWindow.h"
++#include <ResponseParser.h>
++
++// The deployed server returns five items by default and provides the
++// contiguous lookahead via Prior. Keep row navigation entirely local.
++class ClassicCandidates : public focus::ICandidateWindowSink {
++ public:
++  focus::CandidateListViewModel model;
++  focus::CandidateWindow window;
++  RECT caret{};
++  bool active = false;
++  std::function<void(size_t)> pick;
++  std::function<void()> settings;
++
++  bool Create(HINSTANCE module, HWND parent) {
++    window.SetSink(this);
++    return window.alive() || window.Create(module, parent);
++  }
++  void Position() {
++    window.PositionAtCaret(caret, focus::WindowPlacement::kAuto);
++  }
++  void OnCandidatePicked(uint32_t i) override { if (pick) pick(i); }
++  void OnPageRequested(bool next) override { window.MoveRow(next ? 1 : -1); }
++  void OnSettingsRequested() override { if (settings) settings(); }
++  bool Key(UINT key, bool release, bool repeat) {
++    if (!active || !window.visible()) return false;
++    if (key==VK_PRIOR || key==VK_DOWN || key==VK_UP) {
++      if (!release && !(key==VK_PRIOR && repeat)) {
++        if (key==VK_PRIOR && window.expanded()) {
++          while (window.active_row()) window.MoveRow(-1);
++          if (window.expanded()) { window.Show(false); window.SetViewModel(&model); }
++        } else window.MoveRow(key==VK_UP ? -1 : 1);
++        Position();
++      }
++      return true;
++    }
++    if (key>='1' && key<='9') {
++      if (!release) window.PickByDisplayIndex(key-'0');
++      return true;
++    }
++    if (key==VK_SPACE && window.highlighted()!=0) {
++      if (!release) OnCandidatePicked(window.highlighted());
++      return true;
++    }
++    return false;
++  }
++  void Reset() {
++    active = false;
++    window.Show(false);
++    model.Clear();
++  }
++  void Update(weasel::Client& client, const weasel::Context& ctx) {
++    weasel::Context extra;
++    auto info = &ctx.cinfo;
++    if (info->candies.size()==5 && !info->is_last_page &&
++        client.ProcessKeyEvent(weasel::KeyEvent(ibus::Prior,0))) {
++      weasel::Config config;
++      weasel::Status status;
++      std::wstring commit;
++      weasel::ResponseParser parser(&commit,&extra,&status,&config);
++      if (client.GetResponseData(std::ref(parser)) && commit.empty() &&
++          extra.cinfo.currentPage==info->currentPage && extra.cinfo.candies.size()>5)
++        info=&extra.cinfo;
++    }
++    focus::EngineSnapshot snap;
++    snap.composition=ctx.preedit.str.empty()? L" " : ctx.preedit.str;
++    snap.page_index=info->currentPage;
++    snap.page_size=5;
++    snap.is_last_page=info->is_last_page;
++    for (auto& item : info->candies) {
++      focus::CandidateViewItem v;
++      v.text=item.str;
++      v.page_index=static_cast<uint32_t>(snap.candidates.size());
++      v.global_index=snap.page_index*5+v.page_index;
++      snap.candidates.push_back(std::move(v));
++    }
++    const auto previous=window.highlighted();
++    model.UpdateFromSnapshot(snap);
++    if (previous<model.size()) model.SetHighlighted(previous);
++    window.SetViewModel(&model,false);
++    active=true;
++    Position();
++  }
++};

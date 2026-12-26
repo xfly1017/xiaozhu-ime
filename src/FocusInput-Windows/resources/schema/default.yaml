@@ -1,0 +1,24 @@
+# 专注输入法 Windows 版 — 默认配置
+#
+# ⚠️ 本文件为专注输入法**原创**，不 import 任何 rime-prelude 预设。
+#    原因见 docs/LICENSE_AUDIT.md 风险 R1：rime-prelude 是 LGPL-3.0，
+#    而它是所有 Rime 教程的默认配置来源，抄顺手就会污染闭源产品。
+#
+# 所有配置项在此显式定义，不依赖 __include 或 import_preset。
+# scripts/check-schema-license.mjs 会在构建期强制检查这一点。
+#
+# librime 目录约定：本文件必须位于 shared_data_dir 根下
+# （即 <app_dir>/default.yaml），词典同样放在该根下。
+
+app_name: 专注输入法
+app_version: 0.3.0
+log_dir: log
+
+# 输入方案列表
+# ⚠️ 每项的 schema 必须对应 shared_data_dir 下的 <name>.schema.yaml。
+#   曾因列出第二条「英文」变体但无 focus.en.schema.yaml 导致 deploy 整体失败
+#   （librime 会因任一 schema 缺失而中止整个工作区更新）。
+#   中英文切换用 schema 内的 switches/ascii_mode，不靠多个 schema。
+schema_list:
+  - schema: focus
+    title: 专注输入法

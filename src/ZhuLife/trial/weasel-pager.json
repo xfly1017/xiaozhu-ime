@@ -1,0 +1,10 @@
+{
+  "old": {
+    "weasel.dll": "72f64ddb10df07abd6c74c7f57d623125f5a4a83935c313295a120942e11f1ce",
+    "weaselx64.dll": "02035868574acbd841b2346f6eed8ec3cb0cf896cc15cce5d784dad4f08b61e7"
+  },
+  "new": {
+    "weasel.dll": "8baf759921ea6eb5778570180f9652eb0b095874bec5a3e7620928e0606380bf",
+    "weaselx64.dll": "33d9d4642ec9ef9da5f6e2fa2d0693b0b318db6a422fd725689120430e02bb38"
+  }
+}

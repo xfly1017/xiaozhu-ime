@@ -1,0 +1,18 @@
+[
+  {"pinyin":"womenganggangdaojia","expected":["我们刚刚到家"]},
+  {"pinyin":"qingdengwoliangfenzhong","expected":["请等我两分钟"]},
+  {"pinyin":"zhejianshiqinghenzhongyao","expected":["这件事情很重要"]},
+  {"pinyin":"wobuzhidaogaizenmeban","expected":["我不知道该怎么办"]},
+  {"pinyin":"mingtianjianmiantanzhegeshi","expected":["明天见面谈这个事"]},
+  {"pinyin":"jintianwanshangchishenme","expected":["今天晚上吃什么"]},
+  {"pinyin":"zhegewenjianzenmedakai","expected":["这个文件怎么打开"]},
+  {"pinyin":"qingbadianhuahaomafageiwo","expected":["请把电话号码发给我"]},
+  {"pinyin":"woxianzaizailushang","expected":["我现在在路上"]},
+  {"pinyin":"nihuishenmeshihouguolai","expected":["你会什么时候过来"]},
+  {"pinyin":"womenxuyaozaixiangyixiang","expected":["我们需要再想一想"]},
+  {"pinyin":"qingbangwoguanmen","expected":["请帮我关门"]},
+  {"pinyin":"zhegejiageyoudiangui","expected":["这个价格有点贵"]},
+  {"pinyin":"woyijingzhunbeihaole","expected":["我已经准备好了"]},
+  {"pinyin":"qingwenfujinyoumeiyouchaoshi","expected":["请问附近有没有超市"]},
+  {"pinyin":"zheyangzuohuibuhuigenghao","expected":["这样做会不会更好"]}
+]

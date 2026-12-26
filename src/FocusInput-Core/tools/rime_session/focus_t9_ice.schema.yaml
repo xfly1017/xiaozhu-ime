@@ -1,0 +1,23 @@
+# 雾凇九键规则，去掉官方库里没有的 t9_processor。
+# 数字到拼音的对应仍用雾凇原文件里的 speller 规则。
+# encoding: utf-8
+
+__include: t9.schema.yaml:/
+
+schema:
+  schema_id: focus_t9_ice
+  name: 专注雾凇九键
+  version: "2026.12.08"
+  description: |
+    供隔离探针使用。音节撤销仍可能不完整，因为 t9_processor 未接入。
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor

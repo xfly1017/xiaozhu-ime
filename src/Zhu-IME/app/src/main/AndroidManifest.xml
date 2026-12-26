@@ -1,0 +1,42 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <application android:name="co.heyin.xiaozhu.ImeApplication"
+        android:label="专注输入法" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name="co.heyin.xiaozhu.ImeHomeActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="focusime" android:host="pair" />
+            </intent-filter>
+        </activity>
+        <activity android:name="co.heyin.xiaozhu.ImeBackupActivity" android:exported="false" />
+        <activity android:name="co.heyin.xiaozhu.MatureLearningActivity" android:exported="false" />
+        <activity android:name="co.heyin.xiaozhu.ImeTransferActivity" android:exported="false" />
+        <activity android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            android:screenOrientation="portrait" tools:replace="android:screenOrientation" />
+        <activity android:name="co.heyin.xiaozhu.ime.VoicePermissionActivity" android:exported="false"
+            android:excludeFromRecents="true" android:noHistory="true" android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <provider android:name="co.heyin.xiaozhu.ImeFavoritesProvider"
+            android:authorities="${applicationId}.imefavorites" android:exported="false" android:grantUriPermissions="true" />
+        <provider android:name="co.heyin.xiaozhu.ime.LearningDiagnosticsProvider"
+            android:authorities="${applicationId}.learningdiagnostics" android:exported="true" />
+        <service android:name="co.heyin.xiaozhu.ime.ZhuInputMethodService" android:exported="true"
+            android:label="专注输入法" android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter><action android:name="android.view.InputMethod"/></intent-filter>
+            <meta-data android:name="android.view.im" android:resource="@xml/method" />
+        </service>
+        <service android:name="co.heyin.xiaozhu.ime.ImeTransferService"
+            android:exported="false" />
+        <service android:name="co.heyin.xiaozhu.ime.ImeSyncJob"
+            android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true" />
+    </application>
+</manifest>

@@ -1,0 +1,84 @@
+# 专注输入法隔离探针方案。
+# 词典与拼写代数来自 rime-luna-pinyin（LGPL-3.0），未改词条。
+# 相对上游 luna_pinyin.schema.yaml 删除 stroke 反查。
+# 简体通过 OpenCC t2s（Apache-2.0 数据）和 zh_hans 开关。
+# 不引入雾凇拼音（GPL-3.0-only）。
+# encoding: utf-8
+
+schema:
+  schema_id: focus_luna
+  name: 专注探针朙月拼音
+  version: "2026.12.08"
+  author:
+    - 佛振 <chen.sst@gmail.com>
+  description: |
+    隔离对照用。会话仍由 librime 的 recognizer/speller/selector/
+    script_translator 完整处理。
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [ 中文, 西文 ]
+  - name: full_shape
+    reset: 0
+    states: [ 半角, 全角 ]
+  - name: ascii_punct
+    reset: 0
+    states: [ 。，, ．， ]
+  - name: zh_hans
+    reset: 1
+    states: [ 傳統漢字, 简化字 ]
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - script_translator
+  filters:
+    - simplifier@zh_hans
+    - uniquifier
+
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+  delimiter: " '"
+  algebra:
+    __patch:
+      - pinyin:/abbreviation
+      - pinyin:/spelling_correction
+      - pinyin:/key_correction
+
+translator:
+  dictionary: luna_pinyin
+  enable_user_dict: true
+  preedit_format:
+    - xform/([nl])v/$1ü/
+    - xform/([nl])ue/$1üe/
+    - xform/([jqxy])v/$1u/
+
+zh_hans:
+  option_name: zh_hans
+  opencc_config: t2s.json
+  tips: none
+
+punctuator:
+  import_preset: symbols
+
+key_binder:
+  import_preset: default
+
+recognizer:
+  import_preset: default

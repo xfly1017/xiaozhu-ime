@@ -1,0 +1,262 @@
+diff --git a/RimeWithWeasel/RimeWithWeasel.cpp b/RimeWithWeasel/RimeWithWeasel.cpp
+index 3f4e59d..2e5cc3c 100644
+--- a/RimeWithWeasel/RimeWithWeasel.cpp
++++ b/RimeWithWeasel/RimeWithWeasel.cpp
+@@ -311,6 +311,25 @@ BOOL RimeWithWeaselHandler::ProcessKeyEvent(KeyEvent keyEvent,
+   if (m_disabled)
+     return FALSE;
+   RimeSessionId session_id = to_session_id(ipc_id);
++  auto& view = get_session_status(ipc_id);
++  if (keyEvent.keycode == 0xff55 && !(keyEvent.mask & 0x0d) &&
++      _IsSessionTSF(session_id)) {
++    RIME_STRUCT(RimeContext, menu);
++    if (rime_api->get_context(session_id, &menu)) {
++      bool toggle = menu.menu.num_candidates && menu.menu.page_size == 5;
++      rime_api->free_context(&menu);
++      if (toggle) {
++        if (!(keyEvent.mask & ibus::Modifier::RELEASE_MASK))
++          view.expanded = !view.expanded;
++        _Respond(ipc_id, eat);
++        _UpdateUI(ipc_id);
++        m_active_session = ipc_id;
++        return TRUE;
++      }
++    }
++  }
++  if (!(keyEvent.mask & ibus::Modifier::RELEASE_MASK) && keyEvent.keycode != 0xff56)
++    view.expanded = false;
+   Bool handled = rime_api->process_key(session_id, keyEvent.keycode,
+                                        expand_ibus_modifier(keyEvent.mask));
+   // vim_mode when keydown only
+@@ -347,6 +366,7 @@ void RimeWithWeaselHandler::ClearComposition(WeaselSessionId ipc_id) {
+   if (m_disabled)
+     return;
+   rime_api->clear_composition(to_session_id(ipc_id));
++  get_session_status(ipc_id).expanded = false;
+   _UpdateUI(ipc_id);
+   m_active_session = ipc_id;
+ }
+@@ -358,7 +378,14 @@ void RimeWithWeaselHandler::SelectCandidateOnCurrentPage(
+              << ", index = " << index;
+   if (m_disabled)
+     return;
+-  rime_api->select_candidate_on_current_page(to_session_id(ipc_id), index);
++  auto& view = get_session_status(ipc_id);
++  if (view.expanded) {
++    view.expanded = false;
++    if (index < view.expanded_count)
++      rime_api->select_candidate(view.session_id, view.expanded_start + index);
++  } else {
++    rime_api->select_candidate_on_current_page(to_session_id(ipc_id), index);
++  }
+ }
+ 
+ bool RimeWithWeaselHandler::HighlightCandidateOnCurrentPage(
+@@ -367,6 +394,8 @@ bool RimeWithWeaselHandler::HighlightCandidateOnCurrentPage(
+     EatLine eat) {
+   DLOG(INFO) << "highlight candidate on current page, ipc_id = " << ipc_id
+              << ", index = " << index;
++  if (get_session_status(ipc_id).expanded)
++    return false;
+   bool res = rime_api->highlight_candidate_on_current_page(
+       to_session_id(ipc_id), index);
+   _Respond(ipc_id, eat);
+@@ -803,6 +832,7 @@ bool RimeWithWeaselHandler::_Respond(WeaselSessionId ipc_id, EatLine eat) {
+   RIME_STRUCT(RimeStatus, status);
+   if (rime_api->get_status(session_id, &status)) {
+     is_composing = !!status.is_composing;
++    if (!is_composing) session_status.expanded = false;
+     actions.insert("status");
+     messages.push_back(std::string("status.ascii_mode=") +
+                        std::to_string(status.is_ascii_mode) + '\n');
+@@ -912,6 +942,22 @@ bool RimeWithWeaselHandler::_Respond(WeaselSessionId ipc_id, EatLine eat) {
+       boost::archive::text_woarchive oa(ss);
+       _GetCandidateInfo(cinfo, ctx);
+ 
++      if (session_status.expanded && ctx.menu.page_size == 5) {
++        const int start = ctx.menu.page_no * ctx.menu.page_size;
++        session_status.expanded_start = start;
++        RimeCandidateListIterator it{};
++        if (rime_api->candidate_list_from_index(session_id, &it,
++                                                start + ctx.menu.num_candidates)) {
++          while (cinfo.candies.size() < 30 && rime_api->candidate_list_next(&it)) {
++            cinfo.candies.emplace_back();
++            cinfo.candies.back().str = escape_string(u8tow(it.candidate.text));
++            cinfo.comments.emplace_back();
++            cinfo.labels.emplace_back();
++          }
++          rime_api->candidate_list_end(&it);
++        }
++        session_status.expanded_count = cinfo.candies.size();
++      }
+       oa << cinfo;
+ 
+       messages.push_back(std::string("ctx.cand=") + wtou8(ss.str()) + '\n');
+diff --git a/WeaselDeployer/Configurator.cpp b/WeaselDeployer/Configurator.cpp
+index 1502322..0033818 100644
+--- a/WeaselDeployer/Configurator.cpp
++++ b/WeaselDeployer/Configurator.cpp
+@@ -196,6 +196,7 @@ int Configurator::DictManagement() {
+ }
+ 
+ int Configurator::SyncUserData() {
++  const bool quiet = GetEnvironmentVariableW(L"XIAOZHU_BACKGROUND_SYNC", nullptr, 0) != 0;
+   HANDLE hMutex = CreateMutex(NULL, TRUE, L"WeaselDeployerMutex");
+   if (!hMutex) {
+     LOG(ERROR) << "Error creating WeaselDeployerMutex.";
+@@ -206,11 +207,16 @@ int Configurator::SyncUserData() {
+     CloseHandle(hMutex);
+     // MessageBox(NULL, L"正在執行另一項部署任務，請稍候再試。", L"【小狼毫】",
+     // MB_OK | MB_ICONINFORMATION);
+-    MSG_BY_IDS(IDS_STR_DEPLOYING_WAIT, IDS_STR_WEASEL,
+-               MB_OK | MB_ICONINFORMATION);
++    if (!quiet) {
++      MSG_BY_IDS(IDS_STR_DEPLOYING_WAIT, IDS_STR_WEASEL,
++                 MB_OK | MB_ICONINFORMATION);
++    }
+     return 1;
+   }
+ 
++  HANDLE marker = CreateEventW(nullptr, TRUE, FALSE,
++      quiet ? L"Local\\XiaozhuQuietSync" : L"Local\\XiaozhuManualSync");
++  int result = 0;
+   weasel::Client client;
+   if (client.Connect()) {
+     LOG(INFO) << "Turning WeaselServer into maintenance mode.";
+@@ -221,10 +227,10 @@ int Configurator::SyncUserData() {
+     RimeApi* rime = rime_get_api();
+     if (!rime->sync_user_data()) {
+       LOG(ERROR) << "Error synching user data.";
+-      CloseHandle(hMutex);
+-      return 1;
++      result = 1;
++    } else {
++      rime->join_maintenance_thread();
+     }
+-    rime->join_maintenance_thread();
+   }
+ 
+   CloseHandle(hMutex);  // should be closed before resuming service.
+@@ -233,5 +239,8 @@ int Configurator::SyncUserData() {
+     LOG(INFO) << "Resuming service.";
+     client.EndMaintenance();
+   }
+-  return 0;
++  if (marker) CloseHandle(marker);
++  if (result && !quiet)
++    MessageBoxW(nullptr, L"词库同步失败，请稍后重试。", L"小住输入法", MB_ICONWARNING);
++  return result;
+ }
+diff --git a/WeaselServer/WeaselTrayIcon.cpp b/WeaselServer/WeaselTrayIcon.cpp
+index 119111a..7a39fe0 100644
+--- a/WeaselServer/WeaselTrayIcon.cpp
++++ b/WeaselServer/WeaselTrayIcon.cpp
+@@ -81,8 +81,19 @@ void WeaselTrayIcon::Refresh() {
+ 
+     if (mode_label[mode] && m_disabled == false) {
+       CString info;
+-      info.LoadStringW(IDS_STR_UNDER_MAINTENANCE);
+-      ShowBalloon(info, get_weasel_ime_name().c_str());
++      HANDLE quiet = OpenEventW(SYNCHRONIZE, FALSE, L"Local\\XiaozhuQuietSync");
++      if (quiet) {
++        CloseHandle(quiet);
++      } else {
++        HANDLE manual = OpenEventW(SYNCHRONIZE, FALSE, L"Local\\XiaozhuManualSync");
++        if (manual) {
++          CloseHandle(manual);
++          info = L"同步中";
++        } else {
++          info.LoadStringW(IDS_STR_UNDER_MAINTENANCE);
++        }
++        ShowBalloon(info, get_weasel_ime_name().c_str());
++      }
+       m_disabled = true;
+     }
+     if (m_mode != DISABLED)
+diff --git a/WeaselUI/HorizontalLayout.cpp b/WeaselUI/HorizontalLayout.cpp
+index 99d8e64..bad6b66 100644
+--- a/WeaselUI/HorizontalLayout.cpp
++++ b/WeaselUI/HorizontalLayout.cpp
+@@ -4,6 +4,11 @@
+ using namespace weasel;
+ 
+ void HorizontalLayout::DoLayout(CDCHandle dc, PDWR pDWR) {
++  const bool fixed = candidates_count && candidates_count <= 30 &&
++      (candidates_count <= 5 || labels.at(5).str.empty());
++  if (fixed) {
++    _style.min_width = _style.max_width = int(570 * pDWR->dpiScaleLayout);
++  }
+   CSize size;
+   int width = offsetX + real_margin_x, height = offsetY + real_margin_y;
+   int w = offsetX + real_margin_x;
+@@ -76,6 +81,7 @@ void HorizontalLayout::DoLayout(CDCHandle dc, PDWR pDWR) {
+   }
+ 
+   int row_cnt = 0;
++  int row_start = 0;
+   int max_width_of_rows = 0;
+   int height_of_rows[MAX_CANDIDATES_COUNT] = {0};    // height of every row
+   int row_of_candidate[MAX_CANDIDATES_COUNT] = {0};  // row info of every cand
+@@ -128,8 +134,10 @@ void HorizontalLayout::DoLayout(CDCHandle dc, PDWR pDWR) {
+       // if not the first candidate of current row, and current candidate's
+       // right > _style.max_width
+       if (_style.max_width > 0 && (base_left > real_margin_x + offsetX) &&
+-          (_candidateCommentRects[i].right - offsetX + real_margin_x >
++          ((fixed && i - row_start >= 6) ||
++           _candidateCommentRects[i].right - offsetX + real_margin_x >
+            _style.max_width)) {
++        row_start = i;
+         // max_width_of_rows current row
+         max_width_of_rows =
+             max(max_width_of_rows, _candidateCommentRects[i - 1].right);
+diff --git a/WeaselUI/WeaselPanel.cpp b/WeaselUI/WeaselPanel.cpp
+index 18964a0..90a0641 100644
+--- a/WeaselUI/WeaselPanel.cpp
++++ b/WeaselUI/WeaselPanel.cpp
+@@ -160,6 +160,23 @@ void WeaselPanel::Refresh() {
+ 
+     CDCHandle dc = GetDC();
+     m_layout->DoLayout(dc, pDWR);
++    if (m_style.layout_type == UIStyle::LAYOUT_HORIZONTAL &&
++        m_candidateCount > 5 && m_ctx.cinfo.labels.at(5).str.empty()) {
++      int rows = 1;
++      for (int i = 1; i < m_candidateCount; ++i) {
++        if (m_layout->GetCandidateRect(i).top ==
++            m_layout->GetCandidateRect(i - 1).top) continue;
++        if (++rows <= 5) continue;
++        m_candidateCount = i;
++        m_ctx.cinfo.candies.resize(i);
++        m_ctx.cinfo.comments.resize(i);
++        m_ctx.cinfo.labels.resize(i);
++        m_hoverIndex = -1;
++        _CreateLayout();
++        m_layout->DoLayout(dc, pDWR);
++        break;
++      }
++    }
+     ReleaseDC(dc);
+     _ResizeWindow();
+     _RepositionWindow();
+diff --git a/include/RimeWithWeasel.h b/include/RimeWithWeasel.h
+index 6fb0a4c..6ed4c0e 100644
+--- a/include/RimeWithWeasel.h
++++ b/include/RimeWithWeasel.h
+@@ -22,6 +22,9 @@ typedef std::map<std::string, AppOptions, CaseInsensitiveCompare>
+     AppOptionsByAppName;
+ 
+ struct SessionStatus {
++  bool expanded = false;
++  size_t expanded_start = 0;
++  size_t expanded_count = 0;
+   SessionStatus() : style(weasel::UIStyle()), __synced(false), session_id(0) {
+     RIME_STRUCT(RimeStatus, status);
+   }
+diff --git a/include/afxres.h b/include/afxres.h
+new file mode 100644
+--- /dev/null
++++ b/include/afxres.h
+@@ -0,0 +1,4 @@
++#include <winres.h>
++#ifndef IDC_STATIC
++#define IDC_STATIC (-1)
++#endif

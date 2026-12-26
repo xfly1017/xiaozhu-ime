@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.24)
+project(MatureWindowsAdapter LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_MSVC_RUNTIME_LIBRARY MultiThreaded)
+get_filename_component(FOCUS_ROOT "${CMAKE_CURRENT_LIST_DIR}/../.." ABSOLUTE)
+add_executable(mature_adapter_tests tests.cpp "${FOCUS_ROOT}/src/engine/MatureSession.cpp")
+target_include_directories(mature_adapter_tests PRIVATE "${FOCUS_ROOT}/src")
+target_compile_options(mature_adapter_tests PRIVATE /utf-8 /EHsc /W4 /FI "${FOCUS_ROOT}/src/common/msvc_pch.h")

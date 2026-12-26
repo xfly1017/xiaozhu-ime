@@ -1,0 +1,26 @@
+# 小住候选外观。只改配色，保留雾凇的字体回退，避免表情候选丢失。
+# 亮色和深色都用这一套：白底、深色文字、绿色只出现在高亮候选上。
+patch:
+  "style/color_scheme": xiaozhu
+  "style/color_scheme_dark": xiaozhu
+  # 多排候选：序号由 C++ GetLabelText 覆写直接画在候选词前，
+  # 标签模板留空避免原生标签干扰；横排 + 每 9 个换行由补丁控制。
+  "style/label_format": " "
+  "style/horizontal": true
+  "preset_color_schemes/xiaozhu":
+    name: "小住"
+    author: "小住"
+    text_color: 0x202732
+    candidate_text_color: 0x202732
+    label_color: 0x8A8175
+    comment_text_color: 0x8A8175
+    back_color: 0xFFFFFF
+    border_color: 0xE4E0D8
+    shadow_color: 0x000000
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_label_color: 0xFFFFFF
+    hilited_candidate_back_color: 0x61B861
+    hilited_candidate_border_color: 0x61B861
+    hilited_comment_text_color: 0xFFFFFF
+    hilited_back_color: 0xF4FBF4
+    hilited_text_color: 0x202732

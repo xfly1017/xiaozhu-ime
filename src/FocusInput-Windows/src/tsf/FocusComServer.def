@@ -1,0 +1,4 @@
+LIBRARY focus_tsf
+EXPORTS
+    DllGetClassObject
+    DllCanUnloadNow

@@ -1,0 +1,30 @@
+# 打字核心版本锁。记录日期：2026-12-09，2026-12-10 补 x86 记录。
+# Windows 现役注册是 rime-trial（2026-12-09 安装，x64 可用 / x86 引擎崩溃），成熟 libime 仍是回退目标。
+# 2026-12-09 用户要求先放开授权边界，九键插件可以进入试验构建。
+
+librime 1.18.0
+tag_commit 1c0a468e7fff2b2763400abe1e892ed66d08b00e
+spdlog 79524ddd08a4ec981b7fea76afd08ee05f83755d
+
+nine_key_plugin ximeiorg/Xime librime-t9
+nine_key_plugin_commit c0d05cf6711945cde229802440ad2a2ff8df86f5
+nine_key_modules t9_processor t9_filter t9_date_translator
+nine_key_license GPL-3.0
+product_dictionary rime-ice fbcc4a40e88062ec5924df7b302dc4c0e9f45359
+product_dictionary_license GPL-3.0-only
+
+windows_x64_official_dll_without_t9 ZhuLife/.artifacts/rime-migration/sdk/msvc-x64/dist/lib/rime.dll
+windows_x64_official_sha256 61F5793A3DFFD532B06CD9AEF4DB0314C4ABCBF75D007E4B4DA813BD910C7E62
+windows_x64_with_t9 D:/code/ZhuLife/.artifacts/rime-migration/build-librime-t9/bin/Release/rime.dll
+windows_x64_with_t9_sha256 55435E834A0E60B922D5E890D1C9A62A0C2D4371DA0E3880ACA1A5BC2311FC62
+windows_x64_with_t9_status probed_digits_produce_candidates
+windows_x86_dll D:/code/FocusInput-Windows/build-rime-x86/bin/Release/rime.dll
+windows_x86_sha256 06A9259CB41C3023B02633083699952BF0357FF4C92213A1979B6F663A15A2D1
+windows_x86_status installed_in_rime-trial-x86_crashes_on_first_pinyin_key
+windows_x86_with_t9 D:/code/ZhuLife/.artifacts/rime-migration/build-librime-t9-x86/bin/Release/rime.dll
+windows_x86_with_t9_sha256 6C529F71FB2FA662
+windows_x86_with_t9_status not_installed
+android_arm64_so not_built
+
+# 没有编进 t9 模块的官方 rime.dll 不能用来加载 focus_t9_ice。
+# 缺模块时部署必须失败，不能改回全拼。

@@ -1,0 +1,51 @@
+split	category	pinyin	target
+development	greeting	ni hao	你好
+development	greeting	xie xie	谢谢
+development	greeting	zai jian	再见
+development	greeting	zao shang hao	早上好
+development	daily	wo zhi dao le	我知道了
+development	daily	mei wen ti	没问题
+development	daily	ma shang dao	马上到
+development	daily	deng yi xia	等一下
+development	daily	jin tian tian qi	今天天气
+development	daily	ming tian jian	明天见
+development	daily	wo zai lu shang	我在路上
+development	daily	xian chi fan	先吃饭
+development	daily	ni zai na li	你在哪里
+development	daily	xian zai you kong ma	现在有空吗
+development	daily	wan shang hui jia	晚上回家
+development	work	kai shi gong zuo	开始工作
+development	work	xiu gai dai ma	修改代码
+development	work	bao cun wen jian	保存文件
+development	work	fa ge xiao xi	发个消息
+development	work	chong xin qi dong	重新启动
+development	ambiguity	shi xiong	师兄
+development	ambiguity	shi zhong	时钟
+development	ambiguity	shi xiong hao	师兄好
+development	polyphone	chong qing	重庆
+development	polyphone	yin hang	银行
+validation	greeting	xin ku le	辛苦了
+validation	daily	jin tian you dian leng	今天有点冷
+validation	daily	wo yi jing dao le	我已经到了
+validation	daily	ni chi fan le ma	你吃饭了吗
+validation	daily	yi hui er lian xi	一会儿联系
+validation	daily	wo men ming tian zai shuo	我们明天再说
+validation	daily	zhe ge duo shao qian	这个多少钱
+validation	daily	qing bang wo kan yi xia	请帮我看一下
+validation	daily	xian zai bu fang bian	现在不方便
+validation	daily	lu shang zhu yi an quan	路上注意安全
+validation	work	hui yi shi jian	会议时间
+validation	work	yi jing fa gei ni le	已经发给你了
+validation	work	shu ru fa ce shi	输入法测试
+validation	work	wen jian fu zhi	文件复制
+validation	work	wang luo lian jie	网络连接
+validation	polyphone	zhong yao	重要
+validation	polyphone	zhang da	长大
+validation	polyphone	yin yue	音乐
+validation	name	zhang san	张三
+validation	name	li xiao ming	李小明
+validation	name	bei jing da xue	北京大学
+validation	phrase	ke neng bu tai he shi	可能不太合适
+validation	phrase	zhe jian shi ming tian zai shuo	这件事明天再说
+validation	phrase	bu yao zhao ji	不要着急
+validation	phrase	man man lai	慢慢来

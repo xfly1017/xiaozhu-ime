@@ -1,0 +1,54 @@
+{
+  "required_algebra": [
+    "abbrev/^([a-z]).+$/$1/",
+    "abbrev/^([zcs]h).+$/$1/",
+    "derive/^([nl])ve$/$1ue/",
+    "derive/^([jqxy])u/$1v/"
+  ],
+  "common": {
+    "translator": {
+      "dictionary": "rime_ice",
+      "initial_quality": 1.2
+    },
+    "melt_eng": {
+      "dictionary": "melt_eng",
+      "initial_quality": 1.1,
+      "enable_sentence": false
+    }
+  },
+  "android": {
+    "compiler": "1.18.0",
+    "schema": "t9",
+    "version": "3.0.0",
+    "files": {
+      "rime_ice.table.bin": "464f69f11ab90bbc7d7ebb1faa3dc2362b39d38683d2bb33870e2825d0cba640",
+      "rime_ice.reverse.bin": "a2a29c6fe9f059aa8d20a01b3f6d4e483a0122c87dace8d822d7a32b4d5a840a",
+      "melt_eng.table.bin": "dd7436ed5b446ab7efa5b06564171289726b80d817788d8bbab0f7740923a6d1",
+      "melt_eng.reverse.bin": "93db86943f8fb8a1d0c48d471845df3f9ec68ac19c427f1c6e5205b103fe6127",
+      "t9.prism.bin": "dfb513d2a25a7820aea985b0f7c70b02d7c8fca8c8ab903c831b3e3b17e2c0da"
+    }
+  },
+  "sources": {
+    "rime_ice.dict.yaml": "df7a335f52df60797c6f1167c522b8312da3dc447c68f19766dd57173f3582a2",
+    "cn_dicts/8105.dict.yaml": "d9f36985054f485d8ef1ddf0d8505eaf15c2f702e2eda9d5e908c7a7bcfa70c1",
+    "cn_dicts/base.dict.yaml": "93066f39b0f2e380d8264d06ca1fee51f6cb9356fe7af3def3aa8a06390eda64",
+    "cn_dicts/ext.dict.yaml": "c4214c871cc760a8692a8f48c9254eb90642d96b9a0f0b6dc046e4341a946e79",
+    "cn_dicts/tencent.dict.yaml": "ab80ef0eb6e79f008db50b014fd16c7dae9e9479333f9846558cce7857a5beac",
+    "cn_dicts/others.dict.yaml": "6ac33d3166368547cf6330687ceaef1296b7f4d69d2b8b491312cfd5d444458d",
+    "melt_eng.dict.yaml": "dd088098e00f9ef092e23a0022f6d686a274229198d01b84a23d2cfa5611d01c",
+    "en_dicts/en_ext.dict.yaml": "5257551b8aef4ce96e285d0bc871f163bb5768fc1ccdb0aa3e81d314eea74ee2",
+    "en_dicts/en.dict.yaml": "b3c9fc2b7ed7af0238686274da333ec604942d68bcbfaccdde175f7e63dc23aa"
+  },
+  "windows": {
+    "compiler": "1.13.1",
+    "schema": "rime_ice",
+    "version": "2026-03-08",
+    "files": {
+      "rime_ice.table.bin": "b651f1b3e49417aa628e06de58d3246f75c96f5a06dada306c1d3892a015c61e",
+      "rime_ice.reverse.bin": "b4fcf021bbd8640c9845d7f3baa0c4fa8553aa6ed4dc2ce57a2454de1e9e45a2",
+      "melt_eng.table.bin": "8d7d7f1be87ce1c6cfa7e4a58e5c9e9170b1a9b5f2ccb1658ae8d998330882e2",
+      "melt_eng.reverse.bin": "ad071dbb5d697dde21aff90e43556afc4ada18ceeccecc07459cd33db4c223bd",
+      "rime_ice.prism.bin": "8424aec9f6f8a012bde64fcdfbfa10178fda6d93d295ef31a1a54c985629e487"
+    }
+  }
+}

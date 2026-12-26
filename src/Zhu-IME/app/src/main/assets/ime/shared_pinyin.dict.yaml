@@ -1,0 +1,3897 @@
+# Generated from FocusInput-Core/data/{shared_words,jieba_supplement}.tsv.
+# Includes Jieba MIT data; see LICENSE-jieba.txt.
+# Source SHA-256: e0f88487f84f3a094ff01887a58ffdb9cb051981c2be36f6d8ede2a08aa8d5b9
+---
+name: zhu_shared_pinyin
+version: 1
+sort: by_weight
+...
+专注输入法	zhuan zhu shu ru fa	20000
+专注生活	zhuan zhu sheng huo	20000
+小注同学	xiao zhu tong xue	20000
+是的	shi de	50000
+好的	hao de	50000
+可以的	ke yi de	10000
+没问题	mei wen ti	20000
+知道了	zhi dao le	20000
+收到了	shou dao le	10000
+不用了	bu yong le	10000
+没关系	mei guan xi	20000
+不客气	bu ke qi	10000
+辛苦了	xin ku le	10000
+一不怕苦	yi bu pa ku	200
+一丘之貉	yi qiu zhi he	240
+一举三得	yi ju san de	260
+一举多得	yi ju duo de	180
+一举数得	yi ju shu de	220
+一刀两段	yi dao liang duan	280
+一切众生	yi qie zhong sheng	340
+一匡天下	yi kuang tian xia	100
+一去不复返	yi qu bu fu fan	820
+一去不复返了	yi qu bu fu fan le	580
+一发而不可收	yi fa er bu ke shou	220
+一发而不可收拾	yi fa er bu ke shou shi	120
+一口一声	yi kou yi sheng	180
+一吐为快	yi tu wei kuai	240
+一呼百诺	yi hu bai nuo	200
+一命归西	yi ming gui xi	180
+一哄而起	yi hong er qi	280
+一场春梦	yi chang chun meng	160
+一天星斗	yi tian xing dou	100
+一夫一妻制	yi fu yi qi zhi	2060
+一夫多妻制	yi fu duo qi zhi	960
+一夫当关	yi fu dang guan	320
+一失足成千古恨	yi shi zu cheng qian gu hen	140
+一头儿	yi tou er	200
+一孔之见	yi kong zhi jian	100
+一字一板	yi zi yi ban	220
+一字之差	yi zi zhi cha	300
+一家之长	yi jia zhi zhang	140
+一将难求	yi jiang nan qiu	180
+一山一水	yi shan yi shui	100
+一己之私	yi ji zhi si	120
+一干人犯	yi gan ren fan	200
+一张一弛	yi zhang yi chi	140
+一往直前	yi wang zhi qian	100
+一得之见	yi de zhi jian	100
+一心一德	yi xin yi de	100
+一息尚存	yi xi shang cun	320
+一手一足	yi shou yi zu	120
+一手遮天	yi shou zhe tian	280
+一抢而光	yi qiang er guang	160
+一抢而空	yi qiang er kong	240
+一抹黑	yi mo hei	120
+一挥而就	yi hui er jiu	320
+一损俱损	yi sun ju sun	360
+一推了之	yi tui le zhi	120
+一搭一档	yi da yi dang	120
+一旁观	yi pang guan	320
+一无所得	yi wu suo de	280
+一无所长	yi wu suo chang	160
+一日之功	yi ri zhi gong	220
+一日之长	yi ri zhi chang	100
+一时半会	yi shi ban hui	260
+一时半会儿	yi shi ban hui er	1020
+一是一	yi shi yi	360
+一望无垠	yi wang wu yin	240
+一望无边	yi wang wu bian	180
+一朝天子一朝臣	yi chao tian zi yi chao chen	200
+一板三眼	yi ban san yan	100
+一棍子打死	yi gun zi da si	320
+一步一个脚印	yi bu yi ge jiao yin	740
+一毛不拔	yi mao bu ba	280
+一水之隔	yi shui zhi ge	120
+一江之隔	yi jiang zhi ge	100
+一江春水向东流	yi jiang chun shui xiang dong liu	480
+一泻千里	yi xie qian li	340
+一泻而下	yi xie er xia	120
+一浪高过一浪	yi lang gao guo yi lang	440
+一潭死水	yi tan si shui	240
+一炮打响	yi pao da xiang	240
+一点红	yi dian hong	280
+一片狼藉	yi pian lang ji	300
+一百单八将	yi bai dan ba jiang	140
+一目十行	yi mu shi hang	200
+一相情愿	yi xiang qing yuan	160
+一石激起千层浪	yi shi ji qi qian ceng lang	300
+一碗水端平	yi wan shui duan ping	240
+一碧如洗	yi bi ru xi	160
+一秒钟	yi miao zhong	160
+一笔不苟	yi bi bu gou	120
+一笔带过	yi bi dai guo	280
+一笔抹煞	yi bi mo sha	140
+一线天	yi xian tian	240
+一般地说	yi ban di shuo	200
+一荣俱荣	yi rong ju rong	380
+一表非俗	yi biao fei su	220
+一见倾心	yi jian qing xin	200
+一览无遗	yi lan wu yi	160
+一言以蔽之	yi yan yi bi zhi	340
+一言半语	yi yan ban yu	340
+一言堂	yi yan tang	280
+一试身手	yi shi shen shou	240
+一语中的	yi yu zhong di	340
+一诺千金	yi nuo qian jin	300
+一身正气	yi shen zheng qi	240
+一转瞬间	yi zhuan shun jian	100
+一通百通	yi tong bai tong	120
+一长一短	yi chang yi duan	280
+一问三不知	yi wen san bu zhi	580
+一面之交	yi mian zhi jiao	280
+一饱眼福	yi bao yan fu	360
+一鳞半爪	yi lin ban zhao	280
+一鼻孔出气	yi bi kong chu qi	220
+七上八落	qi shang ba luo	160
+七断八续	qi duan ba xu	160
+七窍生烟	qi qiao sheng yan	340
+七老八十	qi lao ba shi	200
+七连冠	qi lian guan	140
+七颠八倒	qi dian ba dao	220
+七高八低	qi gao ba di	180
+万事开头难	wan shi kai tou nan	260
+万人之敌	wan ren zhi di	100
+万人空巷	wan ren kong xiang	260
+万全之计	wan quan zhi ji	140
+万变不离其宗	wan bian bu li qi zong	420
+万夫不当之勇	wan fu bu dang zhi yong	540
+万岁通天	wan sui tong tian	260
+万物之灵	wan wu zhi ling	320
+万籁无声	wan lai wu sheng	340
+万般皆下品	wan ban jie xia pin	200
+万贯家财	wan guan jia cai	280
+万马齐喑	wan ma qi yin	200
+三一律	san yi lv	360
+三下五除二	san xia wu chu er	480
+三八妇女节	san ba fu nv jie	320
+三八红旗手	san ba hong qi shou	200
+三分天下有其二	san fen tian xia you qi er	140
+三十而立	san shi er li	340
+三反五反	san fan wu fan	240
+三句话不离本行	san ju hua bu li ben hang	120
+三只手	san zhi shou	240
+三回五次	san hui wu ci	200
+三天打鱼	san tian da yu	220
+三媒六证	san mei liu zheng	120
+三室一厅	san shi yi ting	240
+三寸不烂之舌	san cun bu lan zhi she	520
+三尸神	san shi shen	100
+三思而后行	san si er hou xing	460
+三来一补	san lai yi bu	180
+三步并作两步	san bu bing zuo liang bu	700
+三班倒	san ban dao	300
+三秒钟	san miao zhong	260
+三缄其口	san jian qi kou	340
+三缺一	san que yi	160
+三脚两步	san jiao liang bu	380
+三顾草庐	san gu cao lu	100
+上下其手	shang xia qi shou	200
+上下学	shang xia xue	200
+上下齐心	shang xia qi xin	260
+上吐下泻	shang tu xia xie	280
+上天入地	shang tian ru di	280
+上天无路	shang tian wu lu	380
+上梁不正下梁歪	shang liang bu zheng xia liang wai	320
+上气不接下气	shang qi bu jie xia qi	1800
+上蹿下跳	shang cuan xia tiao	360
+下不来台	xia bu lai tai	260
+下定义	xia ding yi	300
+不上不下	bu shang bu xia	200
+不世之功	bu shi zhi gong	360
+不为已甚	bu wei yi shen	200
+不二法门	bu er fa men	200
+不值一文	bu zhi yi wen	180
+不入虎穴	bu ru hu xue	280
+不关痛痒	bu guan tong yang	160
+不分上下	bu fen shang xia	360
+不分青红皂白	bu fen qing hong zao bai	940
+不到黄河心不死	bu dao huang he xin bu si	120
+不及其余	bu ji qi yu	120
+不可企及	bu ke qi ji	280
+不可偏废	bu ke pian fei	240
+不可同日而语	bu ke tong ri er yu	1660
+不可名状	bu ke ming zhuang	340
+不可终日	bu ke zhong ri	140
+不可胜计	bu ke sheng ji	240
+不可胜记	bu ke sheng ji	120
+不可言喻	bu ke yan yu	360
+不同流俗	bu tong liu su	160
+不名一文	bu ming yi wen	120
+不吝赐教	bu lin ci jiao	360
+不咎既往	bu jiu ji wang	300
+不咸不淡	bu xian bu dan	240
+不善言辞	bu shan yan ci	320
+不在其位	bu zai qi wei	200
+不堪入耳	bu kan ru er	200
+不夜城	bu ye cheng	280
+不如人意	bu ru ren yi	320
+不完全性	bu wan quan xing	260
+不定积分	bu ding ji fen	260
+不容小视	bu rong xiao shi	340
+不尚空谈	bu shang kong tan	160
+不尽合理	bu jin he li	220
+不幸而言中	bu xing er yan zhong	140
+不当人子	bu dang ren zi	280
+不徇私情	bu xun si qing	280
+不得其所	bu de qi suo	100
+不得已而为之	bu de yi er wei zhi	1000
+不忍卒读	bu ren zu du	100
+不念旧恶	bu nian jiu e	360
+不怕没柴烧	bu pa mei chai shao	400
+不怕累	bu pa lei	200
+不思悔改	bu si hui gai	100
+不急之务	bu ji zhi wu	240
+不情之请	bu qing zhi qing	240
+不惑之年	bu huo zhi nian	280
+不惜工本	bu xi gong ben	240
+不成人	bu cheng ren	360
+不成想	bu cheng xiang	240
+不战而胜	bu zhan er sheng	220
+不打不成相识	bu da bu cheng xiang shi	200
+不打不相识	bu da bu xiang shi	200
+不打自招	bu da zi zhao	280
+不拘形迹	bu ju xing ji	120
+不明飞行物	bu ming fei xing wu	480
+不是味儿	bu shi wei er	320
+不显山不露水	bu xian shan bu lu shui	160
+不死不活	bu si bu huo	380
+不求有功	bu qiu you gong	220
+不求甚解	bu qiu shen jie	300
+不求闻达	bu qiu wen da	120
+不法之徒	bu fa zhi tu	300
+不生不灭	bu sheng bu mie	360
+不用说	bu yong shuo	240
+不留余地	bu liu yu di	380
+不疼不痒	bu teng bu yang	160
+不看僧面看佛面	bu kan seng mian kan fo mian	260
+不瞅不睬	bu chou bu cai	100
+不知为不知	bu zhi wei bu zhi	100
+不知今夕何夕	bu zhi jin xi he xi	120
+不知其所以然	bu zhi qi suo yi ran	140
+不知凡几	bu zhi fan ji	220
+不知天高地厚	bu zhi tian gao di hou	1600
+不知所以	bu zhi suo yi	140
+不知高低	bu zhi gao di	320
+不管三七二十一	bu guan san qi er shi yi	920
+不管部长	bu guan bu zhang	260
+不绝如缕	bu jue ru lv	140
+不置一词	bu zhi yi ci	160
+不胜其烦	bu sheng qi fan	240
+不能不要	bu neng bu yao	220
+不落俗套	bu luo su tao	120
+不落窠臼	bu luo ke jiu	140
+不规矩	bu gui ju	220
+不请自到	bu qing zi dao	100
+不谋其政	bu mou qi zheng	140
+不谙世事	bu an shi shi	260
+不败之地	bu bai zhi di	140
+不费吹灰之力	bu fei chui hui zhi li	1160
+不足为外人道	bu zu wei wai ren dao	240
+不足为训	bu zu wei xun	120
+不辞辛劳	bu ci xin lao	380
+不逞之徒	bu cheng zhi tu	260
+不长一智	bu zhang yi zhi	140
+不问青红皂白	bu wen qing hong zao bai	440
+不阴不阳	bu yin bu yang	320
+不顾大局	bu gu da ju	140
+不顾死活	bu gu si huo	220
+不预则废	bu yu ze fei	160
+不骄不躁	bu jiao bu zao	120
+与人无争	yu ren wu zheng	160
+与民更始	yu min geng shi	200
+与虎谋皮	yu hu mou pi	220
+丑态百出	chou tai bai chu	300
+专属经济区	zhuan shu jing ji qu	2200
+专有名词	zhuan you ming ci	160
+世界人权宣言	shi jie ren quan xuan yan	280
+业余教育	ye yu jiao yu	260
+东奔西窜	dong ben xi cuan	140
+东奔西逃	dong ben xi tao	100
+东拼西凑	dong pin xi cou	240
+东施效颦	dong shi xiao pin	280
+东歪西倒	dong wai xi dao	100
+东游西逛	dong you xi guang	100
+东窗事发	dong chuang shi fa	320
+东风压倒西风	dong feng ya dao xi feng	120
+丢三落四	diu san la si	160
+丢卒保车	diu zu bao ju	160
+丢盔卸甲	diu kui xie jia	120
+丢盔弃甲	diu kui qi jia	240
+两万五千里长征	liang wan wu qian li zhang zheng	140
+两厢情愿	liang xiang qing yuan	120
+两天晒网	liang tian shai wang	240
+两小无猜	liang xiao wu cai	140
+两性生殖	liang xing sheng zhi	200
+两相情愿	liang xiang qing yuan	200
+两眼一抹黑	liang yan yi mo hei	240
+两眼发黑	liang yan fa hei	360
+两肋插刀	liang lei cha dao	280
+两边倒	liang bian dao	100
+严令禁止	yan ling jin zhi	240
+丧家之狗	sang jia zhi gou	120
+丧师辱国	sang shi ru guo	120
+丧门神	sang men shen	260
+丧魂落魄	sang hun luo po	340
+个人所得税	ge ren suo de shui	1340
+个人所有	ge ren suo you	320
+个别差异	ge bie cha yi	220
+中心思想	zhong xin si xiang	300
+丰姿绰约	feng zi chuo yue	120
+丰衣足食	feng yi zu shi	360
+串通一气	chuan tong yi qi	240
+临危不惧	lin wei bu ju	360
+临危授命	lin wei shou ming	120
+临机应变	lin ji ying bian	200
+临阵磨枪	lin zhen mo qiang	280
+为之一变	wei zhi yi bian	380
+为尊者讳	wei zun zhe hui	120
+为时不远	wei shi bu yuan	280
+为民造福	wei min zao fu	260
+主观臆断	zhu guan yi duan	300
+举不胜举	ju bu sheng ju	360
+举国一致	ju guo yi zhi	160
+举案齐眉	ju an qi mei	300
+举止文雅	ju zhi wen ya	100
+举目四望	ju mu si wang	160
+举目望去	ju mu wang qu	160
+举贤任能	ju xian ren neng	140
+久久不绝	jiu jiu bu jue	120
+久仰大名	jiu yang da ming	180
+久拖不决	jiu tuo bu jue	260
+久闻其名	jiu wen qi ming	160
+义务兵役制	yi wu bing yi zhi	820
+义务教育法	yi wu jiao yu fa	1120
+之乎者也	zhi hu zhe ye	280
+乌七八糟	wu qi ba zao	300
+乌咀乡	wu ju xiang	280
+乍暖还寒	zha nuan huan han	240
+乏善可陈	fa shan ke chen	280
+乏术	fa shu	340
+乐不思蜀	le bu si shu	200
+乐以忘忧	le yi wang you	100
+乐天知命	le tian zhi ming	160
+乐极生悲	le ji sheng bei	340
+乐观其成	le guan qi cheng	360
+乘兴而来	cheng xing er lai	200
+乘其不备	cheng qi bu bei	220
+乘势而上	cheng shi er shang	100
+乘晕宁	cheng yun ning	100
+乘火打劫	cheng huo da jie	180
+乘胜前进	cheng sheng qian jin	300
+乘隙而入	cheng xi er ru	240
+乘龙快婿	cheng long kuai xu	220
+乙状结肠	yi zhuang jie chang	280
+九九归一	jiu jiu gui yi	100
+九头鸟	jiu tou niao	200
+九曲十八弯	jiu qu shi ba wan	100
+九牛二虎之力	jiu niu er hu zhi li	640
+习惯成自然	xi guan cheng zi ran	420
+乡土文学	xiang tu wen xue	360
+书生之见	shu sheng zhi jian	300
+乱砍滥伐	luan kan lan fa	240
+了无生趣	liao wu sheng qu	180
+了此一生	le ci yi sheng	160
+争名夺利	zheng ming duo li	140
+事不过三	shi bu guo san	280
+事务所律师	shi wu suo lv shi	500
+事过境迁	shi guo jing qian	380
+二一添作五	er yi tian zuo wu	300
+二万五千里长征	er wan wu qian li chang zheng	2920
+二十四节气	er shi si jie qi	1200
+二重唱	er chong chang	280
+于心何忍	yu xin he ren	220
+于无声处	yu wu sheng chu	240
+云淡风轻	yun dan feng qing	200
+互不侵犯条约	hu bu qin fan tiao yue	780
+互为因果	hu wei yin guo	300
+互为表里	hu wei biao li	300
+互惠待遇	hu hui dai yu	280
+互联网安全	hu lian wang an quan	220
+五个一工程	wu ge yi gong cheng	2060
+五内如焚	wu nei ru fen	140
+五十步笑百步	wu shi bu xiao bai bu	100
+五味俱全	wu wei ju quan	160
+五味瓶	wu wei ping	200
+五大三粗	wu da san cu	300
+五尺道	wu chi dao	320
+五短身材	wu duan shen cai	340
+五禽戏	wu qin xi	300
+五脏俱全	wu zang ju quan	180
+五色缤纷	wu se bin fen	200
+五马分尸	wu ma fen shi	380
+井水不犯河水	jing shui bu fan he shui	720
+亘古未有	gen gu wei you	220
+交臂失之	jiao bi shi zhi	100
+交通系统	jiao tong xi tong	220
+交通运输业	jiao tong yun shu ye	2800
+产供销	chan gong xiao	340
+享乐主义	xiang le zhu yi	380
+亲冒矢石	qin mao shi shi	140
+亲力亲为	qin li qin wei	280
+亲如手足	qin ru shou zu	220
+人世沧桑	ren shi cang sang	120
+人为刀俎	ren wei dao zu	100
+人事不省	ren shi bu xing	300
+人人喊打	ren ren han da	240
+人口老龄化	ren kou lao ling hua	420
+人同此心	ren tong ci xin	280
+人多口杂	ren duo kou za	200
+人多嘴杂	ren duo zui za	200
+人多手杂	ren duo shou za	120
+人强马壮	ren qiang ma zhuang	220
+人心不古	ren xin bu gu	220
+人心不足蛇吞象	ren xin bu zu she tun xiang	100
+人心向背	ren xin xiang bei	240
+人心大快	ren xin da kuai	260
+人心思变	ren xin si bian	180
+人心悦诚服	ren xin yue cheng fu	180
+人心所向	ren xin suo xiang	320
+人心难测	ren xin nan ce	300
+人情之常	ren qing zhi chang	220
+人情冷暖	ren qing leng nuan	160
+人才出众	ren cai chu zhong	120
+人才外流	ren cai wai liu	100
+人才难得	ren cai nan de	140
+人文主义者	ren wen zhu yi zhe	460
+人文荟萃	ren wen hui cui	280
+人无远虑	ren wu yuan lv	160
+人有旦夕祸福	ren you dan xi huo fu	200
+人机对话	ren ji dui hua	220
+人来疯	ren lai feng	280
+人欢马叫	ren huan ma jiao	160
+人生地不熟	ren sheng di bu shu	740
+人生如梦	ren sheng ru meng	240
+人生自古谁无死	ren sheng zi gu shei wu si	300
+人种学	ren zhong xue	280
+人穷志短	ren qiong zhi duan	100
+人言可畏	ren yan ke wei	200
+人财两空	ren cai liang kong	220
+人逢喜事精神爽	ren feng xi shi jing shen shuang	160
+人间天上	ren jian tian shang	200
+人非圣贤	ren fei sheng xian	220
+人非草木	ren fei cao mu	220
+人面兽心	ren mian shou xin	200
+仇人相见	chou ren xiang jian	100
+今朝有酒今朝醉	jin zhao you jiu jin zhao zui	240
+从中作梗	cong zhong zuo geng	200
+从从容容	cong cong rong rong	320
+从容就义	cong rong jiu yi	300
+从容自若	cong rong zi ruo	140
+从心所欲	cong xin suo yu	140
+从文件	cong wen jian	320
+从轻发落	cong qing fa luo	280
+从长计较	cong chang ji jiao	100
+从难从严	cong nan cong yan	220
+仓皇失措	cang huang shi cuo	160
+他乡遇故知	ta xiang yu gu zhi	380
+他山之石	ta shan zhi shi	340
+付笑谈	fu xiao tan	360
+令人叹服	ling ren tan fu	280
+令人堪忧	ling ren kan you	160
+令人心悸	ling ren xin ji	260
+令人注目	ling ren zhu mu	320
+令人神往	ling ren shen wang	280
+令人钦佩	ling ren qin pei	380
+令人齿冷	ling ren chi leng	100
+令狐冲伸	ling hu chong shen	200
+令狐冲剑	ling hu chong jian	320
+令狐冲双	ling hu chong shuang	160
+令狐冲右	ling hu chong you	140
+令狐冲听	ling hu chong ting	260
+令狐冲喜	ling hu chong xi	320
+令狐冲大	ling hu chong da	260
+令狐冲好	ling hu chong hao	180
+令狐冲微	ling hu chong wei	120
+令狐冲微微	ling hu chong wei wei	520
+令狐冲怒	ling hu chong nu	260
+令狐冲惊	ling hu chong jing	180
+令狐冲提	ling hu chong ti	100
+令狐冲摇	ling hu chong yao	160
+令狐冲知	ling hu chong zhi	280
+令狐冲耳	ling hu chong er	140
+令狐冲见	ling hu chong jian	240
+令狐冲越	ling hu chong yue	140
+令狐冲身	ling hu chong shen	300
+令狐冲转	ling hu chong zhuan	260
+令狐冲连	ling hu chong lian	100
+令行禁止	ling xing jin zhi	380
+以不变应万变	yi bu bian ying wan bian	800
+以偏概全	yi pian gai quan	360
+以儆效尤	yi jing xiao you	220
+以势压人	yi shi ya ren	100
+以及人之老	yi ji ren zhi lao	120
+以和为贵	yi he wei gui	160
+以备不测	yi bei bu ce	220
+以天下为己任	yi tian xia wei ji ren	520
+以夷制夷	yi yi zhi yi	200
+以小人之心	yi xiao ren zhi xin	380
+以小见大	yi xiao jian da	160
+以工代赈	yi gong dai zhen	280
+以强凌弱	yi qiang ling ruo	120
+以德报怨	yi de bao yuan	320
+以德服人	yi de fu ren	240
+以手加额	yi shou jia e	160
+以文会友	yi wen hui you	220
+以暴易暴	yi bao yi bao	160
+以民为本	yi min wei ben	200
+以泪洗面	yi lei xi mian	340
+以讹传讹	yi e chuan e	320
+以诚相待	yi cheng xiang dai	320
+以身殉职	yi shen xun zhi	280
+以身许国	yi shen xu guo	340
+以身试法	yi shen shi fa	260
+以邻为壑	yi lin wei he	120
+价格昂贵	jia ge ang gui	100
+任人摆布	ren ren bai bu	220
+任其自然	ren qi zi ran	320
+任重而道远	ren zhong er dao yuan	460
+企业管理者	qi ye guan li zhe	880
+企业经营者	qi ye jing ying zhe	480
+休戚与共	xiu qi yu gong	220
+休闲地	xiu xian di	180
+休闲游戏	xiu xian you xi	360
+休闲鞋	xiu xian xie	100
+众口一辞	zhong kou yi ci	240
+众口铄金	zhong kou shuo jin	120
+众寡不敌	zhong gua bu di	340
+众怒难犯	zhong nu nan fan	140
+众星拱月	zhong xing gong yue	100
+众说不一	zhong shuo bu yi	240
+优哉游哉	you zai you zai	380
+优胜劣败	you sheng lie bai	380
+传世之作	chuan shi zhi zuo	280
+传家之宝	chuan jia zhi bao	220
+传道授业	chuan dao shou ye	220
+伤停补时	shang ting bu shi	100
+伯克利分校	bo ke li fen xiao	500
+伸手不见五指	shen shou bu jian wu zhi	1300
+似然比	shi ran bi	120
+但求无过	dan qiu wu guo	220
+低人一等	di ren yi deng	360
+低声细语	di sheng xi yu	120
+低头不见抬头见	di tou bu jian tai tou jian	160
+低等动物	di deng dong wu	340
+体贴入微	ti tie ru wei	320
+何乐而不为	he le er bu wei	1580
+何患无辞	he huan wu ci	320
+作法自毙	zuo fa zi bi	100
+作茧自缚	zuo jian zi fu	280
+你一言我一语	ni yi yan wo yi yu	1040
+你中有我	ni zhong you wo	360
+你争我夺	ni zheng wo duo	380
+你追我赶	ni zhui wo gan	300
+佶屈聱牙	ji qu ao ya	100
+使性子	shi xing zi	220
+侃大山	kan da shan	220
+供认不讳	gong ren bu hui	300
+依依惜别	yi yi xi bie	300
+依然故我	yi ran gu wo	340
+依葫芦画瓢	yi hu lu hua piao	120
+侠肝义胆	xia gan yi dan	180
+侧目而视	ce mu er shi	260
+便宜从事	bian yi cong shi	100
+便宜行事	bian yi xing shi	320
+促膝交谈	cu xi jiao tan	100
+俗不可耐	su bu ke nai	320
+俗话说得好	su hua shuo de hao	780
+保外就医	bao wai jiu yi	280
+信息处理系统	xin xi chu li xi tong	500
+信马由缰	xin ma you jiang	140
+修葺一新	xiu qi yi xin	240
+俯仰角	fu yang jiao	220
+俯拾皆是	fu shi jie shi	180
+俯视图	fu shi tu	100
+俯首听命	fu shou ting ming	240
+俯首称臣	fu shou cheng chen	280
+倒打一耙	dao da yi pa	200
+倒挂金钩	dao gua jin gou	100
+倒插门	dao cha men	220
+倒春寒	dao chun han	220
+倒栽葱	dao zai cong	340
+倒海翻江	dao hai fan jiang	180
+倒背如流	dao bei ru liu	320
+候风地动仪	hou feng di dong yi	400
+借古讽今	jie gu feng jin	340
+借酒浇愁	jie jiu jiao chou	220
+债务缠身	zhai wu chan shen	100
+值不值得	zhi bu zhi de	280
+值得一提的是	zhi de yi ti de shi	3560
+倾巢出动	qing chao chu dong	240
+倾心吐胆	qing xin tu dan	120
+偃武修文	yan wu xiu wen	160
+假恶丑	jia e chou	340
+假戏真做	jia xi zhen zuo	180
+偏听偏信	pian ting pian xin	360
+偏安一隅	pian an yi yu	180
+偏执狂	pian zhi kuang	280
+停止不前	ting zhi bu qian	160
+停薪留职	ting xin liu zhi	100
+健步如飞	jian bu ru fei	340
+健身操	jian shen cao	340
+偶一为之	ou yi wei zhi	300
+偷汉子	tou han zi	240
+偷鸡不着蚀把米	tou ji bu zhe shi ba mi	280
+傍若无人	pang ruo wu ren	120
+催人奋进	cui ren fen jin	220
+傲慢不逊	ao man bu xun	160
+傲慢无礼	ao man wu li	380
+傻头傻脑	sha tou sha nao	320
+僧多粥少	seng duo zhou shao	120
+兄弟阋墙	xiong di xi qiang	120
+充要条件	chong yao tiao jian	340
+先下手为强	xian xia shou wei qiang	1500
+先人后己	xian ren hou ji	140
+先天下之忧而忧	xian tian xia zhi you er you	380
+先天之精	xian tian zhi jing	180
+先拔头筹	xian ba tou chou	380
+先斩后奏	xian zhan hou zou	340
+先易后难	xian yi hou nan	200
+先睹为快	xian du wei kuai	220
+先知先觉	xian zhi xian jue	200
+光华木材厂	guang hua mu cai chang	2560
+光可鉴人	guang ke jian ren	220
+光未然	guang wei ran	120
+光芒万丈	guang mang wan zhang	180
+光阴荏苒	guang yin ren ran	300
+光风霁月	guang feng ji yue	180
+兔死狐悲	tu si hu bei	360
+兔死狗烹	tu si gou peng	300
+党群关系	dang qun guan xi	220
+入地无门	ru di wu men	320
+入木三分	ru mu san fen	380
+全始全终	quan shi quan zhong	100
+全攻全守	quan gong quan shou	160
+全无心肝	quan wu xin gan	160
+全球定位系统	quan qiu ding wei xi tong	960
+八九不离十	ba jiu bu li shi	660
+八抬大轿	ba tai da jiao	260
+八方支援	ba fang zhi yuan	200
+八正散	ba zheng san	140
+八路军第一一五师	ba lu jun di yi yi wu shi	340
+八面玲珑	ba mian ling long	360
+公之于世	gong zhi yu shi	180
+公报私仇	gong bao si chou	180
+公正无私	gong zheng wu si	180
+公而忘私	gong er wang si	280
+公诸于世	gong zhu yu shi	280
+公诸于众	gong zhu yu zhong	200
+六必居	liu bi ju	240
+六根清净	liu gen qing jing	260
+六道轮回	liu dao lun hui	100
+共产主义者	gong chan zhu yi zhe	1560
+共赴国难	gong fu guo nan	360
+关停并转	guan ting bing zhuan	240
+关渭贞	guan wei zhen	180
+关颖珊	guan ying shan	160
+兴利除弊	xing li chu bi	260
+兴味索然	xing wei suo ran	300
+兴犹未尽	xing you wei jin	200
+兴趣盎然	xing qu ang ran	200
+兵凶战危	bing xiong zhan wei	200
+兵家必争之地	bing jia bi zheng zhi di	6940
+兵慌马乱	bing huang ma luan	160
+兵败如山倒	bing bai ru shan dao	540
+兵连祸结	bing lian huo jie	300
+其言也善	qi yan ye shan	200
+兹事体大	zi shi ti da	200
+养兵千日	yang bing qian ri	220
+养痈遗患	yang yong yi huan	100
+养老送终	yang lao song zhong	280
+兼听则明	jian ting ze ming	120
+兼并案	jian bing an	100
+再三再四	zai san zai si	260
+冒名顶替	mao ming ding ti	240
+冒天下之大不韪	mao tian xia zhi da bu wei	640
+冒失鬼	mao shi gui	160
+军令如山	jun ling ru shan	380
+农函大	nong han da	220
+冤冤相报	yuan yuan xiang bao	120
+冤家路窄	yuan jia lu zhai	320
+冥顽不灵	ming wan bu ling	220
+冬去春来	dong qu chun lai	320
+冰冻三尺	bing dong san chi	160
+冲昏头脑	chong hun tou nao	160
+冲锋舟	chong feng zhou	360
+决一雌雄	jue yi ci xiong	240
+决无此事	jue wu ci shi	300
+决策支持系统	jue ce zhi chi xi tong	480
+决策矩阵	jue ce ju zhen	260
+决胜千里	jue sheng qian li	260
+决雌雄	jue ci xiong	220
+冷暖自知	leng nuan zi zhi	200
+冷眼相待	leng yan xiang dai	100
+凄风苦雨	qi feng ku yu	240
+几十年如一日	ji shi nian ru yi ri	540
+凡事预则立	fan shi yu ze li	140
+凤冠霞帔	feng guan xia pei	300
+凭空捏造	ping kong nie zao	340
+凸凹不平	tu ao bu ping	200
+出乎预料	chu hu yu liao	380
+出冷汗	chu leng han	200
+出出气	chu chu qi	240
+出卖灵魂	chu mai ling hun	120
+出国境	chu guo jing	260
+出家为尼	chu jia wei ni	200
+出将入相	chu jiang ru xiang	340
+出岔子	chu cha zi	340
+出差费	chu chai fei	120
+出师不利	chu shi bu li	340
+出死入生	chu si ru sheng	320
+出水芙蓉	chu shui fu rong	260
+出污泥而不染	chu wu ni er bu ran	120
+出没无常	chu mo wu chang	340
+出言无状	chu yan wu zhuang	200
+击中要害	ji zhong yao hai	260
+击打式打印机	ji da shi da yin ji	200
+刀光血影	dao guang xue ying	100
+刀山剑林	dao shan jian lin	140
+刀山火海	dao shan huo hai	240
+刀马旦	dao ma dan	160
+分久必合	fen jiu bi he	200
+分分秒秒	fen fen miao miao	200
+分子生物学	fen zi sheng wu xue	1680
+分而治之	fen er zhi zhi	360
+分花拂柳	fen hua fu liu	180
+切中时弊	qie zhong shi bi	260
+切开术	qie kai shu	240
+切肤之痛	qie fu zhi tong	360
+切身体会	qie shen ti hui	200
+刑事诉讼法	xing shi su song fa	3380
+刑满释放	xing man shi fang	320
+刚正不阿	gang zheng bu e	380
+刚直不阿	gang zhi bu e	340
+创巨痛深	chuang ju tong shen	180
+初始状态	chu shi zhuang tai	360
+初生牛犊不怕虎	chu sheng niu du bu pa hu	240
+初级中学	chu ji zhong xue	260
+初见端倪	chu jian duan ni	220
+初露头角	chu lu tou jiao	220
+判若云泥	pan ruo yun ni	140
+别具匠心	bie ju jiang xin	200
+别无二致	bie wu er zhi	160
+别无出路	bie wu chu lu	180
+别无良策	bie wu liang ce	160
+刮刮叫	gua gua jiao	140
+刮刮杂杂	gua gua za za	120
+刮脸刀	gua lian dao	100
+到期日	dao qi ri	240
+到此一游	dao ci yi you	380
+刻舟求剑	ke zhou qiu jian	240
+刻苦耐劳	ke ku nai lao	120
+刻骨仇恨	ke gu chou hen	280
+刻骨相思	ke gu xiang si	160
+削足适履	xue zu shi lv	220
+前倨后恭	qian ju hou gong	120
+前堵后追	qian du hou zhui	380
+前怕狼后怕虎	qian pa lang hou pa hu	180
+前思后想	qian si hou xiang	180
+前所未闻	qian suo wei wen	360
+前程万里	qian cheng wan li	120
+前空翻	qian kong fan	100
+前言不搭后语	qian yan bu da hou yu	240
+前车可鉴	qian che ke jian	120
+剑齿虎	jian chi hu	160
+剩余价值率	sheng yu jia zhi lv	8700
+剩余劳动力	sheng yu lao dong li	580
+劈头盖脑	pi tou gai nao	180
+劈波斩浪	pi bo zhan lang	180
+力大无比	li da wu bi	120
+力所不及	li suo bu ji	220
+力气活	li qi huo	240
+力竭声嘶	li jie sheng si	100
+功到自然成	gong dao zi ran cheng	200
+功夫不负有心人	gong fu bu fu you xin ren	460
+功能齐全	gong neng qi quan	300
+功莫大焉	gong mo da yan	120
+加减乘除	jia jian cheng chu	320
+加油添醋	jia you tian cu	260
+动人心弦	dong ren xin xian	340
+动如脱兔	dong ru tuo tu	260
+动干戈	dong gan ge	280
+动荡不定	dong dang bu ding	240
+动辄得咎	dong zhe de jiu	220
+助人为乐	zhu ren wei le	380
+劫掠一空	jie lve yi kong	140
+劳其筋骨	lao qi jin gu	180
+劳动人民文化宫	lao dong ren min wen hua gong	15500
+劳动价值论	lao dong jia zhi lun	520
+劳动密集型	lao dong mi ji xing	2360
+劳动生产率	lao dong sheng chan lv	7140
+劳役地租	lao yi di zu	360
+势单力薄	shi dan li bao	360
+势在必得	shi zai bi dei	300
+势大力沉	shi da li chen	160
+势所必然	shi suo bi ran	260
+勇猛精进	yong meng jing jin	240
+勤俭建国	qin jian jian guo	280
+勤俭持家	qin jian chi jia	280
+勤学苦练	qin xue ku lian	320
+勾肩搭背	gou jian da bei	160
+勾魂摄魄	gou hun she po	140
+勿庸置疑	wu yong zhi yi	180
+匀速运动	yun su yun dong	300
+包打天下	bao da tian xia	240
+包罗万有	bao luo wan you	140
+化公为私	hua gong wei si	280
+化发展	hua fa zhan	280
+化学肥料	hua xue fei liao	360
+化干戈为玉帛	hua gan ge wei yu bo	260
+化腐朽为神奇	hua fu xiu wei shen qi	200
+化骨绵	hua gu mian	200
+北方话	bei fang hua	280
+北领地	bei ling di	320
+匠心独具	jiang xin du ju	120
+匠心独运	jiang xin du yun	320
+匹马单枪	pi ma dan qiang	180
+十八般兵器	shi ba ban bing qi	240
+十八般武艺	shi ba ban wu yi	580
+十室九空	shi shi jiu kong	280
+十年怕井绳	shi nian pa jing sheng	200
+十指关	shi zhi guan	200
+十里八乡	shi li ba xiang	360
+千伶百俐	qian ling bai li	140
+千军易得	qian jun yi de	100
+千古不变	qian gu bu bian	100
+千古佳话	qian gu jia hua	160
+千叮万嘱	qian ding wan zhu	300
+千叮咛万嘱咐	qian ding ning wan zhu fu	380
+千回百转	qian hui bai zhuan	220
+千夫所指	qian fu suo zhi	280
+千山万壑	qian shan wan he	140
+千思万想	qian si wan xiang	180
+千条万条	qian tiao wan tiao	260
+千秋万岁	qian qiu wan sui	220
+千秋大业	qian qiu da ye	160
+千载一时	qian zai yi shi	100
+千里之堤	qian li zhi di	120
+千里之行	qian li zhi xing	120
+千里姻缘一线牵	qian li yin yuan yi xian qian	160
+千门万户	qian men wan hu	240
+千难万险	qian nan wan xian	340
+半吊子	ban diao zi	340
+半封建社会	ban feng jian she hui	2040
+半明半暗	ban ming ban an	220
+半梦半醒	ban meng ban xing	160
+半脱产	ban tuo chan	100
+半自给	ban zi ji	120
+半自耕农	ban zi geng nong	120
+华灯初上	hua deng chu shang	240
+卑鄙龌龊	bei bi wo chuo	320
+单口相声	dan kou xiang sheng	140
+单门独户	dan men du hu	100
+卖身投靠	mai shen tou kao	300
+南征北讨	nan zheng bei tao	160
+南腔北调	nan qiang bei diao	240
+博古通今	bo gu tong jin	360
+博大胸怀	bo da xiong huai	100
+卧不安	wo bu an	120
+卯是卯	mao shi mao	120
+危如累卵	wei ru lei luan	240
+危急存亡	wei ji cun wang	180
+即以其人之道	ji yi qi ren zhi dao	240
+卷层云	juan ceng yun	260
+卷扬机	juan yang ji	200
+卷铺盖	juan pu gai	360
+卷铺盖走人	juan pu gai zou ren	100
+卸磨杀驴	xie mo sha lv	100
+历久不衰	li jiu bu shuai	200
+历历可数	li li ke shu	100
+历史博物馆	li shi bo wu guan	2000
+历史唯物主义	li shi wei wu zhu yi	3100
+历尽沧桑	li jin cang sang	280
+历所闻	li suo wen	100
+历经沧桑	li jing cang sang	140
+厉兵秣马	li bing mo ma	220
+厚此薄彼	hou ci bo bi	300
+厚积薄发	hou ji bo fa	240
+原子反应堆	yuan zi fan ying dui	220
+原教旨主义	yuan jiao zhi zhu yi	460
+去伪存真	qu wei cun zhen	280
+去粗取精	qu cu qu jing	240
+参差错落	cen ci cuo luo	160
+参数传递	can shu chuan di	300
+又哭又闹	you ku you nao	340
+反其道而行之	fan qi dao er xing zhi	780
+反函数	fan han shu	340
+反唇相稽	fan chun xiang ji	340
+反复推敲	fan fu tui qiao	340
+反科学	fan ke xue	220
+反躬自省	fan gong zi xing	120
+反面人物	fan mian ren wu	360
+发令枪	fa ling qiang	280
+发声器	fa sheng qi	300
+发奋图强	fa fen tu qiang	320
+发展中国家	fa zhan zhong guo jia	22700
+发展性	fa zhan xing	360
+发展权	fa zhan quan	340
+发展经济学	fa zhan jing ji xue	200
+发愤图强	fa fen tu qiang	300
+发慈悲	fa ci bei	260
+发横财	fa heng cai	240
+发生学	fa sheng xue	340
+发神经	fa shen jing	240
+发财梦	fa cai meng	200
+发货票	fa huo piao	320
+发达县	fa da xian	260
+发酒疯	fa jiu feng	240
+取之于民	qu zhi yu min	140
+取信于人	qu xin yu ren	100
+取信于民	qu xin yu min	340
+受之有愧	shou zhi you kui	220
+变幻无常	bian huan wu chang	160
+变幻无穷	bian huan wu qiong	360
+变温动物	bian wen dong wu	300
+变生不测	bian sheng bu ce	360
+变着法	bian zhao fa	380
+口不择言	kou bu ze yan	320
+口出怨言	kou chu yuan yan	340
+口出狂言	kou chu kuang yan	320
+口口相传	kou kou xiang chuan	120
+口服心服	kou fu xin fu	380
+口碑载道	kou bei zai dao	100
+口腹之欲	kou fu zhi yu	100
+口蜜腹剑	kou mi fu jian	260
+口诛笔伐	kou zhu bi fa	300
+古生物学家	gu sheng wu xue jia	640
+古稀之年	gu xi zhi nian	260
+句子成分	ju zi cheng fen	320
+另有所指	ling you suo zhi	200
+另眼相待	ling yan xiang dai	140
+另请高明	ling qing gao ming	160
+另谋高就	ling mou gao jiu	200
+只争朝夕	zhi zheng zhao xi	360
+只可意会	zhi ke yi hui	300
+只字未提	zhi zi wei ti	360
+只怕有心人	zhi pa you xin ren	140
+只欠东风	zhi qian dong feng	280
+只缘身在此山中	zhi yuan shen zai ci shan zhong	120
+只许州官放火	zhi xu zhou guan fang huo	100
+只说不做	zhi shuo bu zuo	100
+只身一人	zhi shen yi ren	260
+叫好声	jiao hao sheng	360
+召之即来	zhao zhi ji lai	200
+叮当作响	ding dang zuo xiang	280
+可以攻玉	ke yi gong yu	140
+可变性	ke bian xing	220
+可口可乐公司	ke kou ke le gong si	520
+可可粉	ke ke fen	280
+可敬可佩	ke jing ke pei	260
+可望而不可即	ke wang er bu ke ji	260
+可望而不可及	ke wang er bu ke ji	460
+可比价格	ke bi jia ge	220
+可移植性	ke yi zhi xing	320
+可行性研究	ke xing xing yan jiu	1040
+史不绝书	shi bu jue shu	160
+史静寰	shi jing huan	140
+右佥都御史	you qian dou yu shi	700
+司马昭之心	si ma zhao zhi xin	140
+吃一堑	chi yi qian	260
+吃一堑长一智	chi yi qian zhang yi zhi	140
+吃不了兜着走	chi bu liao dou zhe zou	920
+吃力不讨好	chi li bu tao hao	300
+吃大锅饭	chi da guo fan	280
+吃官司	chi guan si	320
+吃干饭	chi gan fan	300
+吃得消	chi de xiao	220
+吃独食	chi du shi	120
+吃豆腐	chi dou fu	200
+吃软不吃硬	chi ruan bu chi ying	120
+吃香的喝辣的	chi xiang de he la de	200
+各不相让	ge bu xiang rang	260
+各人自扫门前雪	ge ren zi sao men qian xue	120
+各奔前程	ge ben qian cheng	220
+各持己见	ge chi ji jian	180
+各显其能	ge xian qi neng	200
+各有利弊	ge you li bi	260
+各色各样	ge se ge yang	340
+各行其事	ge xing qi shi	160
+各负其责	ge fu qi ze	360
+吆五喝六	yao wu he liu	300
+合家欢	he jia huan	240
+合成革	he cheng ge	360
+合纵连横	he zong lian heng	280
+吉人自有天相	ji ren zi you tian xiang	220
+同余式	tong yu shi	300
+同床共枕	tong chuang gong zhen	320
+同心合意	tong xin he yi	100
+同心戮力	tong xin lu li	240
+同根词	tong gen ci	320
+同气相求	tong qi xiang qiu	140
+名下无虚	ming xia wu xu	280
+名不符实	ming bu fu shi	140
+名不见经传	ming bu jian jing zhuan	1080
+名垂千古	ming chui qian gu	180
+名声在外	ming sheng zai wai	340
+名师出高徒	ming shi chu gao tu	160
+名扬四海	ming yang si hai	360
+名重一时	ming zhong yi shi	360
+后天下之乐而乐	hou tian xia zhi le er le	360
+后悔不迭	hou hui bu die	180
+后悔无及	hou hui wu ji	220
+后浪推前浪	hou lang tui qian lang	140
+后现代主义	hou xian dai zhu yi	600
+后继无人	hou ji wu ren	320
+吐露真情	tu lu zhen qing	220
+君子一言	jun zi yi yan	340
+君子好逑	jun zi hao qiu	100
+吞云吐雾	tun yun tu wu	320
+吞舟之鱼	tun zhou zhi yu	100
+吟风弄月	yin feng nong yue	120
+否极泰来	pi ji tai lai	300
+含糊其词	han hu qi ci	280
+含苞待放	han bao dai fang	380
+含苞欲放	han bao yu fang	200
+听其自然	ting qi zi ran	220
+吴楚七国之乱	wu chu qi guo zhi luan	500
+吹大气	chui da qi	180
+吹打乐	chui da le	300
+吹气如兰	chui qi ru lan	240
+吹灰之力	chui hui zhi li	180
+吹胡子瞪眼	chui hu zi deng yan	360
+周期函数	zhou qi han shu	240
+呱呱坠地	gu gu zhui di	220
+味同嚼蜡	wei tong jiao la	240
+呼吁书	hu yu shu	220
+呼唤声	hu huan sheng	140
+呼幺喝六	hu yao he liu	120
+呼救声	hu jiu sheng	180
+呼朋唤友	hu peng huan you	100
+咄咄怪事	duo duo guai shi	260
+咆哮如雷	pao xiao ru lei	280
+和气生财	he qi sheng cai	280
+和而不同	he er bu tong	200
+和衣而卧	he yi er wo	160
+和风细雨	he feng xi yu	280
+咫尺天涯	zhi chi tian ya	280
+哀乐声	ai le sheng	120
+哀兵必胜	ai bing bi sheng	100
+哀哀欲绝	ai ai yu jue	100
+哀而不伤	ai er bu shang	100
+哀鸿遍野	ai hong bian ye	140
+哄然大笑	hong ran da xiao	320
+响应分析	xiang ying fen xi	100
+哑巴吃黄连	ya ba chi huang lian	180
+哭天喊地	ku tian han di	140
+哭天抢地	ku tian qiang di	200
+哭天抹泪	ku tian mo lei	120
+哭泣声	ku qi sheng	380
+唇亡齿寒	chun wang chi han	320
+唇红齿白	chun hong chi bai	280
+唇齿相依	chun chi xiang yi	220
+唯其如此	wei qi ru ci	280
+唯命是从	wei ming shi cong	240
+唯心主义者	wei xin zhu yi zhe	400
+唯才是举	wei cai shi ju	140
+唯物主义者	wei wu zhu yi zhe	1160
+唯物辩证法	wei wu bian zheng fa	1200
+唱白脸	chang bai lian	200
+唱红脸	chang hong lian	220
+啃书本	ken shu ben	200
+商品生产者	shang pin sheng chan zhe	1740
+啸聚山林	xiao ju shan lin	240
+啼饥号寒	ti ji hao han	220
+善始善终	shan shi shan zhong	340
+善有善报	shan you shan bao	300
+善罢干休	shan ba gan xiu	100
+善莫大焉	shan mo da yan	340
+喜上加喜	xi shang jia xi	300
+喜不自禁	xi bu zi jin	280
+喜忧参半	xi you can ban	220
+喜来登	xi lai deng	300
+喜结良缘	xi jie liang yuan	320
+喧嚣声	xuan xiao sheng	100
+喷云吐雾	pen yun tu wu	240
+喷薄而出	pen bo er chu	340
+嗲声嗲气	die sheng die qi	380
+嗷嗷待哺	ao ao dai bu	320
+嘻皮笑脸	xi pi xiao lian	300
+器宇轩昂	qi yu xuan ang	200
+囊中羞涩	nang zhong xiu se	240
+四两拨千斤	si liang bo qian jin	640
+四仰八叉	si yang ba cha	280
+四位一体	si wei yi ti	220
+四分五落	si fen wu luo	180
+四大名著	si da ming zhu	300
+四大皆空	si da jie kong	380
+四平八稳	si ping ba wen	340
+四战之地	si zhan zhi di	120
+四脚朝天	si jiao chao tian	200
+四舍五入	si she wu ru	100
+四逆汤	si ni tang	100
+四部备要	si bu bei yao	280
+四面受敌	si mian shou di	300
+四顾无人	si gu wu ren	260
+回光反照	hui guang fan zhao	100
+回嗔作喜	hui chen zuo xi	240
+回天之力	hui tian zhi li	300
+回天无力	hui tian wu li	180
+回归热	hui gui re	100
+回顾展	hui gu zhan	320
+因人制宜	yin ren zhi yi	100
+因人成事	yin ren cheng shi	140
+因公殉职	yin gong xun zhi	120
+因利乘便	yin li cheng bian	120
+因时制宜	yin shi zhi yi	260
+因时因地	yin shi yin di	160
+囤积居奇	tun ji ju qi	280
+囫囵吞枣	hu lun tun zao	260
+困兽犹斗	kun shou you dou	300
+固若金汤	gu ruo jin tang	380
+国仇家恨	guo chou jia hen	100
+国际原子能机构	guo ji yuan zi neng ji gou	1100
+图形处理	tu xing chu li	220
+图穷匕见	tu qiong bi xian	120
+土建工程	tu jian gong cheng	240
+土疙瘩	tu ge da	280
+在所不计	zai suo bu ji	160
+在线杀毒	zai xian sha du	280
+地理信息系统	di li xin xi xi tong	580
+坎坷不平	kan ke bu ping	240
+坐不改姓	zuo bu gai xing	140
+坐井观天	zuo jing guan tian	300
+坐卧不宁	zuo wo bu ning	280
+坐困愁城	zuo kun chou cheng	140
+坐地分赃	zuo di fen zang	100
+坐山观虎斗	zuo shan guan hu dou	340
+坐山雕	zuo shan diao	120
+坐怀不乱	zuo huai bu luan	140
+坐收渔利	zuo shou yu li	100
+坐而论道	zuo er lun dao	280
+坐视不救	zuo shi bu jiu	160
+坐视不管	zuo shi bu guan	220
+坐骨神经	zuo gu shen jing	180
+坑蒙拐骗	keng meng guai pian	220
+坚信不疑	jian xin bu yi	260
+坚如磐石	jian ru pan shi	260
+坚强不屈	jian qiang bu qu	140
+坚忍不拔	jian ren bu ba	300
+坛坛罐罐	tan tan guan guan	280
+坦然自若	tan ran zi ruo	180
+坦白从宽	tan bai cong kuan	340
+坦诚相见	tan cheng xiang jian	120
+垂垂老矣	chui chui lao yi	140
+垂暮之年	chui mu zhi nian	380
+垂涎三尺	chui xian san chi	300
+垂涎欲滴	chui xian yu di	360
+垂直扫描频率	chui zhi sao miao pin lv	1120
+垂直面	chui zhi mian	200
+塞翁失马	sai weng shi ma	200
+填平补齐	tian ping bu qi	100
+墙倒众人推	qiang dao zhong ren tui	180
+墙头马上	qiang tou ma shang	140
+墨迹未干	mo ji wei gan	260
+壁垒森严	bi lei sen yan	120
+士为知己者死	shi wei zhi ji zhe si	320
+壮心不已	zhuang xin bu yi	180
+壮志未酬	zhuang zhi wei chou	360
+壮怀激烈	zhuang huai ji lie	240
+声名大噪	sheng ming da zao	260
+声名远播	sheng ming yuan bo	380
+声名鹊起	sheng ming que qi	240
+声誉鹊起	sheng yu que qi	280
+处之泰然	chu zhi tai ran	260
+处乱不惊	chu luan bu jing	100
+处理过程	chu li guo cheng	320
+备而不用	bei er bu yong	200
+复合肥料	fu he fei liao	240
+夕阳红	xi yang hong	340
+多一事不如少一事	duo yi shi bu ru shao yi shi	280
+多变性	duo bian xing	260
+多处理器	duo chu li qi	200
+多处理机系统	duo chu li ji xi tong	240
+多复变	duo fu bian	240
+多头管理	duo tou guan li	200
+多姿多采	duo zi duo cai	100
+多媒体技术	duo mei ti ji shu	840
+多媒体通信	duo mei ti tong xin	260
+多彩多姿	duo cai duo zi	360
+多数决定	duo shu jue ding	360
+多汗症	duo han zheng	260
+多管齐下	duo guan qi xia	340
+多级火箭	duo ji huo jian	240
+多行不义必自毙	duo xing bu yi bi zi bi	240
+多言多语	duo yan duo yu	160
+多谋善断	duo mou shan duan	300
+夜不成寐	ye bu cheng mei	100
+夜不能寐	ye bu neng mei	380
+夜半更深	ye ban geng shen	120
+夜大学	ye da xue	280
+夜有所梦	ye you suo meng	180
+夜郎自大	ye lang zi da	240
+夜阑人静	ye lan ren jing	140
+夜静更深	ye jing geng shen	140
+大中小学	da zhong xiao xue	220
+大人先生	da ren xian sheng	220
+大前天	da qian tian	380
+大厦将倾	da sha jiang qing	320
+大发慈悲	da fa ci bei	320
+大后天	da hou tian	140
+大喜之日	da xi zhi ri	120
+大喜事	da xi shi	380
+大喜大悲	da xi da bei	140
+大回转	da hui zhuan	280
+大大减少	da da jian shao	160
+大天白日	da tian bai ri	120
+大好河山	da hao he shan	380
+大幅度提高	da fu du ti gao	300
+大开方便之门	da kai fang bian zhi men	240
+大张挞伐	da zhang ta fa	300
+大快朵颐	da kuai duo yi	260
+大显神通	da xian shen tong	260
+大梦初醒	da meng chu xing	240
+大田作物	da tian zuo wu	200
+大白于天下	da bai yu tian xia	260
+大笑不止	da xiao bu zhi	260
+大而化之	da er hua zhi	180
+大而无当	da er wu dang	320
+大脑神经	da nao shen jing	260
+大腹便便	da fu pian pian	300
+大致说来	da zhi shuo lai	280
+大花脸	da hua lian	340
+大谬不然	da miu bu ran	260
+大逆无道	da ni wu dao	100
+大陆性气候	da lu xing qi hou	3880
+大雨如注	da yu ru zhu	320
+大鱼吃小鱼	da yu chi xiao yu	280
+天下兴亡	tian xia xing wang	300
+天下无难事	tian xia wu nan shi	120
+天下第一关	tian xia di yi guan	220
+天与人归	tian yu ren gui	100
+天之骄子	tian zhi jiao zi	360
+天作之合	tian zuo zhi he	200
+天公不作美	tian gong bu zuo mei	140
+天兵天将	tian bing tian jiang	240
+天塌地陷	tian ta di xian	300
+天外来客	tian wai lai ke	160
+天外飞来	tian wai fei lai	220
+天怒人怨	tian nu ren yuan	380
+天愁地惨	tian chou di can	140
+天打雷劈	tian da lei pi	200
+天授礼法延祚	tian shou li fa yan zuo	400
+天摇地动	tian yao di dong	240
+天无绝人之路	tian wu jue ren zhi lu	780
+天昏地黑	tian hun di hei	100
+天有不测风云	tian you bu ce feng yun	660
+天涯若比邻	tian ya ruo bi lin	160
+天渊之别	tian yuan zhi bie	140
+天理不容	tian li bu rong	220
+天知地知	tian zhi di zhi	280
+天突穴	tian tu xue	280
+天荒地老	tian huang di lao	140
+天虚道人	tian xu dao ren	100
+天造地设	tian zao di she	380
+天道好还	tian dao hao huan	100
+天高任鸟飞	tian gao ren niao fei	160
+天高气爽	tian gao qi shuang	140
+太岁头上动土	tai sui tou shang dong tu	500
+失不再来	shi bu zai lai	100
+失之千里	shi zhi qian li	120
+失节事大	shi jie shi da	100
+失道寡助	shi dao gua zhu	100
+头昏目眩	tou hun mu xuan	140
+头昏脑涨	tou hun nao zhang	220
+头疼脑热	tou teng nao re	360
+头角峥嵘	tou jiao zheng rong	120
+夸大其辞	kua da qi ci	240
+夹叙夹议	jia xu jia yi	240
+奄奄待毙	yan yan dai bi	100
+奇思妙想	qi si miao xiang	160
+奇技淫巧	qi ji yin qiao	200
+奉命唯谨	feng ming wei jin	140
+奋勇争先	fen yong zheng xian	240
+奋勇当先	fen yong dang xian	200
+奋笔疾书	fen bi ji shu	360
+奋起直追	fen qi zhi zhui	300
+女大当嫁	nv da dang jia	320
+好事不出门	hao shi bu chu men	220
+好事之徒	hao shi zhi tu	340
+好事多磨	hao shi duo mo	220
+好人家	hao ren jia	340
+好八连	hao ba lian	100
+好听话	hao ting hua	240
+好心不得好报	hao xin bu de hao bao	100
+好心好意	hao xin hao yi	360
+好心肠	hao xin chang	340
+好榜样	hao bang yang	220
+好汉不吃眼前亏	hao han bu chi yan qian kui	420
+好言好语	hao yan hao yu	220
+好逸恶劳	hao yi wu lao	320
+好酒贪杯	hao jiu tan bei	140
+如丧考妣	ru sang kao bi	280
+如临深渊	ru lin shen yuan	320
+如入无人之境	ru ru wu ren zhi jing	980
+如履平地	ru lv ping di	300
+如意杯	ru yi bei	280
+如有所失	ru you suo shi	160
+如期而至	ru qi er zhi	140
+如梦如幻	ru meng ru huan	320
+如梦方醒	ru meng fang xing	320
+如沐春风	ru mu chun feng	220
+如箭在弦	ru jian zai xian	120
+如花美眷	ru hua mei juan	120
+如若不然	ru ruo bu ran	140
+如诗如画	ru shi ru hua	320
+如鲠在喉	ru geng zai hou	100
+妄自菲薄	wang zi fei bo	360
+妒贤嫉能	du xian ji neng	100
+妖言惑众	yao yan huo zhong	340
+妙手回春	miao shou hui chun	300
+妙手空空	miao shou kong kong	220
+妙笔生花	miao bi sheng hua	100
+妙语如珠	miao yu ru zhu	100
+始乱终弃	shi luan zhong qi	240
+始于足下	shi yu zu xia	120
+姑妄听之	gu wang ting zhi	100
+姜渭渔	jiang wei yu	140
+威信扫地	wei xin sao di	120
+威武不屈	wei wu bu qu	140
+威胁利诱	wei xie li you	120
+威风扫地	wei feng sao di	140
+娇声道	jiao sheng dao	100
+娇小玲珑	jiao xiao ling long	240
+娇艳欲滴	jiao yan yu di	280
+娓娓动听	wei wei dong ting	300
+娓娓而谈	wei wei er tan	120
+婆说婆有理	po shuo po you li	240
+嫁祸于人	jia huo yu ren	240
+嫉贤妒能	ji xian du neng	160
+嫌贫爱富	xian pin ai fu	200
+嫦娥奔月	chang e ben yue	300
+嬉笑怒骂	xi xiao nu ma	340
+子丑寅卯	zi chou yin mao	340
+孑然一身	jie ran yi shen	320
+字字句句	zi zi ju ju	140
+季风雨	ji feng yu	280
+孤儿寡妇	gu er gua fu	300
+孤军作战	gu jun zuo zhan	300
+孤立无助	gu li wu zhu	180
+孤芳自赏	gu fang zi shang	380
+孤苦无依	gu ku wu yi	160
+孤苦零丁	gu ku ling ding	100
+孤魂野鬼	gu hun ye gui	260
+学到老	xue dao lao	200
+学徒工	xue tu gong	220
+学无止境	xue wu zhi jing	340
+学有所成	xue you suo cheng	240
+学然后知不足	xue ran hou zhi bu zu	120
+学而不厌	xue er bu yan	100
+学而优则仕	xue er you ze shi	300
+孰料	shu liao	300
+孰是孰非	shu shi shu fei	300
+宁可信其有	ning ke xin qi you	420
+宁折不弯	ning zhe bu wan	200
+宁缺毋滥	ning que wu lan	100
+宁远之战	ning yuan zhi zhan	240
+守土有责	shou tu you ze	380
+守夜人	shou ye ren	200
+守活寡	shou huo gua	260
+安享晚年	an xiang wan nian	120
+安安心心	an an xin xin	220
+安排表	an pai biao	300
+安然无事	an ran wu shi	160
+安贫乐道	an pin le dao	140
+安身之地	an shen zhi di	160
+安身之处	an shen zhi chu	240
+完事大吉	wan shi da ji	120
+完好无缺	wan hao wu que	240
+完璧归赵	wan bi gui zhao	200
+官僚资本主义	guan liao zi ben zhu yi	720
+定位系统	ding wei xi tong	200
+宝刀不老	bao dao bu lao	140
+实时处理	shi shi chu li	220
+实逼处此	shi bi chu ci	200
+客观唯心主义	ke guan wei xin zhu yi	640
+害人不浅	hai ren bu qian	280
+宵衣旰食	xiao yi gan shi	380
+家丑不可外扬	jia chou bu ke wai yang	240
+家徒四壁	jia tu si bi	260
+家道中落	jia dao zhong luo	340
+宽敞明亮	kuan chang ming liang	220
+宾至如归	bin zhi ru gui	340
+寅吃卯粮	yin chi mao liang	120
+富贵不能淫	fu gui bu neng yin	100
+寓意深长	yu yi shen chang	100
+察颜观色	cha yan guan se	280
+寡廉鲜耻	gua lian xian chi	280
+寡言少语	gua yan shao yu	100
+寥寥可数	liao liao ke shu	220
+寥若晨星	liao ruo chen xing	240
+寸土寸金	cun tu cun jin	380
+寸土必争	cun tu bi zheng	220
+寸断	cun duan	360
+寸有所长	cun you suo chang	120
+寸步不让	cun bu bu rang	300
+寸步难移	cun bu nan yi	160
+寸草不留	cun cao bu liu	120
+对流云	dui liu yun	200
+对空射击	dui kong she ji	340
+对簿公堂	dui bu gong tang	300
+寻呼机	xun hu ji	220
+寻呼网	xun hu wang	120
+寻寻觅觅	xun xun mi mi	360
+寻常事	xun chang shi	200
+寻根究底	xun gen jiu di	380
+寻章摘句	xun zhang zhai ju	100
+寻花问柳	xun hua wen liu	360
+封不平	feng bu ping	340
+封土堆	feng tu dui	320
+封妻荫子	feng qi yin zi	320
+封官许愿	feng guan xu yuan	140
+封神演义	feng shen yan yi	300
+封资修	feng zi xiu	240
+将功折罪	jiang gong zhe zui	380
+将功补过	jiang gong bu guo	340
+将相和	jiang xiang he	240
+尊老爱幼	zun lao ai you	380
+小不忍则乱大谋	xiao bu ren ze luan da mou	320
+小不点儿	xiao bu dian er	200
+小买卖	xiao mai mai	280
+小事化了	xiao shi hua le	260
+小偷小摸	xiao tou xiao mo	200
+小到中雪	xiao dao zhong xue	240
+小巫见大巫	xiao wu jian da wu	460
+小题大作	xiao ti da zuo	320
+少不更事	shao bu geng shi	380
+少东家	shao dong jia	280
+少安毋躁	shao an wu zao	120
+少年老成	shao nian lao cheng	340
+尖嘴猴腮	jian zui hou sai	160
+尘埃云	chen ai yun	100
+尚无先例	shang wu xian li	100
+尸骨未寒	shi gu wei han	200
+尺有所短	chi you suo duan	120
+尽在不言中	jin zai bu yan zhong	200
+尽心尽意	jin xin jin yi	180
+尽欢而散	jin huan er san	120
+尽量减少	jin liang jian shao	240
+尾大不掉	wei da bu diao	320
+层峦叠嶂	ceng luan die zhang	160
+居心不良	ju xin bu liang	140
+居无定所	ju wu ding suo	280
+屈打成招	qu da cheng zhao	120
+屡战屡胜	lv zhan lv sheng	260
+屡教不改	lv jiao bu gai	300
+屡禁不绝	lv jin bu jue	260
+屡试不第	lv shi bu di	260
+履险如夷	lv xian ru yi	240
+山不转路转	shan bu zhuan lu zhuan	100
+山摇地动	shan yao di dong	280
+山河破碎	shan he po sui	140
+山田规三生	shan tian gui san sheng	260
+山雨欲来风满楼	shan yu yu lai feng man lou	600
+岁寒三友	sui han san you	160
+峥嵘岁月	zheng rong sui yue	160
+嵌入式软件	qian ru shi ruan jian	440
+巍然屹立	wei ran yi li	300
+工作组服务器	gong zuo zu fu wu qi	200
+工工整整	gong gong zheng zheng	320
+工欲善其事	gong yu shan qi shi	160
+工艺美术品	gong yi mei shu pin	760
+工艺美术家	gong yi mei shu jia	200
+左右侧	zuo you ce	200
+左右脑	zuo you nao	100
+左手指	zuo shou zhi	100
+左躲右闪	zuo duo you shan	340
+左道旁门	zuo dao pang men	100
+巧妇难为无米之炊	qiao fu nan wei wu mi zhi chui	280
+巧舌如簧	qiao she ru huang	260
+差一点儿	cha yi dian er	300
+差不离	cha bu li	380
+差之毫厘	cha zhi hao li	140
+市井无赖	shi jing wu lai	260
+市场占有率	shi chang zhan you lv	2880
+师出无名	shi chu wu ming	100
+帝国主义者	di guo zhu yi zhe	1420
+席卷而来	xi juan er lai	320
+帮倒忙	bang dao mang	280
+常用对数	chang yong dui shu	200
+幡然醒悟	fan ran xing wu	280
+干戈扰攘	gan ge rao rang	100
+干柴烈火	gan chai lie huo	200
+干着急	gan zhao ji	300
+平假名	ping jia ming	140
+平地一声雷	ping di yi sheng lei	180
+平地而起	ping di er qi	140
+平移变换	ping yi bian huan	140
+平肝熄风	ping gan xi feng	380
+平行投影	ping xing tou ying	120
+平铺直叙	ping pu zhi xu	220
+年深月久	nian shen yue jiu	320
+年老体衰	nian lao ti shuai	200
+年老多病	nian lao duo bing	320
+年过花甲	nian guo hua jia	200
+年近花甲	nian jin hua jia	220
+年逾古稀	nian yu gu xi	300
+并无二致	bing wu er zhi	340
+并行不悖	bing xing bu bei	280
+并行执行	bing xing zhi xing	100
+广为人知	guang wei ren zhi	260
+广开言路	guang kai yan lu	280
+广阔无垠	guang kuo wu yin	220
+庐山真面目	lu shan zhen mian mu	140
+应付自如	ying fu zi ru	240
+应变计	ying bian ji	300
+应激反应	ying ji fan ying	200
+应用服务器	ying yong fu wu qi	200
+底栖生物	di qi sheng wu	360
+底气十足	di qi shi zu	380
+度君子之腹	du jun zi zhi fu	220
+庸人自扰	yong ren zi rao	320
+廉颇老矣	lian po lao yi	160
+开夜车	kai ye che	200
+开宗明义	kai zong ming yi	360
+开心颜	kai xin yan	120
+开花结实	kai hua jie shi	280
+异端邪说	yi duan xie shuo	240
+弃之可惜	qi zhi ke xi	140
+弃文就武	qi wen jiu wu	100
+弃邪归正	qi xie gui zheng	100
+弄假成真	nong jia cheng zhen	300
+弄巧反拙	nong qiao fan zhuo	360
+弄虚作假者	nong xu zuo jia zhe	240
+引人注意	yin ren zhu yi	380
+引人深思	yin ren shen si	180
+引人瞩目	yin ren zhu mu	240
+引以为自豪	yin yi wei zi hao	220
+引以为荣	yin yi wei rong	340
+引以为鉴	yin yi wei jian	100
+引以自豪	yin yi zi hao	340
+引入歧途	yin ru qi tu	220
+引吭高歌	yin hang gao ge	220
+引滦入津	yin luan ru jin	320
+引狼入室	yin lang ru shi	340
+引而不发	yin er bu fa	200
+引蛇出洞	yin she chu dong	200
+张惶失措	zhang huang shi cuo	120
+张皇失措	zhang huang shi cuo	340
+弥天大祸	mi tian da huo	120
+弥天大谎	mi tian da huang	120
+弥留之际	mi liu zhi ji	360
+弹冠相庆	tan guan xiang qing	300
+弹无虚发	dan wu xu fa	220
+强人所难	qiang ren suo nan	380
+强加于人	qiang jia yu ren	300
+强取豪夺	qiang qu hao duo	160
+强将手下无弱兵	qiang jiang shou xia wu ruo bing	260
+强扭的瓜不甜	qiang niu de gua bu tian	200
+强雄弱	qiang xiong ruo	320
+强颜欢笑	qiang yan huan xiao	360
+强龙不压地头蛇	qiang long bu ya di tou she	240
+归去来兮	gui qu lai xi	140
+归心似箭	gui xin si jian	380
+归根结柢	gui gen jie di	100
+归根结蒂	gui gen jie di	220
+当家做主	dang jia zuo zhu	360
+当局者迷	dang ju zhe mi	360
+当断不断	dang duan bu duan	240
+当牛做马	dang niu zuo ma	180
+形容憔悴	xing rong qiao cui	280
+形式系统	xing shi xi tong	260
+形影相吊	xing ying xiang diao	100
+形迹可疑	xing ji ke yi	280
+彪炳史册	biao bing shi ce	120
+彻夜未眠	che ye wei mian	160
+彻彻底底	che che di di	220
+待价而沽	dai jia er gu	240
+待字闺中	dai zi gui zhong	140
+待时而动	dai shi er dong	100
+待机而动	dai ji er dong	220
+待理不理	dai li bu li	100
+徇私枉法	xun si wang fa	180
+徒劳无功	tu lao wu gong	280
+徒唤奈何	tu huan nai he	120
+徒有其名	tu you qi ming	320
+徒步走	tu bu zou	200
+得其所哉	de qi suo zai	220
+得意忘言	de yi wang yan	100
+得意扬扬	de yi yang yang	120
+得意门生	de yi men sheng	340
+得而复失	de er fu shi	260
+得闲儿	de xian er	260
+得陇望蜀	de long wang shu	140
+得饶人处且饶人	de rao ren chu qie rao ren	400
+御敌于国门之外	yu di yu guo men zhi wai	360
+循环小数	xun huan xiao shu	240
+循环式	xun huan shi	220
+循环论	xun huan lun	220
+微生物学家	wei sheng wu xue jia	440
+微电子学	wei dian zi xue	280
+微言大义	wei yan da yi	380
+心中无数	xin zhong wu shu	340
+心仪已久	xin yi yi jiu	320
+心口不一	xin kou bu yi	340
+心口如一	xin kou ru yi	120
+心同此理	xin tong ci li	120
+心向往之	xin xiang wang zhi	380
+心如止水	xin ru zhi shui	380
+心如死灰	xin ru si hui	260
+心如铁石	xin ru tie shi	180
+心得安	xin de an	140
+心怀叵测	xin huai po ce	340
+心急如火	xin ji ru huo	100
+心惊胆寒	xin jing dan han	180
+心惊胆颤	xin jing dan zhan	220
+心慈面软	xin ci mian ruan	160
+心旌摇荡	xin jing yao dang	360
+心无旁骛	xin wu pang wu	340
+心有余而力不足	xin you yu er li bu zu	620
+心有灵犀一点通	xin you ling xi yi dian tong	280
+心比天高	xin bi tian gao	160
+心浮气躁	xin fu qi zao	380
+心潮起伏	xin chao qi fu	320
+心潮难平	xin chao nan ping	140
+心灵手巧	xin ling shou qiao	360
+心烦意躁	xin fan yi zao	120
+心焦如焚	xin jiao ru fen	140
+心神不安	xin shen bu an	360
+心细如发	xin xi ru fa	280
+心跳声	xin tiao sheng	320
+心醉神迷	xin zui shen mi	100
+心静如水	xin jing ru shui	100
+心驰神往	xin chi shen wang	260
+心黑手辣	xin hei shou la	100
+必有勇夫	bi you yong fu	180
+忍俊不住	ren jun bu zhu	180
+忍冬科	ren dong ke	140
+忍饥挨饿	ren ji ai e	320
+志在千里	zhi zai qian li	120
+志在四方	zhi zai si fang	120
+志大才疏	zhi da cai shu	160
+忘年之交	wang nian zhi jiao	200
+忙前忙后	mang qian mang hou	160
+忙里忙外	mang li mang wai	180
+忠孝不能两全	zhong xiao bu neng liang quan	160
+忠孝节义	zhong xiao jie yi	320
+忠心赤胆	zhong xin chi dan	120
+忠肝义胆	zhong gan yi dan	280
+忠言逆耳	zhong yan ni er	120
+忠贞不二	zhong zhen bu er	180
+忠贞不渝	zhong zhen bu yu	300
+忤逆不孝	wu ni bu xiao	220
+快人快语	kuai ren kuai yu	320
+快刀斩乱麻	kuai dao zhan luan ma	520
+快言快语	kuai yan kuai yu	120
+快马一鞭	kuai ma yi bian	260
+忸怩作态	niu ni zuo tai	380
+忽左忽右	hu zuo hu you	220
+怀璧其罪	huai bi qi zui	100
+怀着鬼胎	huai zhe gui tai	260
+怏怏不乐	yang yang bu le	240
+怒从心头起	nu cong xin tou qi	120
+怒形于色	nu xing yu se	340
+怒火冲天	nu huo chong tian	300
+怒目圆睁	nu mu yuan zheng	320
+怙恶不悛	hu e bu quan	220
+思绪万千	si xu wan qian	300
+思贤若渴	si xian ruo ke	120
+急不择言	ji bu ze yan	100
+急不暇择	ji bu xia ze	320
+急人之难	ji ren zhi nan	300
+急刹车	ji sha che	240
+急就章	ji jiu zhang	300
+急急如律令	ji ji ru lv ling	200
+急惊风	ji jing feng	140
+急救包	ji jiu bao	280
+急流勇进	ji liu yong jin	100
+急流勇退	ji liu yong tui	360
+急腹症	ji fu zheng	300
+急起直追	ji qi zhi zhui	200
+急难险重	ji nan xian zhong	180
+急风暴雨	ji feng bao yu	340
+急风骤雨	ji feng zhou yu	160
+怨天怨地	yuan tian yuan di	140
+怪力乱神	guai li luan shen	180
+怪声怪气	guai sheng guai qi	380
+怵目惊心	chu mu jing xin	100
+总的看	zong de kan	220
+总预算	zong yu suan	200
+恃强凌弱	shi qiang ling ruo	320
+恃才傲物	shi cai ao wu	300
+恋爱观	lian ai guan	260
+恕不奉陪	shu bu feng pei	220
+恣意妄为	zi yi wang wei	120
+恨铁不成钢	hen tie bu cheng gang	360
+恩断义绝	en duan yi jue	280
+恪尽职守	ke jin zhi shou	360
+恭喜发财	gong xi fa cai	240
+恭敬不如从命	gong jing bu ru cong ming	260
+恭维话	gong wei hua	300
+息息相通	xi xi xiang tong	320
+恶向胆边生	e xiang dan bian sheng	280
+恶声恶气	e sheng e qi	100
+恶有恶报	e you e bao	380
+恶语相向	e yu xiang xiang	140
+恶霸地主	e ba di zhu	220
+悄然无声	qiao ran wu sheng	320
+悉听尊便	xi ting zun bian	360
+悔不当初	hui bu dang chu	120
+悔之不及	hui zhi bu ji	120
+悔之无及	hui zhi wu ji	260
+悔过书	hui guo shu	240
+悔过自新	hui guo zi xin	280
+悠哉游哉	you zai you zai	200
+悠闲自在	you xian zi zai	200
+悠闲自得	you xian zi de	100
+患难见真情	huan nan jian zhen qing	120
+悬灯结彩	xuan deng jie cai	120
+悲不自胜	bei bu zi sheng	160
+悲切切	bei qie qie	100
+悲喜交加	bei xi jiao jia	260
+悲天悯人	bei tian min ren	380
+悲悲切切	bei bei qie qie	240
+悲歌慷慨	bei ge kang kai	120
+情人眼里出西施	qing ren yan li chu xi shi	180
+情场失意	qing chang shi yi	220
+情深一往	qing shen yi wang	120
+情深意切	qing shen yi qie	100
+情深意重	qing shen yi zhong	140
+惊为天人	jing wei tian ren	120
+惊人之举	jing ren zhi ju	100
+惊叹声	jing tan sheng	160
+惊喜万分	jing xi wan fen	200
+惊喜不已	jing xi bu yi	120
+惊喜交加	jing xi jiao jia	220
+惊天地	jing tian di	260
+惊天地泣鬼神	jing tian di qi gui shen	120
+惊恐万状	jing kong wan zhuang	340
+惊恐不安	jing kong bu an	340
+惊诧不已	jing cha bu yi	360
+惘然若失	wang ran ruo shi	100
+惟利是图	wei li shi tu	200
+惟命是从	wei ming shi cong	180
+惟我独尊	wei wo du zun	260
+惠而不费	hui er bu fei	120
+惨不忍闻	can bu ren wen	120
+惩恶扬善	cheng e yang shan	160
+惶惶不可终日	huang huang bu ke zhong ri	840
+惹人注目	re ren zhu mu	380
+惹火烧身	re huo shao shen	140
+惺惺惜惺惺	xing xing xi xing xing	200
+愁云惨雾	chou yun can wu	300
+愁容满面	chou rong man mian	120
+愁肠百结	chou chang bai jie	320
+意乱情迷	yi luan qing mi	360
+意兴索然	yi xing suo ran	260
+意兴阑珊	yi xing lan shan	180
+意味隽永	yi wei juan yong	100
+意在沛公	yi zai pei gong	180
+意马心猿	yi ma xin yuan	140
+愚不可及	yu bu ke ji	320
+愚公移山	yu gong yi shan	360
+感人肺腑	gan ren fei fu	240
+感慨万分	gan kai wan fen	200
+感慨系之	gan kai xi zhi	200
+愤世疾俗	fen shi ji su	120
+愤愤然	fen fen ran	360
+愤而辞职	fen er ci zhi	240
+慈眉善目	ci mei shan mu	340
+慕容复心	mu rong fu xin	200
+慕容复笑	mu rong fu xiao	220
+慷慨大方	kang kai da fang	340
+慷慨就义	kang kai jiu yi	360
+慷慨悲歌	kang kai bei ge	300
+慷慨陈辞	kang kai chen ci	220
+憨态可掬	han tai ke ju	320
+戊戌政变	wu xu zheng bian	360
+戎马生涯	rong ma sheng ya	320
+成人之美	cheng ren zhi mei	180
+成千上百	cheng qian shang bai	120
+成千成万条	cheng qian cheng wan tiao	120
+成年累月	cheng nian lei yue	280
+成败得失	cheng bai de shi	300
+我中有你	wo zhong you ni	340
+我为鱼肉	wo wei yu rou	120
+我见犹怜	wo jian you lian	100
+戒骄戒躁	jie jiao jie zao	300
+战必危	zhan bi wei	100
+战火纷飞	zhan huo fen fei	280
+战而胜	zhan er sheng	180
+截止日	jie zhi ri	140
+截长补短	jie chang bu duan	100
+戮力同心	lu li tong xin	280
+手不释卷	shou bu shi juan	280
+手到病除	shou dao bing chu	260
+手少阴心经	shou shao yin xin jing	240
+手扶拖拉机	shou fu tuo la ji	1620
+手疾眼快	shou ji yan kuai	220
+手眼通天	shou yan tong tian	180
+手足失措	shou zu shi cuo	180
+才气横溢	cai qi heng yi	120
+才疏学浅	cai shu xue qian	300
+才高八斗	cai gao ba dou	320
+扑翼机	pu yi ji	180
+打个比方	da ge bi fang	360
+打光棍	da guang gun	240
+打入冷宫	da ru leng gong	320
+打前站	da qian zhan	260
+打嘴巴	da zui ba	140
+打埋伏	da mai fu	320
+打开天窗说亮话	da kai tian chuang shuo liang hua	280
+打恭作揖	da gong zuo yi	140
+打打杀杀	da da sha sha	300
+打摆子	da bai zi	380
+打牙祭	da ya ji	260
+打破常规	da po chang gui	300
+打破沙锅问到底	da po sha guo wen dao di	200
+打秋风	da qiu feng	300
+打肿脸充胖子	da zhong lian chong pang zi	320
+打落水狗	da luo shui gou	180
+打通关	da tong guan	220
+打马虎眼	da ma hu yan	320
+打鱼人	da yu ren	280
+扣带回	kou dai hui	100
+执法不严	zhi fa bu yan	320
+执法如山	zhi fa ru shan	300
+执牛耳	zhi niu er	120
+扫堂腿	sao tang tui	200
+扬一扬	yang yi yang	160
+扬名天下	yang ming tian xia	220
+扬声大	yang sheng da	100
+扬扬得意	yang yang de yi	100
+扬长补短	yang chang bu duan	120
+扭亏解困	niu kui jie kun	100
+扶正祛邪	fu zheng qu xie	300
+扶贫办	fu pin ban	180
+扶贫县	fu pin xian	260
+技术开发区	ji shu kai fa qu	12080
+抄近路	chao jin lu	240
+抑强扶弱	yi qiang fu ruo	300
+抑菌作用	yi jun zuo yong	220
+投袂而起	tou mei er qi	340
+抖威风	dou wei feng	140
+抗压强度	kang ya qiang du	380
+抗拒从严	kang ju cong yan	260
+折戟沉沙	zhe ji chen sha	220
+抚今追昔	fu jin zhui xi	220
+抚心自问	fu xin zi wen	100
+抚掌大笑	fu zhang da xiao	240
+抛头颅	pao tou lu	340
+抢劫犯	qiang jie fan	320
+报之以李	bao zhi yi li	140
+报仇雪耻	bao chou xue chi	320
+报应不爽	bao ying bu shuang	220
+披坚执锐	pi jian zhi rui	220
+披头士	pi tou shi	200
+披挂上阵	pi gua shang zhen	320
+披红戴花	pi hong dai hua	160
+披红挂彩	pi hong gua cai	160
+披肝沥胆	pi gan li dan	280
+抬头不见低头见	tai tou bu jian di tou jian	220
+抱不平	bao bu ping	300
+抱怨声	bao yuan sheng	120
+抱成一团	bao cheng yi tuan	300
+抱打不平	bao da bu ping	120
+抱残守缺	bao can shou que	240
+抽样合格率	chou yang he ge lv	460
+抽象代数	chou xiang dai shu	360
+拉关系	la guan xi	220
+拉雪兹神父公墓	la xue zi shen fu gong mu	220
+拍摄地	pai she di	220
+拍案惊奇	pai an jing qi	260
+拒人于千里之外	ju ren yu qian li zhi wai	540
+拒绝接受	ju jue jie shou	220
+拔乎其萃	ba hu qi cui	140
+拔苗助长	ba miao zhu zhang	260
+招之即来	zhao zhi ji lai	140
+招权纳贿	zhao quan na hui	120
+招灾惹祸	zhao zai re huo	120
+拧成一股绳	ning cheng yi gu sheng	280
+拨草寻蛇	bo cao xun she	100
+择优录用	ze you lu yong	300
+拼刺刀	pin ci dao	360
+拼命三郎	pin ming san lang	300
+拼音字母	pin yin zi mu	280
+拾金不昧	shi jin bu mei	220
+拿腔拿调	na qiang na diao	340
+挂一漏万	gua yi lou wan	120
+挂羊头卖狗肉	gua yang tou mai gou rou	220
+指日可下	zhi ri ke xia	160
+指腹为婚	zhi fu wei hun	260
+指鹿为马	zhi lu wei ma	240
+按辔徐行	an pei xu xing	220
+按需分配	an xu fen pei	200
+挑大梁	tiao da liang	340
+挑灯夜战	tiao deng ye zhan	340
+挑肥拣瘦	tiao fei jian shou	320
+挖墙脚	wa qiang jiao	180
+挟天子以令诸侯	xie tian zi yi ling zhu hou	200
+挥之即去	hui zhi ji qu	240
+挥发物	hui fa wu	380
+挥汗如雨	hui han ru yu	340
+挥金如土	hui jin ru tu	240
+挥霍无度	hui huo wu du	360
+挨板子	ai ban zi	140
+挨门挨户	ai men ai hu	140
+振振有辞	zhen zhen you ci	240
+挺而走险	ting er zou xian	200
+挺胸凸肚	ting xiong tu du	180
+捉拿归案	zhuo na gui an	380
+捉贼捉赃	zhuo zei zhuo zang	140
+捏了一把汗	nie le yi ba han	320
+捡破烂	jian po lan	240
+换汤不换药	huan tang bu huan yao	420
+捭阖	bai he	140
+授予点	shou yu dian	100
+授人以柄	shou ren yi bing	340
+掌声雷动	zhang sheng lei dong	240
+掎角之势	ji jiao zhi shi	240
+掐头去尾	qia tou qu wei	120
+排难解纷	pai nan jie fen	260
+接力棒	jie li bang	300
+接力跑	jie li pao	240
+接壤处	jie rang chu	140
+接种率	jie zhong lv	280
+接风酒	jie feng jiu	220
+控制关系	kong zhi guan xi	200
+控制软件	kong zhi ruan jian	380
+推崇备至	tui chong bei zhi	320
+推己及人	tui ji ji ren	200
+推而广之	tui er guang zhi	320
+掩耳盗铃	yan er dao ling	360
+掩面而泣	yan mian er qi	140
+描眉画眼	miao mei hua yan	120
+插入语	cha ru yu	140
+插翅难逃	cha chi nan tao	220
+插翅难飞	cha chi nan fei	320
+揠苗助长	ya miao zhu zhang	180
+揭不开锅	jie bu kai guo	300
+搔首弄姿	sao shou nong zi	320
+搜肠刮肚	sou chang gua du	360
+搬弄是非	ban nong shi fei	360
+携手并肩	xie shou bing jian	220
+摄人心魄	she ren xin po	100
+摆地摊	bai di tan	340
+摆龙门阵	bai long men zhen	200
+摇唇鼓舌	yao chun gu she	120
+摇尾乞怜	yao wei qi lian	260
+摇曳多姿	yao ye duo zi	180
+摇鹅毛扇	yao e mao shan	100
+摧毁性	cui hui xing	120
+摧眉折腰	cui mei zhe yao	100
+摸不着头脑	mo bu zhao tou nao	3160
+摸着石头过河	mo zhe shi tou guo he	300
+撑竿跳高	cheng gan tiao gao	280
+撒娇撒痴	sa jiao sa chi	200
+撒手人寰	sa shou ren huan	120
+撼人心魄	han ren xin po	280
+撼天动地	han tian dong di	120
+擅离职守	shan li zhi shou	200
+操纵性	cao zong xing	380
+操纵自如	cao zong zi ru	200
+操贱业	cao jian ye	320
+擒纵机构	qin zong ji gou	220
+擒贼先擒王	qin zei xian qin wang	380
+擒贼擒王	qin zei qin wang	280
+攀龙附凤	pan long fu feng	300
+攘外必先安内	rang wai bi xian an nei	3160
+改名换姓	gai ming huan xing	260
+改天换地	gai tian huan di	140
+改恶从善	gai e cong shan	160
+改换门庭	gai huan men ting	340
+改过迁善	gai guo qian shan	260
+攻其一点	gong qi yi dian	120
+攻其不备	gong qi bu bei	220
+攻其无备	gong qi wu bei	340
+攻守同盟	gong shou tong meng	220
+攻心为上	gong xin wei shang	160
+放之四海而皆准	fang zhi si hai er jie zhun	180
+放冷箭	fang leng jian	360
+放射性元素	fang she xing yuan su	1800
+放射性核素	fang she xing he su	1980
+放手一搏	fang shou yi bo	240
+放浪形骸	fang lang xing hai	280
+放火烧山	fang huo shao shan	160
+放空炮	fang kong pao	380
+放虎归山	fang hu gui shan	220
+放言高论	fang yan gao lun	100
+放长线钓大鱼	fang chang xian diao da yu	240
+政企不分	zheng qi bu fen	260
+政治经济学	zheng zhi jing ji xue	10820
+故伎重演	gu ji chong yan	360
+故作姿态	gu zuo zi tai	200
+故态复萌	gu tai fu meng	260
+故意杀人罪	gu yi sha ren zui	320
+救人一命	jiu ren yi ming	380
+救火队员	jiu huo dui yuan	260
+救灾款	jiu zai kuan	320
+教条主义者	jiao tiao zhu yi zhe	500
+教育工作者	jiao yu gong zuo zhe	1600
+敛声屏气	lian sheng bing qi	180
+敢为人先	gan wei ren xian	120
+敢为天下先	gan wei tian xia xian	160
+敢作敢当	gan zuo gan dang	300
+敢做敢为	gan zuo gan wei	100
+敢怒不敢言	gan nu bu gan yan	200
+敢怒而不敢言	gan nu er bu gan yan	320
+敬酒不吃吃罚酒	jing jiu bu chi chi fa jiu	320
+敬鬼神而远之	jing gui shen er yuan zhi	140
+数九寒天	shu jiu han tian	120
+数以亿计	shu yi yi ji	360
+数以千万计	shu yi qian wan ji	300
+数以百万计	shu yi bai wan ji	440
+数字模拟	shu zi mo ni	140
+数据共享	shu ju gong xiang	200
+数据处理系统	shu ju chu li xi tong	340
+数理经济学	shu li jing ji xue	540
+敲山震虎	qiao shan zhen hu	320
+敲敲打打	qiao qiao da da	220
+敲诈勒索罪	qiao zha le suo zui	100
+敲边鼓	qiao bian gu	160
+敷衍塞责	fu yan se ze	180
+文人相轻	wen ren xiang qing	220
+文恬武嬉	wen tian wu xi	100
+文明冲突论	wen ming chong tu lun	100
+文艺工作者	wen yi gong zuo zhe	3280
+文艺批评	wen yi pi ping	340
+文过饰非	wen guo shi fei	240
+斗鸡走狗	dou ji zou gou	160
+断井颓垣	duan jing tui yuan	100
+断垣残壁	duan yuan can bi	140
+断壁残垣	duan bi can yuan	300
+断头将军	duan tou jiang jun	120
+新仇旧恨	xin chou jiu hen	140
+新学伪经	xin xue wei jing	300
+新官上任三把火	xin guan shang ren san ba huo	200
+新实在论	xin shi zai lun	340
+新来乍到	xin lai zha dao	360
+新民主主义论	xin min zhu zhu yi lun	500
+方寸已乱	fang cun yi luan	100
+方言土语	fang yan tu yu	180
+旁听生	pang ting sheng	160
+旁系亲属	pang xi qin shu	200
+旌旗招展	jing qi zhao zhan	240
+旖旎风光	yi ni feng guang	220
+无义之	wu yi zhi	100
+无事不登三宝殿	wu shi bu deng san bao dian	320
+无事忙	wu shi mang	100
+无人之地	wu ren zhi di	120
+无人过问	wu ren guo wen	360
+无以为继	wu yi wei ji	120
+无儿无女	wu er wu nv	300
+无党派人士	wu dang pai ren shi	1760
+无关大局	wu guan da ju	340
+无关宏旨	wu guan hong zhi	280
+无冕之王	wu mian zhi wang	120
+无出其右	wu chu qi you	300
+无则加勉	wu ze jia mian	220
+无功不受禄	wu gong bu shou lu	240
+无功受禄	wu gong shou lu	140
+无可取代	wu ke qu dai	140
+无可名状	wu ke ming zhuang	180
+无可否认	wu ke fou ren	240
+无可奉告	wu ke feng gao	180
+无可指责	wu ke zhi ze	220
+无可无不可	wu ke wu bu ke	280
+无可替代	wu ke ti dai	340
+无可置疑	wu ke zhi yi	280
+无土栽培	wu tu zai pei	200
+无声无色	wu sheng wu se	120
+无头无尾	wu tou wu wei	220
+无奈何	wu nai he	200
+无妄之灾	wu wang zhi zai	280
+无始无终	wu shi wu zhong	200
+无官一身轻	wu guan yi shen qing	120
+无家可归者	wu jia ke gui zhe	240
+无容身之地	wu rong shen zhi di	140
+无尘道人	wu chen dao ren	140
+无尽无休	wu jin wu xiu	100
+无巧不成书	wu qiao bu cheng shu	300
+无差错	wu cha cuo	160
+无座力炮	wu zuo li pao	200
+无形之中	wu xing zhi zhong	260
+无形损耗	wu xing sun hao	240
+无往不利	wu wang bu li	280
+无往不复	wu wang bu fu	100
+无往不胜	wu wang bu sheng	140
+无往而不胜	wu wang er bu sheng	100
+无心插柳柳成荫	wu xin cha liu liu cheng yin	120
+无思无虑	wu si wu lv	120
+无愧于心	wu kui yu xin	280
+无房户	wu fang hu	260
+无所不有	wu suo bu you	240
+无所不用其极	wu suo bu yong qi ji	400
+无所忌惮	wu suo ji dan	140
+无所施其技	wu suo shi qi ji	100
+无拳无勇	wu quan wu yong	120
+无挂无碍	wu gua wu ai	100
+无政府主义	wu zheng fu zhu yi	4400
+无敌于天下	wu di yu tian xia	1040
+无敌号	wu di hao	100
+无机化合物	wu ji hua he wu	520
+无机可乘	wu ji ke cheng	100
+无机肥料	wu ji fei liao	200
+无权无势	wu quan wu shi	380
+无欲则刚	wu yu ze gang	180
+无毒不丈夫	wu du bu zhang fu	520
+无烟火药	wu yan huo yao	320
+无用功	wu yong gong	200
+无用武之地	wu yong wu zhi di	340
+无疾而终	wu ji er zhong	380
+无的放矢	wu di fang shi	260
+无私无畏	wu si wu wei	380
+无立锥之地	wu li zhui zhi di	240
+无米之炊	wu mi zhi chui	240
+无精打彩	wu jing da cai	140
+无线电通信	wu xian dian tong xin	1240
+无绳电话机	wu sheng dian hua ji	240
+无耻之尤	wu chi zhi you	220
+无规律	wu gui lv	260
+无触点	wu chu dian	100
+无计奈何	wu ji nai he	120
+无词歌	wu ci ge	140
+无话不说	wu hua bu shuo	260
+无踪无影	wu zong wu ying	320
+无轨电车	wu gui dian che	340
+无边无沿	wu bian wu yan	120
+无边无涯	wu bian wu ya	120
+无迹可寻	wu ji ke xun	260
+无锋剑	wu feng jian	120
+无限大	wu xian da	340
+无限小	wu xian xiao	320
+无风三尺浪	wu feng san chi lang	220
+既得利益者	ji de li yi zhe	480
+日上三竿	ri shang san gan	280
+日久见人心	ri jiu jian ren xin	260
+日出而作	ri chu er zuo	280
+日夜操劳	ri ye cao lao	140
+日晒雨淋	ri shai yu lin	200
+日暮途穷	ri mu tu qiong	120
+日甚一日	ri shen yi ri	380
+日臻成熟	ri zhen cheng shu	260
+日落而息	ri luo er xi	160
+日薄西山	ri bo xi shan	200
+日行千里	ri xing qian li	320
+旧病复发	jiu bing fu fa	320
+早有所闻	zao you suo wen	320
+早知今日	zao zhi jin ri	260
+时不再来	shi bu zai lai	280
+时不我待	shi bu wo dai	240
+时光荏苒	shi guang ren ran	100
+时有所闻	shi you suo wen	220
+时有时无	shi you shi wu	280
+明人不做暗事	ming ren bu zuo an shi	240
+明修栈道	ming xiu zhan dao	240
+明升暗降	ming sheng an jiang	100
+明察暗访	ming cha an fang	380
+明明灭灭	ming ming mie mie	240
+明枪易躲	ming qiang yi duo	180
+明枪暗箭	ming qiang an jian	160
+明火执仗	ming huo zhi zhang	240
+明火执杖	ming huo zhi zhang	100
+明知故犯	ming zhi gu fan	220
+明细账	ming xi zhang	280
+昏头昏脑	hun tou hun nao	380
+易地而处	yi di er chu	100
+易子而食	yi zi er shi	160
+星移斗转	xing yi dou zhuan	120
+星落云散	xing luo yun san	240
+春回大地	chun hui da di	220
+春意盎然	chun yi ang ran	360
+春熙路	chun xi lu	180
+春风化雨	chun feng hua yu	300
+春风吹又生	chun feng chui you sheng	140
+昭然若揭	zhao ran ruo jie	320
+是非分明	shi fei fen ming	360
+是非得失	shi fei de shi	200
+显山露水	xian shan lu shui	160
+显示终端	xian shi zhong duan	180
+显花植物	xian hua zhi wu	260
+晓行夜宿	xiao xing ye su	380
+晓风残月	xiao feng can yue	240
+普法教育	pu fa jiao yu	200
+晴到多云	qing dao duo yun	380
+晴转多云	qing zhuan duo yun	160
+智者千虑	zhi zhe qian lv	120
+暗度陈仓	an du chen cang	100
+暗淡无光	an dan wu guang	300
+暗渡陈仓	an du chen cang	380
+暗送秋波	an song qiu bo	180
+暗香疏影	an xiang shu ying	140
+暮气沉沉	mu qi chen chen	160
+暮色四合	mu se si he	140
+暮鼓晨钟	mu gu chen zhong	180
+暴殄天物	bao tian tian wu	240
+暴雨如注	bao yu ru zhu	120
+曲尽其妙	qu jin qi miao	200
+曲意奉承	qu yi feng cheng	120
+曲意逢迎	qu yi feng ying	100
+曲终人散	qu zhong ren san	160
+更上一层楼	geng shang yi ceng lou	1260
+更上层楼	geng shang ceng lou	220
+曹操就到	cao cao jiu dao	120
+月光如水	yue guang ru shui	380
+月明星稀	yue ming xing xi	160
+有伤风化	you shang feng hua	200
+有偿转让	you chang zhuan rang	260
+有则改之	you ze gai zhi	240
+有利有弊	you li you bi	220
+有勇有谋	you yong you mou	240
+有口无心	you kou wu xin	140
+有口难言	you kou nan yan	160
+有增无已	you zeng wu yi	100
+有声片	you sheng pian	240
+有天无日	you tian wu ri	100
+有失远迎	you shi yuan ying	360
+有头有尾	you tou you wei	180
+有始无终	you shi wu zhong	200
+有始有终	you shi you zhong	360
+有容乃大	you rong nai da	200
+有序性	you xu xing	240
+有心无力	you xin wu li	320
+有志者事竟成	you zhi zhe shi jing cheng	240
+有情人终成眷属	you qing ren zhong cheng juan shu	260
+有所不为	you suo bu wei	260
+有所为有所不为	you suo wei you suo bu wei	100
+有所长	you suo zhang	280
+有损无益	you sun wu yi	300
+有效温度	you xiao wen du	240
+有教无类	you jiao wu lei	240
+有朋自远方来	you peng zi yuan fang lai	240
+有条有理	you tiao you li	220
+有来有往	you lai you wang	200
+有根有据	you gen you ju	280
+有棱有角	you leng you jiao	120
+有模有样	you mu you yang	380
+有法不依	you fa bu yi	240
+有理函数	you li han shu	280
+有用之才	you yong zhi cai	240
+有病乱投医	you bing luan tou yi	120
+有百害而无一利	you bai hai er wu yi li	100
+有眉目	you mei mu	300
+有眼不识泰山	you yan bu shi tai shan	620
+有碍观瞻	you ai guan zhan	140
+有神论	you shen lun	300
+有禁不止	you jin bu zhi	260
+有章可循	you zhang ke xun	340
+有胆有识	you dan you shi	300
+有苦难言	you ku nan yan	320
+有过之无不及	you guo zhi wu bu ji	180
+有过之而无不及	you guo zhi er wu bu ji	1380
+有钱能使鬼推磨	you qian neng shi gui tui mo	300
+有长有短	you zhang you duan	320
+有隙可乘	you xi ke cheng	280
+有鼻子有眼	you bi zi you yan	340
+朋比为奸	peng bi wei jian	180
+望梅止渴	wang mei zhi ke	280
+望穿秋水	wang chuan qiu shui	220
+望闻问切	wang wen wen qie	260
+望风披靡	wang feng pi mi	380
+望风而逃	wang feng er tao	300
+朝乾夕惕	zhao qian xi ti	160
+朝令夕改	zhao ling xi gai	200
+朝朝暮暮	zhao zhao mu mu	220
+朝秦暮楚	zhao qin mu chu	140
+期期艾艾	qi qi ai ai	380
+木雕泥塑	mu diao ni su	240
+未为不可	wei wei bu ke	180
+未可厚非	wei ke hou fei	100
+未来学	wei lai xue	280
+未竟之志	wei jing zhi zhi	100
+未老先衰	wei lao xian shuai	260
+未能免俗	wei neng mian su	220
+未遂犯	wei sui fan	120
+本行政区域	ben hang zheng qu yu	77000
+机关刊物	ji guan kan wu	280
+机关算尽太聪明	ji guan suan jin tai cong ming	180
+机群系统	ji qun xi tong	260
+杀人不眨眼	sha ren bu zha yan	1860
+杀人不见血	sha ren bu jian xue	120
+杀人狂	sha ren kuang	260
+杀富济贫	sha fu ji pin	160
+杀鸡儆猴	sha ji jing hou	140
+杀鸡取卵	sha ji qu luan	200
+杀鸡吓猴	sha ji xia hou	120
+李惟淼	li wei miao	120
+条件刺激	tiao jian ci ji	220
+来日大难	lai ri da nan	240
+来而不往非礼也	lai er bu wang fei li ye	460
+来路不明	lai lu bu ming	240
+杯弓蛇影	bei gong she ying	160
+杯盘狼藉	bei pan lang ji	220
+杳无人迹	yao wu ren ji	120
+杳无音讯	yao wu yin xun	200
+板上钉钉	ban shang ding ding	320
+极右翼	ji you yi	220
+极大地提高	ji da di ti gao	120
+极目远眺	ji mu yuan tiao	380
+枉费心机	wang fei xin ji	220
+枕戈待旦	zhen ge dai dan	280
+枪打出头鸟	qiang da chu tou niao	100
+枭首示众	xiao shou shi zhong	220
+枯木逢春	ku mu feng chun	240
+枯枝败叶	ku zhi bai ye	220
+柔声细语	rou sheng xi yu	200
+柔性制造系统	rou xing zhi zao xi tong	260
+柔情似水	rou qing shi shui	200
+柔情密意	rou qing mi yi	260
+柔肠百转	rou chang bai zhuan	320
+查无实据	cha wu shi ju	220
+柳暗花明又一村	liu an hua ming you yi cun	280
+柳眉倒竖	liu mei dao shu	180
+栋梁之才	dong liang zhi cai	120
+栋梁之材	dong liang zhi cai	340
+栋梁材	dong liang cai	100
+树倒猢狲散	shu dao hu sun san	360
+树大根深	shu da gen shen	160
+树欲静而风不止	shu yu jing er feng bu zhi	200
+树碑立传	shu bei li zhuan	200
+根深叶茂	gen shen ye mao	220
+格杀不论	ge sha bu lun	120
+栽跟头	zai gen tou	260
+桀傲不驯	jie ao bu xun	180
+桃之夭夭	tao zhi yao yao	140
+桃李满天下	tao li man tian xia	300
+桃红柳绿	tao hong liu lv	240
+桥本龙太郎	qiao ben long tai lang	840
+梦幻泡影	meng huan pao ying	160
+梦牵魂绕	meng qian hun rao	140
+梨花带雨	li hua dai yu	120
+梳妆打扮	shu zhuang da ban	380
+棋逢对手	qi feng dui shou	240
+棋逢敌手	qi feng di shou	100
+植物性神经	zhi wu xing shen jing	260
+概莫能外	gai mo neng wai	240
+横加干涉	heng jia gan she	120
+横加指责	heng jia zhi ze	140
+横挑鼻子竖挑眼	heng tiao bi zi shu tiao yan	300
+横生枝节	heng sheng zhi jie	160
+横眉冷对	heng mei leng dui	140
+横眉竖眼	heng mei shu yan	140
+横结肠	heng jie chang	120
+横蛮无理	heng man wu li	100
+横行不法	heng xing bu fa	260
+横行无忌	heng xing wu ji	360
+欠债还钱	qian zhai huan qian	200
+欢歌笑语	huan ge xiao yu	300
+欢笑声	huan xiao sheng	340
+欢蹦乱跳	huan beng luan tiao	280
+欢迎会	huan ying hui	240
+欢迎词	huan ying ci	100
+欧罗巴人种	ou luo ba ren zhong	3340
+欲擒故纵	yu qin gu zong	300
+欲速不达	yu su bu da	120
+欲速则不达	yu su ze bu da	580
+欺上瞒下	qi shang man xia	220
+欺人之谈	qi ren zhi tan	200
+欺君罔上	qi jun wang shang	220
+欺善怕恶	qi shan pa e	100
+欺软怕硬	qi ruan pa ying	360
+止步不前	zhi bu bu qian	340
+止泻药	zhi xie yao	240
+正中下怀	zheng zhong xia huai	340
+正则表达式	zheng ze biao da shi	1120
+正多边形	zheng duo bian xing	180
+正心诚意	zheng xin cheng yi	140
+正投影	zheng tou ying	120
+正气凛然	zheng qi lin ran	320
+正言厉色	zheng yan li se	200
+正面人物	zheng mian ren wu	340
+正颜厉色	zheng yan li se	120
+此一时彼一时	ci yi shi bi yi shi	300
+此地无银三百两	ci di wu yin san bai liang	380
+此基础	ci ji chu	340
+此路不通	ci lu bu tong	220
+步履蹒跚	bu lv pan shan	240
+步调一致	bu diao yi zhi	300
+武汉职业技术学院	wu han zhi ye ji shu xue yuan	5140
+武装到牙齿	wu zhuang dao ya chi	340
+武装部长	wu zhuang bu zhang	220
+歪门邪道	wai men xie dao	380
+歪风邪气	wai feng xie qi	300
+死不悔改	si bu hui gai	100
+死中求活	si zhong qiu huo	280
+死中求生	si zhong qiu sheng	160
+死乞白赖	si qi bai lai	240
+死心眼儿	si xin yan er	220
+死无葬身之地	si wu zang shen zhi di	1680
+死皮赖脸	si pi lai lian	320
+死老虎	si lao hu	180
+死而不僵	si er bu jiang	200
+死而复生	si er fu sheng	240
+死马当活马医	si ma dang huo ma yi	220
+死魂灵	si hun ling	300
+殃及池鱼	yang ji chi yu	100
+殊死搏斗	shu si bo dou	240
+残余物	can yu wu	220
+残垣断壁	can yuan duan bi	140
+残羹剩饭	can geng sheng fan	260
+殖民主义者	zhi min zhu yi zhe	4520
+殷鉴不远	yin jian bu yuan	160
+毁家纾难	hui jia shu nan	160
+毁誉参半	hui yu can ban	120
+每周六	mei zhou liu	240
+每周日	mei zhou ri	140
+每逢佳节倍思亲	mei feng jia jie bei si qin	100
+毒蛇猛兽	du she meng shou	140
+毒魔狠怪	du mo hen guai	120
+比上不足	bi shang bu zu	260
+比下有余	bi xia you yu	280
+比利时政府	bi li shi zheng fu	240
+比比划划	bi bi hua hua	300
+比翼齐飞	bi yi qi fei	100
+比较语言学	bi jiao yu yan xue	460
+毕其功于一役	bi qi gong yu yi yi	540
+毛主席纪念堂	mao zhu xi ji nian tang	18360
+毛将焉附	mao jiang yan fu	140
+毛骨耸然	mao gu song ran	140
+毫不讳言	hao bu hui yan	180
+毫无二致	hao wu er zhi	260
+毫无例外	hao wu li wai	360
+毫无疑义	hao wu yi yi	340
+毫无顾虑	hao wu gu lv	100
+民主集中制	min zhu ji zhong zhi	18820
+民以食为天	min yi shi wei tian	460
+民心所向	min xin suo xiang	140
+民族主义者	min zu zhu yi zhe	1660
+民族自决	min zu zi jue	360
+民族自决权	min zu zi jue quan	360
+民生凋敝	min sheng diao bi	160
+民穷财尽	min qiong cai jin	240
+气吞山河	qi tun shan he	220
+气味相投	qi wei xiang tou	240
+气喘喘	qi chuan chuan	320
+气喘如牛	qi chuan ru niu	100
+气壮山河	qi zhuang shan he	360
+气度不凡	qi du bu fan	240
+气汹汹	qi xiong xiong	180
+气绝身亡	qi jue shen wang	340
+气贯长虹	qi guan chang hong	120
+水中捞月	shui zhong lao yue	100
+水天一色	shui tian yi se	240
+水旱灾害	shui han zai hai	340
+水淹七军	shui yan qi jun	200
+水滴石穿	shui di shi chuan	100
+水火不容	shui huo bu rong	220
+水火不相容	shui huo bu xiang rong	260
+水火之中	shui huo zhi zhong	380
+水蛇腰	shui she yao	240
+水调歌头	shui diao ge tou	300
+永志不忘	yong zhi bu wang	100
+永无止境	yong wu zhi jing	380
+求仁得仁	qiu ren de ren	140
+求函数	qiu han shu	240
+求医问药	qiu yi wen yao	120
+求神拜佛	qiu shen bai fo	260
+求胜心切	qiu sheng xin qie	240
+汗水淋漓	han shui lin li	180
+汗津津	han jin jin	320
+汗流满面	han liu man mian	180
+汗牛充栋	han niu chong dong	240
+汗颜无地	han yan wu di	140
+江山如画	jiang shan ru hua	200
+江郎才尽	jiang lang cai jin	200
+汪洋恣肆	wang yang zi si	180
+沉湎酒色	chen mian jiu se	320
+沉郁顿挫	chen yu dun cuo	100
+没大没小	mei da mei xiao	280
+没头没尾	mei tou mo wei	220
+没头没脸	mei tou mei lian	280
+没得说的	mei de shuo de	380
+没心肝	mei xin gan	220
+没有规矩	mei you gui ju	260
+没精打彩	mei jing da cai	120
+没脸没皮	mei lian mei pi	200
+没计奈何	mei ji nai he	120
+没说的	mei shuo de	280
+没轻没重	mei qing mei zhong	220
+没错儿	mei cuo er	300
+没齿不忘	mo chi bu wang	200
+没齿难忘	mo chi nan wang	220
+沧海一粟	cang hai yi su	160
+沧海横流	cang hai heng liu	280
+河水不犯井水	he shui bu fan jing shui	380
+油毛毡	you mao zhan	160
+沾亲带故	zhan qin dai gu	380
+泄露天机	xie lou tian ji	180
+泛泛之交	fan fan zhi jiao	240
+波光粼粼	bo guang lin lin	300
+泣鬼神	qi gui shen	220
+泥沙俱下	ni sha ju xia	280
+泥牛入海	ni niu ru hai	200
+泱泱大国	yang yang da guo	360
+洁身自爱	jie shen zi ai	200
+洒热血	sa re xue	260
+洗劫一空	xi jie yi kong	360
+洗手不干	xi shou bu gan	380
+洗脸盆	xi lian pen	280
+洛阳纸贵	luo yang zhi gui	100
+洞天福地	dong tian fu di	320
+洞察一切	dong cha yi qie	200
+洞若观火	dong ruo guan huo	160
+活到老	huo dao lao	240
+活命之恩	huo ming zhi en	320
+活龙活现	huo long huo xian	180
+流传于世	liu chuan yu shi	300
+流传千古	liu chuan qian gu	280
+流芳千古	liu fang qian gu	220
+浅尝辄止	qian chang zhe zhi	360
+浑水摸鱼	hun shui mo yu	300
+浑然不知	hun ran bu zhi	260
+浓烟滚滚	nong yan gun gun	280
+浩瀚无垠	hao han wu yin	180
+浩然之气	hao ran zhi qi	120
+浩然正气	hao ran zheng qi	340
+浪子回头	lang zi hui tou	300
+浮一大白	fu yi da bai	200
+浮生若梦	fu sheng ruo meng	100
+海上生明月	hai shang sheng ming yue	100
+海枯石烂	hai ku shi lan	300
+海洋性气候	hai yang xing qi hou	3520
+海誓山盟	hai shi shan meng	340
+海阔凭鱼跃	hai kuo ping yu yue	120
+涎着脸	xian zhe lian	340
+涸泽而渔	he ze er yu	100
+淡妆浓抹	dan zhuang nong mo	120
+淡然处之	dan ran chu zhi	180
+深一脚浅一脚	shen yi jiao qian yi jiao	340
+深仁厚泽	shen ren hou ze	140
+深入虎穴	shen ru hu xue	320
+深得人心	shen de ren xin	180
+深情厚意	shen qing hou yi	300
+深深浅浅	shen shen qian qian	260
+深藏若虚	shen cang ruo xu	140
+混淆是非	hun xiao shi fei	100
+混淆黑白	hun xiao hei bai	100
+混混沌沌	hun hun dun dun	100
+添枝加叶	tian zhi jia ye	200
+添砖加瓦	tian zhuan jia wa	360
+清产核资	qing chan he zi	380
+清净无为	qing jing wu wei	140
+清扫工	qing sao gong	100
+清明上河图	qing ming shang he tu	1500
+清汤寡水	qing tang gua shui	120
+清热泻火	qing re xie huo	300
+清风明月	qing feng ming yue	160
+渔人之利	yu ren zhi li	220
+渔翁之利	yu weng zhi li	160
+渔翁得利	yu weng de li	320
+温故知新	wen gu zhi xin	180
+温故而知新	wen gu er zhi xin	220
+温良恭俭让	wen liang gong jian rang	260
+游移不定	you yi bu ding	260
+游走不定	you zou bu ding	120
+渺渺茫茫	miao miao mang mang	220
+湮没无闻	yan mo wu wen	280
+源头活水	yuan tou huo shui	180
+源源而来	yuan yuan er lai	260
+溢美之词	yi mei zhi ci	200
+滔天大罪	tao tian da zui	180
+滚刀肉	gun dao rou	220
+滚动摩擦	gun dong mo ca	300
+满坑满谷	man keng man gu	120
+满堂喝彩	man tang he cai	140
+满堂彩	man tang cai	180
+满怀深情	man huai shen qing	220
+满打满算	man da man suan	340
+满盘皆输	man pan jie shu	200
+满目疮痍	man mu chuang yi	280
+满目荒凉	man mu huang liang	100
+满腔热忱	man qiang re chen	160
+滥官污吏	lan guan wu li	140
+滥竽充数	lan yu chong shu	200
+滴水成冰	di shui cheng bing	380
+滴溜溜转	di liu liu zhuan	200
+漂洋过海	piao yang guo hai	280
+漫不经意	man bu jing yi	220
+漫天大谎	man tian da huang	120
+漫天要价	man tian yao jia	340
+漫无止境	man wu zhi jing	380
+潮起潮落	chao qi chao luo	260
+潺潺流水	chan chan liu shui	160
+激昂慷慨	ji ang kang kai	200
+激浊扬清	ji zhuo yang qing	180
+火中取栗	huo zhong qu li	100
+火光烛天	huo guang zhu tian	360
+火力发电厂	huo li fa dian chang	500
+火急火燎	huo ji huo liao	140
+火树银花不夜天	huo shu yin hua bu ye tian	100
+火烈鸟	huo lie niao	160
+火焰喷射器	huo yan pen she qi	440
+灭绝人性	mie jue ren xing	280
+灭门之祸	mie men zhi huo	300
+灵活多样	ling huo duo yang	100
+灿烂夺目	can lan duo mu	140
+灿烂辉煌	can lan hui huang	320
+炊烟袅袅	chui yan niao niao	240
+炮火连天	pao huo lian tian	380
+点到为止	dian dao wei zhi	340
+点到点	dian dao dian	220
+点头之交	dian tou zhi jiao	100
+烘云托月	hong yun tuo yue	120
+烟波浩淼	yan bo hao miao	160
+热力学温度	re li xue wen du	500
+热寂论	re ji lun	100
+热污染	re wu ran	140
+热泪夺眶	re lei duo kuang	200
+热锅上的蚂蚁	re guo shang de ma yi	760
+烽火连天	feng huo lian tian	160
+焉得虎子	yan de hu zi	260
+焉知非福	yan zhi fei fu	120
+焚香礼拜	fen xiang li bai	240
+煞风景	sha feng jing	260
+照猫画虎	zhao mao hua hu	220
+爱出风头	ai chu feng tou	120
+爱民如子	ai min ru zi	260
+片假名	pian jia ming	160
+片甲不回	pian jia bu hui	300
+片甲不留	pian jia bu liu	340
+片纸只字	pian zhi zhi zi	100
+片言只字	pian yan zhi zi	200
+片言只语	pian yan zhi yu	280
+牛刀小试	niu dao xiao shi	160
+牛头不对马嘴	niu tou bu dui ma zui	320
+物以稀为贵	wu yi xi wei gui	460
+物尽其用	wu jin qi yong	320
+物换星移	wu huan xing yi	200
+物欲横流	wu yu heng liu	380
+物理变化	wu li bian hua	260
+牵一发而动全身	qian yi fa er dong quan shen	360
+特快专递	te kuai zhuan di	380
+犬牙交错	quan ya jiao cuo	380
+犯颜直谏	fan yan zhi jian	320
+犹抱琵琶半遮面	you bao pi pa ban zhe mian	200
+犹豫不前	you yu bu qian	160
+狂放不羁	kuang fang bu ji	180
+狂欢夜	kuang huan ye	120
+狐朋狗友	hu peng gou you	300
+狗不理	gou bu li	280
+狗咬吕洞宾	gou yao lv dong bin	200
+狗咬狗	gou yao gou	180
+狗头军师	gou tou jun shi	160
+狗屁不通	gou pi bu tong	380
+狗胆包天	gou dan bao tian	180
+狗血喷头	gou xue pen tou	300
+狡兔三窟	jiao tu san ku	200
+独出心裁	du chu xin cai	240
+独断论	du duan lun	160
+独木难支	du mu nan zhi	180
+独脚戏	du jiao xi	240
+独行其是	du xing qi shi	160
+独门独户	du men du hu	140
+独霸一方	du ba yi fang	180
+狮身人面像	shi shen ren mian xiang	580
+狼烟四起	lang yan si qi	120
+猝倒病	cu dao bing	100
+獐头鼠目	zhang tou shu mu	180
+玉不琢	yu bu zuo	120
+王言彬	wang yan bin	120
+王顾左右而言他	wang gu zuo you er yan ta	440
+玩儿不转	wan er bu zhuan	100
+玩花样	wan hua yang	380
+环境保护部	huan jing bao hu bu	5140
+现实主义者	xian shi zhu yi zhe	520
+珠围翠绕	zhu wei cui rao	100
+球墨铸铁	qiu mo zhu tie	280
+琅琅上口	lang lang shang kou	320
+理屈词穷	li qu ci qiong	160
+理想主义者	li xiang zhu yi zhe	460
+理论工作者	li lun gong zuo zhe	560
+理论物理学	li lun wu li xue	400
+琢磨不透	zhuo mo bu tou	300
+琪花瑶草	qi hua yao cao	100
+琼浆玉液	qiong jiang yu ye	140
+璀璨夺目	cui can duo mu	220
+瓮中之鳖	weng zhong zhi bie	300
+瓮中捉鳖	weng zhong zhuo bie	280
+甘暴弃	gan bao qi	320
+甘苦与共	gan ku yu gong	140
+甚于防川	shen yu fang chuan	120
+生之子	sheng zhi zi	260
+生于忧患	sheng yu you huan	100
+生吞活剥	sheng tun huo bo	320
+生存斗争	sheng cun dou zheng	200
+生态学家	sheng tai xue jia	340
+生息繁衍	sheng xi fan yan	280
+生成式	sheng cheng shi	280
+生搬硬套	sheng ban ying tao	380
+生旦净	sheng dan jing	140
+生机勃发	sheng ji bo fa	120
+生杀之权	sheng sha zhi quan	340
+生杀予夺	sheng sha yu duo	380
+生死不渝	sheng si bu yu	260
+生死有命	sheng si you ming	360
+生死荣辱	sheng si rong ru	200
+生殖洄游	sheng zhi hui you	220
+生津止渴	sheng jin zhi ke	240
+生活必需品	sheng huo bi xu pin	2580
+生猛海鲜	sheng meng hai xian	100
+生生世世	sheng sheng shi shi	300
+生生死死	sheng sheng si si	240
+生米煮成熟饭	sheng mi zhu cheng shu fan	240
+生而知之	sheng er zhi zhi	200
+生肌散	sheng ji san	100
+生财之道	sheng cai zhi dao	340
+生达命	sheng da ming	320
+生闷气	sheng men qi	200
+用人不疑	yong ren bu yi	280
+用兵一时	yong bing yi shi	100
+用兵之道	yong bing zhi dao	260
+用其所长	yong qi suo chang	140
+由内而外	you nei er wai	200
+由始至终	you shi zhi zhong	340
+由此及彼	you ci ji bi	220
+由表及里	you biao ji li	320
+电子显微镜	dian zi xian wei jing	2040
+电子游戏机	dian zi you xi ji	660
+男大当婚	nan da dang hun	360
+男女授受不亲	nan nv shou shou bu qin	300
+男盗女娼	nan dao nv chang	260
+男耕女织	nan geng nv zhi	200
+画地为牢	hua di wei lao	140
+画栋雕梁	hua dong diao liang	260
+画饼充饥	hua bing chong ji	120
+畅行无阻	chang xing wu zu	160
+留党察看	liu dang cha kan	220
+留得青山在	liu de qing shan zai	480
+留连忘返	liu lian wang fan	160
+留退路	liu tui lu	100
+略有所闻	lve you suo wen	120
+略胜一筹	lve sheng yi chou	300
+疏不间亲	shu bu jian qin	220
+疏而不漏	shu er bu lou	260
+疑心生暗鬼	yi xin sheng an gui	240
+疑问句	yi wen ju	120
+疑难杂症	yi nan za zheng	320
+疑难病症	yi nan bing zheng	140
+疮痍满目	chuang yi man mu	200
+疲劳感	pi lao gan	240
+疾恶如仇	ji e ru chou	180
+疾风暴雨	ji feng bao yu	240
+疾风知劲草	ji feng zhi jing cao	140
+病从口入	bing cong kou ru	360
+病急乱投医	bing ji luan tou yi	520
+病毒感染者	bing du gan ran zhe	760
+痛不可忍	tong bu ke ren	100
+痛入骨髓	tong ru gu sui	340
+痛打落水狗	tong da luo shui gou	280
+痰迷心窍	tan mi xin qiao	140
+癞皮狗	lai pi gou	380
+癣疥之疾	xuan jie zhi ji	140
+登山队员	deng shan dui yuan	320
+登高一呼	deng gao yi hu	240
+登高望远	deng gao wang yuan	120
+白头到老	bai tou dao lao	180
+白头发	bai tou fa	300
+白日做梦	bai ri zuo meng	360
+白浪滔天	bai lang tao tian	160
+百不失一	bai bu shi yi	240
+百伶百俐	bai ling bai li	100
+百分之几	bai fen zhi ji	240
+百口莫辩	bai kou mo bian	120
+百孔千疮	bai kong qian chuang	100
+百密一疏	bai mi yi shu	240
+百尺竿头	bai chi gan tou	200
+百年大计	bai nian da ji	340
+百思不得其解	bai si bu de qi jie	1420
+百思不解	bai si bu jie	280
+百折不回	bai zhe bu hui	200
+百无一用	bai wu yi yong	280
+百无禁忌	bai wu jin ji	320
+百步穿杨	bai bu chuan yang	340
+百看不厌	bai kan bu yan	120
+百胜刀王	bai sheng dao wang	100
+百般无奈	bai ban wu nai	240
+百舸争流	bai ge zheng liu	140
+百足之虫	bai zu zhi chong	180
+百转千回	bai zhuan qian hui	140
+百闻不如一见	bai wen bu ru yi jian	180
+百鸟朝凤	bai niao chao feng	180
+皓首穷经	hao shou qiong jing	140
+皮之不存	pi zhi bu cun	200
+皮笑肉不笑	pi xiao rou bu xiao	460
+监守自盗	jian shou zi dao	140
+盖棺论定	gai guan lun ding	260
+盗亦有道	dao yi you dao	220
+盘古开天地	pan gu kai tian di	120
+盘马弯弓	pan ma wan gong	120
+盛名之下	sheng ming zhi xia	180
+盛情难却	sheng qing nan que	300
+盛极而衰	sheng ji er shuai	140
+目不暇给	mu bu xia ji	120
+目光如炬	mu guang ru ju	320
+目无尊长	mu wu zun zhang	160
+目无法纪	mu wu fa ji	160
+目眩神驰	mu xuan shen chi	220
+盲聋哑	mang long ya	120
+直捣黄龙	zhi dao huang long	300
+直接了当	zhi jie liao dang	120
+直接推理	zhi jie tui li	120
+直言进谏	zhi yan jin jian	280
+相反相成	xiang fan xiang cheng	300
+相对论性	xiang dui lun xing	260
+相接处	xiang jie chu	200
+相煎何急	xiang jian he ji	340
+相辅而行	xiang fu er xing	200
+眉目传情	mei mu chuan qing	340
+眉目如画	mei mu ru hua	260
+看不过去	kan bu guo qu	380
+看笑话	kan xiao hua	200
+真人不露相	zhen ren bu lou xiang	280
+真人真事	zhen ren zhen shi	360
+真假难辨	zhen jia nan bian	280
+真心真意	zhen xin zhen yi	180
+真情实意	zhen qing shi yi	220
+真枪实弹	zhen qiang shi dan	200
+眨巴眼	zha ba yan	260
+眼不见为净	yan bu jian wei jing	300
+睚眦必报	ya zi bi bao	140
+睥睨	pi ni	100
+睹物思人	du wu si ren	300
+瞒心昧己	man xin mei ji	180
+矢志不渝	shi zhi bu yu	300
+矢志不移	shi zhi bu yi	200
+知之为知之	zhi zhi wei zhi zhi	100
+知人之明	zhi ren zhi ming	260
+知人知面不知心	zhi ren zhi mian bu zhi xin	240
+知人论世	zhi ren lun shi	200
+知其所以然	zhi qi suo yi ran	360
+知彼知己	zhi bi zhi ji	380
+知更鸟	zhi geng niao	100
+知耻而后勇	zhi chi er hou yong	160
+知足常乐	zhi zu chang le	260
+知难而进	zhi nan er jin	320
+矫枉过正	jiao wang guo zheng	360
+破土而出	po tu er chu	360
+破浪前进	po lang qian jin	140
+破竹之势	po zhu zhi shi	140
+破绽百出	po zhan bai chu	380
+破罐子破摔	po guan zi po shuai	520
+破铜烂铁	po tong lan tie	340
+破镜重圆	po jing chong yuan	360
+破门而入	po men er ru	160
+破门而出	po men er chu	120
+破题儿第一遭	po ti er di yi zao	120
+砸锅卖铁	za guo mai tie	180
+硕大无朋	shuo da wu peng	180
+硕大无比	shuo da wu bi	300
+硕果仅存	shuo guo jin cun	260
+硬环境	ying huan jing	200
+硬着陆	ying zhuo lu	280
+碌碌无为	lu lu wu wei	340
+碌碌无能	lu lu wu neng	120
+碍于情面	ai yu qing mian	120
+碰钉子	peng ding zi	360
+碳氢化合物	tan qing hua he wu	880
+碳水化合物	tan shui hua he wu	3800
+磨刀不误砍柴工	mo dao bu wu kan chai gong	100
+磨刀霍霍	mo dao huo huo	360
+礼义廉耻	li yi lian chi	320
+礼仪之邦	li yi zhi bang	360
+礼尚往来	li shang wang lai	320
+礼崩乐坏	li beng yue huai	200
+社会主义者	she hui zhu yi zhe	2100
+社会契约论	she hui qi yue lun	580
+社会心理学	she hui xin li xue	1420
+社会心理学家	she hui xin li xue jia	260
+社会民主主义	she hui min zhu zhu yi	1340
+社会活动家	she hui huo dong jia	1300
+社会科学家	she hui ke xue jia	1020
+社会贤达	she hui xian da	220
+社情民意	she qing min yi	240
+神不知鬼不觉	shen bu zhi gui bu jue	1320
+神兵天降	shen bing tian jiang	140
+神妙莫测	shen miao mo ce	220
+神完气足	shen wan qi zu	220
+神差鬼使	shen chai gui shi	220
+神态自若	shen tai zi ruo	280
+神思恍惚	shen si huang hu	180
+神气十足	shen qi shi zu	200
+神经官能症	shen jing guan neng zheng	480
+神采焕发	shen cai huan fa	360
+神鬼莫测	shen gui mo ce	200
+神魂飘荡	shen hun piao dang	260
+神龙见首不见尾	shen long jian shou bu jian wei	320
+祸从口出	huo cong kou chu	340
+祸从天降	huo cong tian jiang	240
+祸起萧墙	huo qi xiao qiang	180
+离奇古怪	li qi gu guai	240
+离愁别绪	li chou bie xu	200
+离题万里	li ti wan li	140
+秀色可餐	xiu se ke can	140
+秋后算账	qiu hou suan zhang	380
+秋水共长天一色	qiu shui gong chang tian yi se	100
+秋风扫落叶	qiu feng sao luo ye	500
+秋高气爽	qiu gao qi shuang	360
+积弱积贫	ji ruo ji pin	380
+积草屯粮	ji cao tun liang	180
+称孤道寡	cheng gu dao gua	100
+称心满意	chen xin man yi	140
+移山倒海	yi shan dao hai	140
+稍胜一筹	shao sheng yi chou	100
+稠人广众	chou ren guang zhong	160
+稳坐钓鱼台	wen zuo diao yu tai	200
+稳操胜算	wen cao sheng suan	200
+穷兵黩武	qiong bing du wu	340
+穷则思变	qiong ze si bian	120
+穷奢极侈	qiong she ji chi	140
+穷山恶水	qiong shan e shui	300
+穷年累月	qiong nian lei yue	260
+穷极无聊	qiong ji wu liao	180
+空前未有	kong qian wei you	260
+空口无凭	kong kou wu ping	300
+空无所有	kong wu suo you	240
+空洞无物	kong dong wu wu	200
+穿云破雾	chuan yun po wu	260
+穿凿附会	chuan zao fu hui	160
+窃听器	qie ting qi	300
+窈窕淑女	yao tiao shu nv	220
+立于不败之地	li yu bu bai zhi di	2200
+立体几何	li ti ji he	360
+立党为公	li dang wei gong	120
+立地成佛	li di cheng fo	340
+立此存照	li ci cun zhao	120
+立身处世	li shen chu shi	300
+立身行事	li shen xing shi	140
+站得住脚	zhan de zhu jiao	200
+童叟无欺	tong sou wu qi	360
+童言无忌	tong yan wu ji	120
+竹篮打水一场空	zhu lan da shui yi chang kong	240
+笑口常开	xiao kou chang kai	140
+笑贫不笑娼	xiao pin bu xiao chang	100
+笔耕不辍	bi geng bu chuo	240
+笔记本电脑	bi ji ben dian nao	2000
+笨头笨脑	ben tou ben nao	200
+笨鸟先飞	ben niao xian fei	100
+等价关系	deng jia guan xi	300
+等比数列	deng bi shu lie	240
+等深线	deng shen xian	240
+等而下之	deng er xia zhi	120
+筋疲力竭	jin pi li jie	360
+筚路蓝缕	bi lu lan lv	140
+简单句	jian dan ju	220
+简单商品	jian dan shang pin	320
+算无遗策	suan wu yi ce	220
+管理信息系统	guan li xin xi xi tong	760
+管窥蠡测	guan kui li ce	100
+箪食壶浆	dan si hu jiang	180
+粉妆玉琢	fen zhuang yu zhuo	120
+粉碎机	fen sui ji	380
+粗中有细	cu zhong you xi	120
+粗枝大叶	cu zhi da ye	160
+粗言秽语	cu yan hui yu	120
+精彩绝伦	jing cai jue lun	240
+精忠报国	jing zhong bao guo	280
+精神分裂症	jing shen fen lie zheng	880
+精神损失费	jing shen sun shi fei	200
+精简指令	jing jian zhi ling	160
+精美绝伦	jing mei jue lun	360
+精诚合作	jing cheng he zuo	120
+精诚团结	jing cheng tuan jie	200
+精诚所至	jing cheng suo zhi	140
+糊涂一时	hu tu yi shi	360
+糟糠之妻	zao kang zhi qi	140
+系统实施	xi tong shi shi	380
+系统活动	xi tong huo dong	200
+素昧平生	su mei ping sheng	300
+紧张症	jin zhang zheng	160
+紧急停车	jin ji ting che	100
+紧身衣	jin shen yi	280
+紫气东来	zi qi dong lai	320
+累死累活	lei si lei huo	220
+繁华似锦	fan hua shi jin	100
+繁荣兴旺	fan rong xing wang	120
+红红绿绿的	hong hong lv lv de	440
+红腹锦鸡	hong fu jin ji	260
+红颜薄命	hong yan bo ming	160
+纤尘不染	xian chen bu ran	320
+纤维植物	xian wei zhi wu	240
+约旦人	yue dan ren	100
+纲举目张	gang ju mu zhang	120
+纵横谈	zong heng tan	100
+纵深处	zong shen chu	140
+纵深感	zong shen gan	160
+纵深行	zong shen xing	140
+纵火犯	zong huo fan	140
+纶巾羽扇	guan jin yu shan	160
+纷乱如麻	fen luan ru ma	100
+纸包不住火	zhi bao bu zhu huo	180
+线性方程	xian xing fang cheng	380
+线性方程组	xian xing fang cheng zu	800
+细嚼慢咽	xi jiao man yan	240
+经久耐用	jing jiu nai yong	300
+经年累月	jing nian lei yue	280
+经营责任制	jing ying ze ren zhi	580
+经验之谈	jing yan zhi tan	340
+结构化程序	jie gou hua cheng xu	460
+结草衔环	jie cao xian huan	220
+绘声绘影	hui sheng hui ying	120
+绚丽夺目	xuan li duo mu	100
+绝代佳人	jue dai jia ren	260
+绝圣弃智	jue sheng qi zhi	120
+绝子绝孙	jue zi jue sun	320
+绝对数	jue dui shu	300
+绝对温度	jue dui wen du	340
+绝无此意	jue wu ci yi	180
+绣花枕头	xiu hua zhen tou	260
+绰约多姿	chuo yue duo zi	100
+绵延不断	mian yan bu duan	200
+绿草如茵	lv cao ru yin	380
+绿野仙踪	lv ye xian zong	160
+缓口气	huan kou qi	100
+缠绵悱恻	chan mian fei ce	260
+缩头缩脑	suo tou suo nao	180
+缺吃少穿	que chi shao chuan	160
+缺斤短两	que jin duan liang	180
+罄竹难书	qing zhu nan shu	140
+网络攻击	wang luo gong ji	260
+罔知所措	wang zhi suo cuo	180
+罪恶滔天	zui e tao tian	360
+罪责难逃	zui ze nan tao	100
+置之不顾	zhi zhi bu gu	100
+置之死地而后生	zhi zhi si di er hou sheng	340
+羊杂碎	yang za sui	180
+羊毛出在羊身上	yang mao chu zai yang shen shang	200
+美味可口	mei wei ke kou	220
+美目盼兮	mei mu pan xi	120
+美酒佳肴	mei jiu jia yao	200
+羞于启齿	xiu yu qi chi	240
+群起而攻之	qun qi er gong zhi	260
+翘首以待	qiao shou yi dai	260
+翩翩飞舞	pian pian fei wu	160
+翻手为云	fan shou wei yun	100
+翻来复去	fan lai fu qu	220
+翻脸不认人	fan lian bu ren ren	560
+翻身仗	fan shen zhang	300
+老于世故	lao yu shi gu	120
+老少边穷	lao shao bian qiong	380
+老年性痴呆	lao nian xing chi dai	140
+老弱残兵	lao ruo can bing	220
+老当益壮	lao dang yi zhuang	260
+老有所养	lao you suo yang	280
+老死不相往来	lao si bu xiang wang lai	320
+老泪横流	lao lei heng liu	100
+老眼昏花	lao yan hun hua	320
+老陈醋	lao chen cu	260
+考古工作者	kao gu gong zuo zhe	800
+耄耋之年	mao die zhi nian	160
+而今而后	er jin er hou	100
+耍嘴皮子	shua zui pi zi	220
+耍威风	shua wei feng	320
+耍流氓	shua liu mang	220
+耍猴儿	shua hou er	220
+耐冲击	nai chong ji	200
+耳听为虚	er ting wei xu	140
+耳提面命	er ti mian ming	300
+耳根清净	er gen qing jing	100
+耳聪目明	er cong mu ming	260
+耳鬓厮磨	er bin si mo	380
+耿耿于心	geng geng yu xin	120
+聊胜于无	liao sheng yu wu	220
+联成一气	lian cheng yi qi	200
+聚众闹事	ju zhong nao shi	240
+聪明反被聪明误	cong ming fan bei cong ming wu	260
+肆意妄为	si yi wang wei	240
+肉孜节	rou zi jie	300
+肉眼凡胎	rou yan fan tai	340
+肘腋之患	zhou ye zhi huan	240
+肝肠寸断	gan chang cun duan	320
+肝胆照人	gan dan zhao ren	320
+股份合作制	gu fen he zuo zhi	940
+肺循环	fei xun huan	380
+胁从犯	xie cong fan	160
+胆战心寒	dan zhan xin han	140
+胆颤心惊	dan chan xin jing	120
+胎死腹中	tai si fu zhong	200
+胜人一筹	sheng ren yi chou	200
+胜出一筹	sheng chu yi chou	100
+胜败乃兵家常事	sheng bai nai bing jia chang shi	260
+胜造七级浮屠	sheng zao qi ji fu tu	300
+胡子拉碴	hu zi la cha	200
+胡笳十八拍	hu jia shi ba pai	260
+胡编乱造	hu bian luan zao	300
+胰蛋白酶	yi dan bai mei	300
+胶着状态	jiao zhuo zhuang tai	340
+胸怀坦荡	xiong huai tan dang	180
+胸无城府	xiong wu cheng fu	140
+胸无点墨	xiong wu dian mo	180
+胼手胝足	pian shou zhi zu	140
+能者多劳	neng zhe duo lao	140
+脊髓灰质炎	ji sui hui zhi yan	800
+脏乱差	zang luan cha	360
+脑中风	nao zhong feng	320
+脑力劳动者	nao li lao dong zhe	860
+脑肿瘤	nao zhong liu	300
+脚不沾地	jiao bu zhan di	360
+脚不点地	jiao bu dian di	140
+脚痛医脚	jiao tong yi jiao	220
+脚踏两只船	jiao ta liang zhi chuan	240
+脱不了身	tuo bu liao shen	280
+脱口秀	tuo kou xiu	260
+脱氧核糖核酸	tuo yang he tang he suan	1160
+脸无人色	lian wu ren se	340
+脸皮薄	lian pi bao	220
+脸红脖子粗	lian hong bo zi cu	260
+腥臭味	xing chou wei	140
+膀大腰圆	bang da yao yuan	280
+膘肥体壮	biao fei ti zhuang	200
+自不量力	zi bu liang li	280
+自动枪	zi dong qiang	260
+自动线	zi dong xian	360
+自动装弹机	zi dong zhuang dan ji	300
+自幼儿	zi you er	320
+自成一格	zi cheng yi ge	380
+自我标榜	zi wo biao bang	200
+自我表现	zi wo biao xian	300
+自我解嘲	zi wo jie chao	280
+自我陶醉	zi wo tao zui	220
+自找苦吃	zi zhao ku chi	220
+自找麻烦	zi zhao ma fan	320
+自有公论	zi you gong lun	300
+自杀性	zi sha xing	220
+自来水管	zi lai shui guan	200
+自流灌溉	zi liu guan gai	200
+自然保护区	zi ran bao hu qu	57400
+自然光	zi ran guang	320
+自然科学史	zi ran ke xue shi	220
+自然科学家	zi ran ke xue jia	440
+自然辩证法	zi ran bian zheng fa	480
+自然风	zi ran feng	300
+自甘堕落	zi gan duo luo	260
+自由民主	zi you min zhu	340
+自由滑	zi you hua	200
+自由职业	zi you zhi ye	240
+自由职业者	zi you zhi ye zhe	860
+自花传粉	zi hua chuan fen	200
+自行其事	zi xing qi shi	120
+自认倒霉	zi ren dao mei	380
+自轻自贱	zi qing zi jian	160
+自食其果	zi shi qi guo	320
+自食其言	zi shi qi yan	200
+自高自大	zi gao zi da	360
+臭不可当	chou bu ke dang	140
+臭不可闻	chou bu ke wen	260
+臭名远扬	chou ming yuan yang	220
+臭味相投	xiu wei xiang tou	240
+臭老九	chou lao jiu	260
+至圣先师	zhi sheng xian shi	320
+至尊至贵	zhi zun zhi gui	100
+至死不变	zhi si bu bian	120
+至死不屈	zhi si bu qu	120
+至死不悟	zhi si bu wu	100
+至死不渝	zhi si bu yu	300
+舍己为人	she ji wei ren	260
+舍己救人	she ji jiu ren	340
+舍我其谁	she wo qi shui	360
+舍死忘生	she si wang sheng	240
+舍生取义	she sheng qu yi	340
+舍近求远	she jin qiu yuan	240
+舐犊情深	shi du qing shen	100
+舒筋活血	shu jin huo xue	240
+良禽择木	liang qin ze mu	140
+良药苦口利于病	liang yao ku kou li yu bing	100
+色厉内荏	se li nei ren	240
+色彩纷呈	se cai fen cheng	200
+色情狂	se qing kuang	180
+色艺双绝	se yi shuang jue	180
+艺术工作者	yi shu gong zuo zhe	560
+艺高人胆大	yi gao ren dan da	580
+芒刺在背	mang ci zai bei	260
+花好月圆	hua hao yue yuan	200
+花样百出	hua yang bai chu	280
+花落花开	hua luo hua kai	180
+花落谁家	hua luo shui jia	280
+苟且偷安	gou qie tou an	180
+苟全性命	gou quan xing ming	240
+苟利国家生死以	gou li guo jia sheng si yi	100
+若明若暗	ruo ming ruo an	160
+若有所失	ruo you suo shi	320
+若要人不知	ruo yao ren bu zhi	320
+苦中作乐	ku zhong zuo le	240
+苦其心志	ku qi xin zhi	140
+苦差事	ku chai shi	360
+苦海无边	ku hai wu bian	380
+英姿勃勃	ying zi bo bo	180
+英姿勃发	ying zi bo fa	100
+英气逼人	ying qi bi ren	360
+英雄所见略同	ying xiong suo jian lve tong	300
+英雄无用武之地	ying xiong wu yong wu zhi di	300
+苹果电脑公司	ping guo dian nao gong si	640
+茫无头绪	mang wu tou xu	260
+茫然无措	mang ran wu cuo	160
+茶饭不思	cha fan bu si	220
+茹毛饮血	ru mao yin xue	280
+草草了事	cao cao liao shi	140
+草菅人命	cao jian ren ming	380
+草长莺飞	cao zhang ying fei	180
+荒淫无度	huang yin wu du	120
+荒淫无耻	huang yin wu chi	340
+荒诞无稽	huang dan wu ji	180
+荒谬绝伦	huang miu jue lun	160
+荡人心魄	dang ren xin po	140
+荣归故里	rong gui gu li	100
+荣辱与共	rong ru yu gong	340
+药到病除	yao dao bing chu	220
+莫不成	mo bu cheng	100
+莫可名状	mo ke ming zhuang	140
+莫明其妙	mo ming qi miao	380
+莫此为甚	mo ci wei shen	180
+莺歌燕舞	ying ge yan wu	220
+萍踪浪迹	ping zong lang ji	100
+营私舞弊	ying si wu bi	360
+落叶归根	luo ye gui gen	240
+落拓不羁	luo tuo bu ji	120
+落榜生	luo bang sheng	100
+落脚处	luo jiao chu	300
+落花有意	luo hua you yi	160
+落英缤纷	luo ying bin fen	220
+落落寡合	luo luo gua he	180
+葬身鱼腹	zang shen yu fu	280
+蓬勃向上	peng bo xiang shang	220
+蓬荜生辉	peng bi sheng hui	100
+蓬首垢面	peng shou gou mian	100
+蔫头耷脑	nian tou da nao	220
+薄利多销	bo li duo xiao	200
+藏头露尾	cang tou lu wei	340
+藏污纳垢	cang wu na gou	340
+藏身处	cang shen chu	240
+藏龙卧虎	cang long wo hu	360
+虎入羊群	hu ru yang qun	160
+虎口拔牙	hu kou ba ya	140
+虎头虎脑	hu tou hu nao	160
+虎背熊腰	hu bei xiong yao	240
+虎虎有生气	hu hu you sheng qi	260
+虎虎生威	hu hu sheng wei	100
+虎虎生风	hu hu sheng feng	320
+虎踞龙盘	hu ju long pan	100
+虚席以待	xu xi yi dai	120
+虚无飘渺	xu wu piao miao	240
+虚晃一枪	xu huang yi qiang	200
+虚有其表	xu you qi biao	140
+虽死犹生	sui si you sheng	120
+虽败犹荣	sui bai you rong	200
+虾兵蟹将	xia bing xie jiang	300
+蚍蜉撼树	pi fu han shu	120
+蝇头小利	ying tou xiao li	240
+蝇营狗苟	ying ying gou gou	160
+螳螂捕蝉	tang lang bu chan	280
+血光之灾	xue guang zhi zai	180
+血性汉子	xue xing han zi	200
+血战到底	xue zhan dao di	240
+血流如注	xue liu ru zhu	340
+血浓于水	xue nong yu shui	120
+血清素	xue qing su	300
+行将就木	xing jiang jiu mu	300
+行政管理学	xing zheng guan li xue	660
+行政诉讼法	xing zheng su song fa	660
+行走不便	xing zou bu bian	280
+街巷战	jie xiang zhan	100
+街谈巷议	jie tan xiang yi	260
+衣不蔽体	yi bu bi ti	180
+衣冠不整	yi guan bu zheng	320
+衣冠禽兽	yi guan qin shou	180
+衣香鬓影	yi xiang bin ying	140
+表演艺术家	biao yan yi shu jia	1500
+表里不一	biao li bu yi	280
+表里如一	biao li ru yi	260
+衮衮诸公	gun gun zhu gong	120
+装傻充愣	zhuang sha chong leng	100
+装疯卖傻	zhuang feng mai sha	220
+装饰一新	zhuang shi yi xin	180
+裙带关系	qun dai guan xi	200
+裹脚布	guo jiao bu	120
+褒义词	bao yi ci	220
+襁褓之中	qiang bao zhi zhong	180
+襟怀坦白	jin huai tan bai	120
+覆手为雨	fu shou wei yu	120
+覆水难收	fu shui nan shou	180
+见异思迁	jian yi si qian	300
+见微知著	jian wei zhi zhu	140
+见机而作	jian ji er zuo	200
+见猎心喜	jian lie xin xi	180
+见神见鬼	jian shen jian gui	100
+见财起意	jian cai qi yi	180
+见贤思齐	jian xian si qi	220
+观者如堵	guan zhe ru du	140
+解决目前	jie jue mu qian	100
+解囊相助	jie nang xiang zhu	180
+解民倒悬	jie min dao xuan	300
+解说词	jie shuo ci	140
+触手可及	chu shou ke ji	300
+言一动	yan yi dong	160
+言一语	yan yi yu	240
+言不及义	yan bu ji yi	220
+言不尽意	yan bu jin yi	140
+言不顺	yan bu shun	240
+言为心声	yan wei xin sheng	120
+言之有物	yan zhi you wu	380
+言出必行	yan chu bi xing	100
+言出法随	yan chu fa sui	120
+言归于好	yan gui yu hao	340
+言无不尽	yan wu bu jin	240
+言来语	yan lai yu	160
+言犹在耳	yan you zai er	300
+言简意	yan jian yi	100
+言者无罪	yan zhe wu zui	120
+言行不一	yan xing bu yi	340
+誓不两立	shi bu liang li	200
+誓同生死	shi tong sheng si	320
+计价器	ji jia qi	320
+计划单列市	ji hua dan lie shi	620
+计划处	ji hua chu	280
+计划生育率	ji hua sheng yu lv	5120
+计算机信息	ji suan ji xin xi	1840
+计算机病毒	ji suan ji bing du	1500
+计算机系统	ji suan ji xi tong	1100
+计算机网络	ji suan ji wang luo	580
+计算机辅助	ji suan ji fu zhu	240
+讨人嫌	tao ren xian	200
+讨便宜	tao pian yi	140
+讨厌鬼	tao yan gui	160
+讨生活	tao sheng huo	360
+记大过	ji da guo	260
+讳疾忌医	hui ji ji yi	180
+访贫问苦	fang pin wen ku	300
+评头论足	ping tou lun zu	300
+识别器	shi bie qi	340
+识别码	shi bie ma	300
+识文断字	shi wen duan zi	340
+识时务者为俊杰	shi shi wu zhe wei jun jie	360
+诉诸武力	su zhu wu li	340
+词不达意	ci bu da yi	120
+诚信度	cheng xin du	300
+话不投机半句多	hua bu tou ji ban ju duo	140
+语不惊人死不休	yu bu jing ren si bu xiu	120
+语焉不详	yu yan bu xiang	340
+诲人不倦	hui ren bu juan	300
+诲淫诲盗	hui yin hui dao	100
+说不来	shuo bu lai	200
+说不清道不明	shuo bu qing dao bu ming	300
+说二是二	shuo er shi er	320
+说唱文学	shuo chang wen xue	220
+说得着	shuo de zhe	380
+说怪话	shuo guai hua	220
+说时迟那时快	shuo shi chi na shi kuai	280
+说空话	shuo kong hua	220
+说长道短	shuo chang dao duan	260
+请君入瓮	qing jun ru weng	200
+调制解调器	tiao zhi jie tiao qi	660
+谆谆教导	zhun zhun jiao dao	240
+谆谆教诲	zhun zhun jiao hui	200
+谈古论今	tan gu lun jin	280
+谈笑自如	tan xiao zi ru	100
+谈笑自若	tan xiao zi ruo	320
+谈谈心	tan tan xin	240
+谋杀罪	mou sha zui	220
+谦恭下士	qian gong xia shi	180
+谦恭有礼	qian gong you li	140
+谦谦君子	qian qian jun zi	340
+豆蔻年华	dou kou nian hua	160
+象声词	xiang sheng ci	220
+象形字	xiang xing zi	360
+豪情壮志	hao qing zhuang zhi	280
+豪放不羁	hao fang bu ji	120
+豺狼虎豹	chai lang hu bao	140
+貌似强大	mao si qiang da	160
+貌合神离	mao he shen li	180
+财政危机	cai zheng wei ji	340
+财迷心窍	cai mi xin qiao	260
+贤良方正	xian liang fang zheng	180
+败兴而归	bai xing er gui	200
+败军之将	bai jun zhi jiang	240
+货比三家	huo bi san jia	340
+货畅其流	huo chang qi liu	120
+质朴无华	zhi piao wu hua	100
+贪便宜	tan pian yi	240
+贪多务得	tan duo wu de	240
+贪多嚼不烂	tan duo jiao bu lan	260
+贪天之功	tan tian zhi gong	160
+贪心不足	tan xin bu zu	220
+贪生畏死	tan sheng wei si	140
+贫无立锥	pin wu li zhui	340
+贯彻始终	guan che shi zhong	140
+贱买贵卖	jian mai gui mai	220
+贵不可言	gui bu ke yan	380
+贵人多忘事	gui ren duo wang shi	160
+费口舌	fei kou she	300
+费尽周折	fei jin zhou zhe	340
+费尽心力	fei jin xin li	340
+贻害无穷	yi hai wu qiong	100
+贻笑大方	yi xiao da fang	300
+贼喊捉贼	zei han zhuo zei	220
+贼头贼脑	zei tou zei nao	220
+贼心不死	zei xin bu si	320
+贼眉鼠眼	zei mei shu yan	160
+贿赂罪	hui lu zui	220
+资产负债率	zi chan fu zhai lv	420
+资本密集型	zi ben mi ji xing	400
+赏功罚罪	shang gong fa zui	100
+赏心乐事	shang xin le shi	260
+赏罚严明	shang fa yan ming	100
+赔了夫人又折兵	pei le fu ren you zhe bing	300
+赔小心	pei xiao xin	200
+赞叹声	zan tan sheng	100
+赤地千里	chi di qian li	240
+赤膊上阵	chi bo shang zhen	360
+赫然在目	he ran zai mu	240
+走为上策	zou wei shang ce	280
+走为上计	zou wei shang ji	320
+走村串户	zou cun chuan hu	320
+走私犯	zou si fan	140
+走私罪	zou si zui	160
+走私贩私	zou si fan si	240
+赶潮流	gan chao liu	100
+赶鸭子上架	gan ya zi shang jia	220
+起伏跌宕	qi fu die dang	340
+起早摸黑	qi zao mo hei	120
+起起落落	qi qi luo luo	240
+趁人之危	chen ren zhi wei	120
+趁虚而入	chen xu er ru	260
+超凡入圣	chao fan ru sheng	280
+超现实主义	chao xian shi zhu yi	1420
+越冬作物	yue dong zuo wu	220
+趋之若骛	qu zhi ruo wu	200
+足三里	zu san li	220
+足厥阴肝经	zu jue yin gan jing	300
+足食足兵	zu shi zu bing	100
+跃然纸上	yue ran zhi shang	320
+跑前跑后	pao qian pao hou	360
+跑马卖解	pao ma mai xie	200
+路不拾遗	lu bu shi yi	160
+路遥知马力	lu yao zhi ma li	160
+踌躇不决	chou chu bu jue	180
+踌躇不前	chou chu bu qian	160
+踵事增华	zhong shi zeng hua	120
+踽踽独行	ju ju du xing	120
+身历其境	shen li qi jing	120
+身在曹营心在汉	shen zai cao ying xin zai han	280
+身在江湖	shen zai jiang hu	100
+身强体壮	shen qiang ti zhuang	260
+身心交瘁	shen xin jiao cui	100
+身怀六甲	shen huai liu jia	140
+身无长物	shen wu chang wu	120
+身残志坚	shen can zhi jian	120
+身陷囹圄	shen xian ling yu	380
+身高马大	shen gao ma da	160
+躬身下拜	gong shen xia bai	280
+躬逢其盛	gong feng qi sheng	200
+躲躲藏藏	duo duo cang cang	240
+车到山前必有路	che dao shan qian bi you lu	220
+车毁人亡	che hui ren wang	100
+轩机道	xuan ji dao	160
+转世灵童	zhuan shi ling tong	240
+转悲为喜	zhuan bei wei xi	180
+转益多师	zhuan yi duo shi	160
+转祸为福	zhuan huo wei fu	100
+转轮手枪	zhuan lun shou qiang	360
+软磨硬泡	ruan mo ying pao	300
+轻于鸿毛	qing yu hong mao	260
+轻声细语	qing sheng xi yu	180
+轻薄无行	qing bao wu xing	120
+轻装简从	qing zhuang jian cong	220
+轻言细语	qing yan xi yu	100
+轻车简从	qing che jian cong	140
+载沉载浮	zai chen zai fu	120
+辗转难眠	zhan zhuan nan mian	120
+辩论会	bian lun hui	240
+辩证唯物主义	bian zheng wei wu zhu yi	3680
+迅雷不及掩耳	xun lei bu ji yan er	820
+迅雷不及掩耳之势	xun lei bu ji yan er zhi shi	480
+过五关斩六将	guo wu guan zhan liu jiang	220
+过关斩将	guo guan zhan jiang	300
+过江之鲫	guo jiang zhi ji	160
+过眼云烟	guo yan yun yan	320
+过眼烟云	guo yan yan yun	280
+过街老鼠	guo jie lao shu	340
+迎神赛会	ying shen sai hui	220
+迎难而上	ying nan er shang	380
+迎风招展	ying feng zhao zhan	200
+运动神经元	yun dong shen jing yuan	580
+运十二	yun shi er	200
+运用自如	yun yong zi ru	200
+近亲繁殖	jin qin fan zhi	220
+近地点	jin di dian	380
+近墨者黑	jin mo zhe hei	300
+近朱者赤	jin zhu zhe chi	260
+近水楼台先得月	jin shui lou tai xian de yue	300
+近红外	jin hong wai	380
+返朴归真	fan pu gui zhen	120
+返璞归真	fan pu gui zhen	200
+还治其人之身	hai zhi qi ren zhi shen	700
+这山望着那山高	zhe shan wang zhe na shan gao	220
+这边儿	zhe bian er	240
+进一步提高	jin yi bu ti gao	720
+进身之阶	jin shen zhi jie	160
+进退无路	jin tui wu lu	260
+进退有度	jin tui you du	180
+远亲不如近邻	yuan qin bu ru jin lin	140
+远在天边	yuan zai tian bian	360
+远水不解近渴	yuan shui bu jie jin ke	100
+远水解不了近渴	yuan shui jie bu liao jin ke	140
+远涉重洋	yuan she chong yang	340
+远走他乡	yuan zou ta xiang	360
+违心之论	wei xin zhi lun	100
+连带关系	lian dai guan xi	220
+连日连夜	lian ri lian ye	340
+连根拔起	lian gen ba qi	300
+连环套	lian huan tao	380
+连环计	lian huan ji	260
+连续光谱	lian xu guang pu	260
+连轴转	lian zhou zhuan	260
+迟疑不决	chi yi bu jue	340
+迥然有异	jiong ran you yi	120
+迥然相异	jiong ran xiang yi	200
+迭创新高	die chuang xin gao	280
+述而不作	shu er bu zuo	200
+迷迭香	mi die xiang	200
+迷途知返	mi tu zhi fan	300
+迷魂汤	mi hun tang	320
+追名逐利	zhui ming zhu li	280
+追魂夺命	zhui hun duo ming	320
+退堂鼓	tui tang gu	220
+退而求其次	tui er qiu qi ci	500
+退而结网	tui er jie wang	120
+送往迎来	song wang ying lai	220
+送话器	song hua qi	220
+逆变器	ni bian qi	240
+逆我者亡	ni wo zhe wang	140
+逆水行舟	ni shui xing zhou	380
+逆耳之言	ni er zhi yan	100
+逆耳忠言	ni er zhong yan	100
+选贤举能	xuan xian ju neng	100
+选贤任能	xuan xian ren neng	240
+逐字逐句	zhu zi zhu ju	360
+递归函数	di gui han shu	340
+递眼色	di yan se	220
+通奸罪	tong jian zui	120
+通工易	tong gong yi	360
+通权达变	tong quan da bian	200
+通行无阻	tong xing wu zu	320
+通话器	tong hua qi	240
+通货膨胀率	tong huo peng zhang lv	1440
+通风口	tong feng kou	340
+逝者如斯	shi zhe ru si	380
+逞威风	cheng wei feng	220
+逞强好胜	cheng qiang hao sheng	220
+速生丰产林	su sheng feng chan lin	5160
+造福一方	zao fu yi fang	180
+造谣惑众	zao yao huo zhong	200
+逢山开路	feng shan kai lu	300
+逸出功	yi chu gong	100
+逻各斯	luo ge si	300
+逼良为娼	bi liang wei chang	240
+遁入空门	dun ru kong men	300
+遇难呈祥	yu nan cheng xiang	120
+道不同不相为谋	dao bu tong bu xiang wei mou	120
+道不明	dao bu ming	220
+道高一丈	dao gao yi zhang	120
+道高一尺	dao gao yi chi	200
+遗世独立	yi shi du li	120
+遣词用句	qian ci yong ju	360
+遣词造句	qian ci zao ju	200
+遮人耳目	zhe ren er mu	100
+遮天盖地	zhe tian gai di	220
+遮目鱼	zhe mu yu	140
+遮羞布	zhe xiu bu	260
+遮风挡雨	zhe feng dang yu	280
+避人耳目	bi ren er mu	200
+避实击虚	bi shi ji xu	180
+避实就虚	bi shi jiu xu	280
+避重就轻	bi zhong jiu qing	280
+邀功请赏	yao gong qing shang	220
+邂逅相逢	xie hou xiang feng	320
+邂逅相遇	xie hou xiang yu	320
+邪不胜正	xie bu sheng zheng	120
+邪门歪道	xie men wai dao	220
+邯郸学步	han dan xue bu	180
+郁郁而终	yu yu er zhong	140
+鄙夷不屑	bi yi bu xie	100
+酒色之徒	jiu se zhi tu	160
+酒色财气	jiu se cai qi	240
+酒醉饭饱	jiu zui fan bao	220
+酸文假醋	suan wen jia cu	140
+醉翁之意不在酒	zui weng zhi yi bu zai jiu	1000
+醍醐灌顶	ti hu guan ding	340
+里三层外三层	li san ceng wai san ceng	300
+里外不是人	li wai bu shi ren	200
+重任在肩	zhong ren zai jian	280
+重如泰山	zhong ru tai shan	120
+重峦叠嶂	chong luan die zhang	100
+重庆力帆队	chong qing li fan dui	480
+重归于好	zhong gui yu hao	280
+重病缠身	zhong bing chan shen	100
+重赏之下	zhong shang zhi xia	260
+重起炉灶	chong qi lu zao	160
+重重围困	chong chong wei kun	260
+野火烧不尽	ye huo shao bu jin	180
+野草闲花	ye cao xian hua	100
+量入为出	liang ru wei chu	360
+金不换	jin bu huan	160
+金无足赤	jin wu zu chi	100
+金瓶掣签	jin ping che qian	260
+金鸡独立	jin ji du li	380
+钟鸣鼎食	zhong ming ding shi	160
+钩心斗角	gou xin dou jiao	160
+钩深致远	gou shen zhi yuan	160
+钻木取火	zuan mu qu huo	180
+铁板钉钉	tie ban ding ding	160
+铁骨铮铮	tie gu zheng zheng	260
+铜筋铁骨	tong jin tie gu	120
+铭万	ming wan	360
+铺张扬厉	pu zhang yang li	100
+锄强扶弱	chu qiang fu ruo	260
+锅碗瓢盆	guo wan piao pen	360
+锈迹斑斑	xiu ji ban ban	340
+锐不可当	rui bu ke dang	280
+锒铛入狱	lang dang ru yu	320
+错失良机	cuo shi liang ji	380
+锦绣前程	jin xiu qian cheng	320
+锱铢必较	zi zhu bi jiao	240
+长幼有序	zhang you you xu	240
+长方脸	chang fang lian	280
+长江后浪推前浪	chang jiang hou lang tui qian lang	280
+长蛇阵	chang she zhen	280
+长话短说	chang hua duan shuo	260
+长途汽车站	chang tu qi che zhan	400
+长鼓舞	chang gu wu	280
+门庭冷落	men ting leng luo	220
+门户之争	men hu zhi zheng	380
+门生故吏	men sheng gu li	200
+门生故旧	men sheng gu jiu	300
+闪烁其词	shan shuo qi ci	280
+闪烁其辞	shan shuo qi ci	180
+闭口不谈	bi kou bu tan	280
+闭壳肌	bi ke ji	260
+闭月羞花	bi yue xiu hua	180
+闭目塞听	bi mu se ting	160
+闭门思过	bi men si guo	260
+闭门造车	bi men zao che	280
+问心有愧	wen xin you kui	160
+闲庭信步	xian ting xin bu	260
+闲言碎语	xian yan sui yu	320
+闲言闲语	xian yan xian yu	220
+间皮瘤	jian pi liu	280
+闷声闷气	men sheng men qi	120
+闷葫芦	men hu lu	380
+闹笑话	nao xiao hua	200
+闹肚子	nao du zi	240
+闻名丧胆	wen ming sang dan	280
+闻风而逃	wen feng er tao	200
+闻鸡起舞	wen ji qi wu	380
+阒无一人	qu wu yi ren	160
+防信息泄漏	fang xin xi xie lou	100
+防弹背心	fang dan bei xin	160
+防患于未然	fang huan yu wei ran	1040
+防洪工程	fang hong gong cheng	220
+阴暗处	yin an chu	180
+阴极射线管	yin ji she xian guan	480
+阿是穴	a shi xue	180
+阿谀逢迎	e yu feng ying	120
+陈璧君	chen bi jun	140
+陈规陋习	chen gui lou xi	120
+陈谷子烂芝麻	chen gu zi lan zhi ma	100
+降龙伏虎	xiang long fu hu	360
+降龙十八掌	xiang long shi ba zhang	3260
+除恶务尽	chu e wu jin	280
+除旧布新	chu jiu bu xin	200
+除暴安良	chu bao an liang	320
+除非己莫为	chu fei ji mo wei	400
+随叫随到	sui jiao sui dao	360
+随笔集	sui bi ji	320
+随风倒	sui feng dao	160
+随风而去	sui feng er qu	140
+随风而逝	sui feng er shi	160
+随风飞舞	sui feng fei wu	160
+隐名埋姓	yin ming mai xing	200
+隐忍不发	yin ren bu fa	320
+隐恶扬善	yin e yang shan	140
+隐晦曲折	yin hui qu zhe	160
+隔三岔五	ge san cha wu	340
+隔墙有耳	ge qiang you er	380
+隔岸观火	ge an guan huo	380
+隔行如隔山	ge hang ru ge shan	400
+隔靴搔痒	ge xue sao yang	180
+难于上青天	nan yu shang qing tian	320
+难于登天	nan yu deng tian	180
+难以名状	nan yi ming zhuang	200
+难以言表	nan yi yan biao	240
+难分难舍	nan fen nan she	380
+难辞其咎	nan ci qi jiu	360
+雄姿英发	xiong zi ying fa	140
+雄才伟略	xiong cai wei lve	160
+集中反映	ji zhong fan ying	140
+集中管理	ji zhong guan li	260
+集体所有制	ji ti suo you zhi	2000
+雍容大度	yong rong da du	300
+雨夹雪	yu jia xue	320
+雨打风吹	yu da feng chui	120
+零敲碎打	ling qiao sui da	200
+雷轰电闪	lei hong dian shan	120
+雷鸣电闪	lei ming dian shan	320
+雾里看花	wu li kan hua	340
+震古烁今	zhen gu shuo jin	140
+震天撼地	zhen tian han di	240
+震天雷	zhen tian lei	100
+青出于蓝而胜于蓝	qing chu yu lan er sheng yu lan	100
+青睐有加	qing lai you jia	240
+青红皂白	qing hong zao bai	360
+青翠欲滴	qing cui yu di	180
+青面獠牙	qing mian liao ya	280
+静电感应	jing dian gan ying	380
+非一日之寒	fei yi ri zhi han	180
+非亲非故	fei qin fei gu	380
+非作战	fei zuo zhan	260
+非同凡响	fei tong fan xiang	300
+非国有经济	fei guo you jing ji	280
+非工程	fei gong cheng	260
+非常少	fei chang shao	280
+非常适合	fei chang shi he	160
+非我族类	fei wo zu lei	300
+非智力	fei zhi li	300
+非正规军	fei zheng gui jun	120
+非法所得	fei fa suo de	200
+非礼勿视	fei li wu shi	320
+非艺术	fei yi shu	260
+非驴非马	fei lv fei ma	100
+靠天吃饭	kao tian chi fan	200
+靠山吃山	kao shan chi shan	280
+靠水吃水	kao shui chi shui	180
+靡靡之音	mi mi zhi yin	120
+面和心不和	mian he xin bu he	120
+面壁思过	mian bi si guo	160
+面如冠玉	mian ru guan yu	200
+面如死灰	mian ru si hui	380
+面无血色	mian wu xue se	100
+面有难色	mian you nan se	280
+面目一新	mian mu yi xin	280
+面色如土	mian se ru tu	280
+面貌一新	mian mao yi xin	160
+面露难色	mian lu nan se	180
+革故鼎新	ge gu ding xin	160
+鞠躬礼	ju gong li	160
+鞭辟入里	bian pi ru li	160
+顶风冒雪	ding feng mao xue	180
+顺天应人	shun tian ying ren	140
+顺我者昌	shun wo zhe chang	140
+须发皆白	xu fa jie bai	260
+须臾之间	xu yu zhi jian	240
+顽意儿	wan yi er	360
+顾不了	gu bu liao	240
+顾前不顾后	gu qian bu gu hou	100
+顾左右而言他	gu zuo you er yan ta	260
+顾影自怜	gu ying zi lian	280
+顾盼生姿	gu pan sheng zi	240
+领事裁判权	ling shi cai pan quan	1040
+领袖群伦	ling xiu qun lun	240
+颠倒是非	dian dao shi fei	280
+颠扑不破	dian pu bu po	300
+颠鸾倒凤	dian luan dao feng	100
+风云突变	feng yun tu bian	340
+风俗人情	feng su ren qing	320
+风光一时	feng guang yi shi	160
+风华绝代	feng hua jue dai	160
+风吹草低见牛羊	feng chui cao di jian niu yang	200
+风吹雨淋	feng chui yu lin	140
+风和日暖	feng he ri nuan	100
+风急浪高	feng ji lang gao	120
+风流云散	feng liu yun san	220
+风里来雨里去	feng li lai yu li qu	100
+风雨不透	feng yu bu tou	220
+风雨交加	feng yu jiao jia	320
+风雨剥蚀	feng yu bo shi	140
+风雨如晦	feng yu ru hui	260
+风雨如磐	feng yu ru pan	140
+风雪交加	feng xue jiao jia	180
+风霜雨雪	feng shuang yu xue	320
+风韵犹存	feng yun you cun	200
+风马牛不相及	feng ma niu bu xiang ji	560
+飒爽英姿	sa shuang ying zi	200
+飘洋过海	piao yang guo hai	280
+飘飘扬扬	piao piao yang yang	160
+飘飘摇摇	piao piao yao yao	200
+飘飘欲仙	piao piao yu xian	340
+飞来横祸	fei lai heng huo	220
+飞流直下	fei liu zhi xia	140
+飞流直下三千尺	fei liu zhi xia san qian chi	140
+飞蛾扑火	fei e pu huo	220
+飞龙在天	fei long zai tian	360
+食不下咽	shi bu xia yan	360
+食不厌精	shi bu yan jing	180
+食不果腹	shi bu guo fu	120
+食不甘味	shi bu gan wei	300
+食指大动	shi zhi da dong	200
+食言而肥	shi yan er fei	240
+饕餮之徒	tao tie zhi tu	100
+饥不择食	ji bu ze shi	360
+饥餐渴饮	ji can ke yin	200
+饮食男女	yin shi nan nv	240
+饮鸩止渴	yin zhen zhi ke	300
+饱暖思淫欲	bao nuan si yin yu	260
+饱眼福	bao yan fu	160
+饱经世故	bao jing shi gu	120
+饱经沧桑	bao jing cang sang	360
+饱食终日	bao shi zhong ri	260
+饶有兴味	rao you xing wei	220
+饿虎扑食	e hu pu shi	180
+首尾相连	shou wei xiang lian	200
+首鼠两端	shou shu liang duan	140
+香消玉殒	xiang xiao yu yun	180
+马上得天下	ma shang de tian xia	340
+马克思主义	ma ke si zhu yi	55180
+马克思主义者	ma ke si zhu yi zhe	2520
+马失前蹄	ma shi qian ti	300
+驴唇不对马嘴	lv chun bu dui ma zui	140
+驴打滚	lv da gun	260
+骄兵必败	jiao bing bi bai	100
+骄阳似火	jiao yang shi huo	340
+骨肉相残	gu rou xiang can	120
+骨肉至亲	gu rou zhi qin	120
+骨质疏松症	gu zhi shu song zheng	680
+骨鲠在喉	gu geng zai hou	100
+髀肉复生	bi rou fu sheng	100
+高不成低不就	gao bu cheng di bu jiu	260
+高低贵贱	gao di gui jian	300
+高姿态	gao zi tai	200
+高尔夫球场	gao er fu qiu chang	1460
+高山仰止	gao shan yang zhi	300
+高朋满座	gao peng man zuo	240
+高等教育法	gao deng jiao yu fa	660
+高视阔步	gao shi kuo bu	140
+高速公路网	gao su gong lu wang	5360
+高飞远走	gao fei yuan zou	320
+高高挂起	gao gao gua qi	160
+高鼻深目	gao bi shen mu	280
+鬼哭神嚎	gui ku shen hao	160
+鬼天气	gui tian qi	180
+鬼头鬼脑	gui tou gui nao	380
+鬼神莫测	gui shen mo ce	220
+鬼蜮伎俩	gui yu ji liang	280
+鬼见愁	gui jian chou	340
+鬼计多端	gui ji duo duan	260
+魂牵梦绕	hun qian meng rao	180
+魂牵梦萦	hun qian meng ying	380
+魄散魂飞	po san hun fei	120
+魑魅魍魉	chi mei wang liang	220
+魔高一丈	mo gao yi zhang	180
+魔高一尺	mo gao yi chi	100
+鱼与熊掌	yu yu xiong zhang	120
+鱼水情深	yu shui qing shen	180
+鱼目混珠	yu mu hun zhu	380
+鱼肉乡里	yu rou xiang li	200
+鲍鱼之肆	bao yu zhi si	140
+鲜之意	xian zhi yi	160
+鲜衣怒马	xian yi nu ma	100
+鳏寡孤独	guan gua gu du	160
+鸟兽散	niao shou san	140
+鸟尽弓藏	niao jin gong cang	280
+鸡冠花	ji guan hua	200
+鸡犬不惊	ji quan bu jing	100
+鸡犬之声相闻	ji quan zhi sheng xiang wen	100
+鸡犬升天	ji quan sheng tian	200
+鸡蛋清	ji dan qing	380
+鸡足山	ji zu shan	360
+鸡零狗碎	ji ling gou sui	280
+鸡飞狗走	ji fei gou zou	160
+鸡飞蛋打	ji fei dan da	340
+鸡鸣犬吠	ji ming quan fei	140
+鸡鸣狗盗	ji ming gou dao	300
+鸣不平	ming bu ping	320
+鸣冤叫屈	ming yuan jiao qu	100
+鸣锣喝道	ming luo he dao	100
+鸣锣开道	ming luo kai dao	100
+鹅毛大雪	e mao da xue	340
+鹅蛋脸	e dan lian	360
+鹊桥相会	que qiao xiang hui	140
+鹏笑道	peng xiao dao	220
+鹑衣百结	chun yi bai jie	100
+鹤发童颜	he fa tong yan	220
+麻沸散	ma fei san	140
+麻雀虽小	ma que sui xiao	200
+黄金分割	huang jin fen ge	300
+黑天半夜	hei tian ban ye	140
+黔驴技穷	qian lv ji qiong	280
+黯淡无光	an dan wu guang	180
+鼎力相助	ding li xiang zhu	260
+鼎足之势	ding zu zhi shi	260
+鼎足而三	ding zu er san	140
+鼎足而立	ding zu er li	180
+鼓乐喧天	gu yue xuan tian	240
+鼓乐齐鸣	gu yue qi ming	360
+鼓舞人心	gu wu ren xin	380
+鼠目寸光	shu mu cun guang	260
+鼠窃狗盗	shu qie gou dao	100
+鼻孔朝天	bi kong chao tian	200
+鼻青脸肿	bi qing lian zhong	380
+齐步走	qi bu zou	220
+龙涎香	long xian xiang	220
+龙蛇混杂	long she hun za	200
+龙蟠虎踞	long pan hu ju	120
+龙驭上宾	long yu shang bin	120

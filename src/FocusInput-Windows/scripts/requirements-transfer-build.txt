@@ -1,0 +1,3 @@
+-r requirements-transfer.txt
+pyinstaller>=6.22,<7
+pywebview==6.2.1

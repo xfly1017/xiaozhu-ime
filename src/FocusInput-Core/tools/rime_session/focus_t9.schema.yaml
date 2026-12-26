@@ -1,0 +1,42 @@
+# 原创九键方案。数字键直接进入 librime 会话，不用全拼代替。
+# 未复制同文 / Trime / 小狼毫源码。词表只含探针合成词。
+# encoding: utf-8
+
+schema:
+  schema_id: focus_t9
+  name: 专注探针九键
+  version: "2026.12.08"
+
+switches:
+  - name: ascii_mode
+    reset: 0
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - script_translator
+  filters:
+    - uniquifier
+
+speller:
+  alphabet: "98765432"
+  delimiter: " '"
+
+translator:
+  dictionary: focus_t9
+  enable_user_dict: true
+  enable_sentence: true

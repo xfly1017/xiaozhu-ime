@@ -1,0 +1,8 @@
+*.exe
+*.obj
+*.pdb
+*.ilk
+bin/
+dist/
+# 上游/参考源码为独立 git 仓库，不纳入小住工程
+vendor/

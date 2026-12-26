@@ -1,0 +1,21 @@
+# 小住多排候选：不改雾凇上游文件，全部用 patch。
+# processors 用**整表重写**而不是 @before 下标：@before 是下标语义，插入后会让后面
+# 的下标漂移（上一版就是把 grid 处理器插到了 key_binder 之后，PgDn 被雾凇的
+# key_bindings 吞掉，翻页永远无效）。整表重写顺序确定、可复现。
+patch:
+  engine/processors:
+    - "lua_processor@*select_character"
+    - ascii_composer
+    - recognizer
+    - "lua_processor@*xiaozhu_grid_processor"
+    - key_binder
+    - speller
+    - "lua_processor@*url_literal"
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  engine/segmentors/@before 0: lua_segmentor@*url_literal_seg
+  engine/translators/@before 0: lua_translator@*url_literal_tr
+  engine/filters/@after 10: lua_filter@*xiaozhu_grid_filter
+  menu/page_size: 36

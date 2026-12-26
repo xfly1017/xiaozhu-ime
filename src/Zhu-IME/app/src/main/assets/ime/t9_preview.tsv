@@ -1,0 +1,4680 @@
+2	a
+3	e
+4	h
+5	l
+6	n
+7	s
+8	t
+9	w
+22	ba
+23	ce
+24	bi
+25	a l
+26	an
+27	a s
+28	bu
+29	a y
+32	da
+33	de
+34	di
+35	e l
+36	en
+37	er
+38	fu
+39	e x
+42	ha
+43	he
+44	hh
+45	hl
+46	hm
+47	hs
+48	gu
+49	hw
+52	la
+53	le
+54	li
+55	ll
+56	lo
+57	ls
+58	lu
+59	lw
+62	na
+63	ne
+64	ni
+65	n l
+66	mo
+67	n s
+68	ou
+69	o y
+72	pa
+73	re
+74	ri
+75	sl
+76	po
+77	ss
+78	qu
+79	sw
+82	ta
+83	te
+84	ti
+85	tl
+86	to
+87	ts
+88	tu
+89	tw
+92	ya
+93	ye
+94	yi
+95	wl
+96	wo
+97	ws
+98	yu
+99	ww
+222	a a a
+223	ba d
+224	cai
+225	ba l
+226	ban
+227	ba s
+228	a bu
+229	ba w
+232	a da
+233	a de
+234	bei
+235	ce l
+236	ben
+237	a er
+238	a du
+239	ce z
+242	cha
+243	bie
+244	chi
+245	bi j
+246	bin
+247	bi r
+248	chu
+249	bi x
+252	a la
+253	a ke
+254	a li
+255	a ll
+256	a lo
+257	a ls
+258	a lu
+259	a lw
+262	a ma
+263	bo f
+264	ang
+265	bo k
+266	con
+267	an q
+268	cou
+269	an z
+272	a sa
+273	a se
+274	a si
+275	a sl
+276	a po
+277	a ss
+278	a su
+279	a sw
+282	bu c
+283	bu e
+284	cui
+285	bu j
+286	cuo
+287	bu s
+288	a tu
+289	bu y
+292	a ya
+293	a we
+294	a yi
+295	a wl
+296	a yo
+297	a ws
+298	a yu
+299	a ww
+322	e ba
+323	da e
+324	dai
+325	da j
+326	dao
+327	fa s
+328	e bu
+329	fa z
+332	de b
+333	e de
+334	fei
+335	de j
+336	fen
+337	e er
+338	e du
+339	de x
+342	dia
+343	die
+344	di g
+345	di j
+346	din
+347	di q
+348	diu
+349	di y
+352	e la
+353	e le
+354	e ji
+355	e ll
+356	e lo
+357	e ls
+358	e lu
+359	e lw
+362	en a
+363	en e
+364	eng
+365	fo j
+366	e mo
+367	fo s
+368	dou
+369	en y
+372	er b
+373	er d
+374	e si
+375	er j
+376	er n
+377	er q
+378	e su
+379	er y
+382	dua
+383	du e
+384	dui
+385	fu j
+386	duo
+387	fu q
+388	e tu
+389	fu w
+392	e wa
+393	e we
+394	e yi
+395	e wl
+396	e yo
+397	e ws
+398	e yu
+399	e ww
+422	ha b
+423	ha e
+424	hai
+425	ha l
+426	hao
+427	ha s
+428	ha t
+429	ha w
+432	he b
+433	ge d
+434	gei
+435	he l
+436	hen
+437	ge r
+438	he t
+439	ge z
+442	hha
+443	hhe
+444	hhh
+445	hhl
+446	hhn
+447	hhs
+448	hht
+449	hhw
+452	hla
+453	hle
+454	hlh
+455	hll
+456	hln
+457	hls
+458	hlt
+459	hlw
+462	hm a
+463	hm e
+464	hng
+465	hm l
+466	gon
+467	hm s
+468	hou
+469	hm w
+472	hsa
+473	hse
+474	hsh
+475	hsl
+476	hsn
+477	hss
+478	hst
+479	hsw
+482	hua
+483	gu d
+484	hui
+485	gu j
+486	guo
+487	gu p
+488	gu t
+489	hu x
+492	hwa
+493	hwe
+494	hwh
+495	hwl
+496	hwn
+497	hws
+498	hwt
+499	hww
+522	ka b
+523	ka f
+524	lai
+525	la j
+526	kan
+527	ka p
+528	ka t
+529	la z
+532	ke a
+533	ke f
+534	lei
+535	ke j
+536	ken
+537	ke s
+538	ke t
+539	ke y
+542	jia
+543	jie
+544	ji g
+545	li j
+546	jin
+547	ji s
+548	jiu
+549	ji x
+552	lla
+553	lle
+554	llh
+555	lll
+556	lln
+557	lls
+558	llt
+559	llw
+562	lo a
+563	lo e
+564	lo h
+565	lo l
+566	kon
+567	lo s
+568	lou
+569	lo w
+572	lsa
+573	lse
+574	lsh
+575	lsl
+576	lsn
+577	lss
+578	lst
+579	lsw
+582	kua
+583	jue
+584	kui
+585	ju l
+586	jun
+587	ju r
+588	ju t
+589	ju y
+592	lwa
+593	lwe
+594	lwh
+595	lwl
+596	lwn
+597	lws
+598	lwt
+599	lww
+622	na b
+623	ma f
+624	mai
+625	na l
+626	nan
+627	ma s
+628	na t
+629	na x
+632	ne a
+633	ne e
+634	mei
+635	ne l
+636	men
+637	ne s
+638	ne t
+639	me y
+642	nia
+643	mie
+644	ni h
+645	ni j
+646	nin
+647	ni s
+648	niu
+649	ni y
+652	n la
+653	n le
+654	n li
+655	n ll
+656	n lo
+657	n ls
+658	n lu
+659	n lw
+662	mo b
+663	mo f
+664	mo h
+665	mo k
+666	o o o
+667	mo s
+668	mou
+669	mo x
+672	n pa
+673	n re
+674	n ri
+675	n sl
+676	n po
+677	n ss
+678	n qu
+679	n sw
+682	mu b
+683	nue
+684	nv h
+685	nu l
+686	nuo
+687	mu q
+688	mu t
+689	nv x
+692	n ya
+693	n ye
+694	n yi
+695	n wl
+696	o yo
+697	n ws
+698	n yu
+699	n ww
+722	pa c
+723	sa d
+724	pai
+725	sa j
+726	san
+727	pa s
+728	sa t
+729	pa z
+732	se c
+733	re d
+734	pei
+735	re l
+736	ren
+737	re q
+738	re t
+739	re x
+742	sha
+743	qie
+744	shi
+745	qi l
+746	qin
+747	qi s
+748	shu
+749	qi y
+752	sla
+753	sle
+754	slh
+755	sll
+756	sln
+757	sls
+758	slt
+759	slw
+762	po c
+763	po d
+764	po h
+765	po j
+766	ron
+767	po p
+768	rou
+769	po y
+772	ssa
+773	sse
+774	ssh
+775	ssl
+776	ssn
+777	sss
+778	sst
+779	ssw
+782	qu a
+783	que
+784	sui
+785	qu l
+786	suo
+787	su s
+788	pu t
+789	qu y
+792	swa
+793	swe
+794	swh
+795	swl
+796	swn
+797	sws
+798	swt
+799	sww
+822	ta b
+823	ta d
+824	tai
+825	ta j
+826	tan
+827	ta s
+828	ta t
+829	ta z
+832	te b
+833	te d
+834	tei
+835	te j
+836	ten
+837	te s
+838	te t
+839	te z
+842	tia
+843	tie
+844	ti g
+845	ti j
+846	tin
+847	ti s
+848	ti t
+849	ti x
+852	tla
+853	tle
+854	tlh
+855	tll
+856	tln
+857	tls
+858	tlt
+859	tlw
+862	tna
+863	tne
+864	tnh
+865	tnl
+866	ton
+867	tns
+868	tou
+869	tnw
+872	tsa
+873	tse
+874	tsh
+875	tsl
+876	tsn
+877	tss
+878	tst
+879	tsw
+882	tua
+883	tu d
+884	tui
+885	tu j
+886	tuo
+887	tu p
+888	tu t
+889	tu x
+892	twa
+893	twe
+894	twh
+895	twl
+896	twn
+897	tws
+898	twt
+899	tww
+922	ya c
+923	ya d
+924	zai
+925	ya l
+926	yao
+927	ya s
+928	ya t
+929	za z
+932	ye b
+933	ye e
+934	wei
+935	ye j
+936	wen
+937	ye s
+938	ye t
+939	ye w
+942	xia
+943	zhe
+944	zhi
+945	zi j
+946	xin
+947	yi q
+948	zhu
+949	yi x
+952	wla
+953	wle
+954	wlh
+955	wll
+956	wln
+957	wls
+958	wlt
+959	wlw
+962	wo a
+963	wo d
+964	wo g
+965	wo j
+966	wo m
+967	wo s
+968	you
+969	wo y
+972	wsa
+973	wse
+974	wsh
+975	wsl
+976	wsn
+977	wss
+978	wst
+979	wsw
+982	xua
+983	yue
+984	zui
+985	wu l
+986	zuo
+987	xu q
+988	wu t
+989	xu y
+992	wwa
+993	wwe
+994	wwh
+995	wwl
+996	wwn
+997	wws
+998	wwt
+999	www
+2222	ba ba
+2223	a a a e
+2224	ba bi
+2225	a a a l
+2226	a bao
+2227	a ba s
+2228	ba bu
+2229	a a a w
+2232	ba da
+2233	ba de
+2234	ba di
+2235	ba e l
+2236	ba en
+2237	ba er
+2238	ba du
+2239	ba e x
+2242	ba ha
+2243	ba ge
+2244	a chi
+2245	cai l
+2246	cai n
+2247	cai q
+2248	ba hu
+2249	cai y
+2252	ba la
+2253	ba le
+2254	ba li
+2255	ba ll
+2256	ba lo
+2257	ba ls
+2258	ba lu
+2259	ba lw
+2262	ba ma
+2263	bao e
+2264	bang
+2265	bao k
+2266	ba mo
+2267	can s
+2268	ba ou
+2269	cao z
+2272	ba sa
+2273	ba re
+2274	ba qi
+2275	ba sl
+2276	ba po
+2277	ba ss
+2278	ca qu
+2279	ba sw
+2282	ba ta
+2283	ba te
+2284	ba ti
+2285	a bu l
+2286	a cuo
+2287	a bu s
+2288	ba tu
+2289	a bu z
+2292	ba ya
+2293	ba ye
+2294	ba xi
+2295	ba wl
+2296	ba wo
+2297	ba ws
+2298	ba wu
+2299	ba ww
+2322	ce ba
+2323	ce ce
+2324	a dai
+2325	a da l
+2326	a dao
+2327	a da s
+2328	ce bu
+2329	a da w
+2332	a de a
+2333	ce de
+2334	a fei
+2335	a de l
+2336	a fen
+2337	ce er
+2338	a e du
+2339	a de w
+2342	bei a
+2343	a die
+2344	bei h
+2345	bei j
+2346	bei n
+2347	bei r
+2348	a diu
+2349	bei z
+2352	ce la
+2353	ce le
+2354	ce li
+2355	ce ll
+2356	ce lo
+2357	ce ls
+2358	ce ju
+2359	ce lw
+2362	ce ma
+2363	ce ne
+2364	ceng
+2365	ben l
+2366	a e mo
+2367	ben r
+2368	ce mu
+2369	ben z
+2372	a er a
+2373	a er e
+2374	a e si
+2375	a er k
+2376	a er n
+2377	a er s
+2378	ce su
+2379	a er w
+2382	ce ta
+2383	a du e
+2384	a dui
+2385	a du l
+2386	a duo
+2387	a du s
+2388	ce tu
+2389	a du w
+2392	ce ya
+2393	ce ye
+2394	ce zi
+2395	ce wl
+2396	ce wo
+2397	ce ws
+2398	ce xu
+2399	ce ww
+2422	ci ba
+2423	cha e
+2424	ci ci
+2425	cha k
+2426	biao
+2427	cha r
+2428	bi bu
+2429	cha x
+2432	ai da
+2433	ai de
+2434	ci di
+2435	che l
+2436	chen
+2437	bi er
+2438	bi du
+2439	che x
+2442	chi a
+2443	ai ge
+2444	chi g
+2445	chi l
+2446	chi n
+2447	chi s
+2448	ai hu
+2449	chi x
+2452	ai ka
+2453	ci ke
+2454	bi li
+2455	bi ll
+2456	bi lo
+2457	bi ls
+2458	ci ju
+2459	bi lw
+2462	ai ma
+2463	bi ne
+2464	bing
+2465	bin j
+2466	bi mo
+2467	bin q
+2468	chou
+2469	bin y
+2472	bi sa
+2473	bi se
+2474	bi qi
+2475	bi sl
+2476	bi po
+2477	bi ss
+2478	bi ru
+2479	bi sw
+2482	ai ta
+2483	bi te
+2484	chui
+2485	chu l
+2486	chun
+2487	chu q
+2488	ci tu
+2489	chu x
+2492	ai ya
+2493	bi ye
+2494	bi zi
+2495	bi wl
+2496	bi wo
+2497	bi ws
+2498	bi xu
+2499	bi ww
+2522	a la a
+2523	a la e
+2524	a lai
+2525	a la l
+2526	a lan
+2527	a la s
+2528	a la t
+2529	a la x
+2532	a le a
+2533	a le e
+2534	a lei
+2535	a ke l
+2536	a ken
+2537	a ke s
+2538	a ke t
+2539	a ke w
+2542	a jia
+2543	a jie
+2544	a ji g
+2545	a li l
+2546	a jin
+2547	a li s
+2548	a jiu
+2549	a li w
+2552	a lla
+2553	a lle
+2554	a llh
+2555	a lll
+2556	a lln
+2557	a lls
+2558	a llt
+2559	a llw
+2562	a lo a
+2563	a lo e
+2564	a lo h
+2565	a lo l
+2566	a lo n
+2567	a lo s
+2568	a lou
+2569	a lo w
+2572	a lsa
+2573	a lse
+2574	a lsh
+2575	a lsl
+2576	a lsn
+2577	a lss
+2578	a lst
+2579	a lsw
+2582	a kua
+2583	a jue
+2584	a kui
+2585	a ju l
+2586	a lun
+2587	a ju r
+2588	a lu t
+2589	a ju y
+2592	a lwa
+2593	a lwe
+2594	a lwh
+2595	a lwl
+2596	a lwn
+2597	a lws
+2598	a lwt
+2599	a lww
+2622	ao ba
+2623	an ce
+2624	bo ai
+2625	a ma l
+2626	an an
+2627	a ma s
+2628	an bu
+2629	a ma w
+2632	bo da
+2633	bo de
+2634	ao di
+2635	an e l
+2636	a men
+2637	bo er
+2638	an fu
+2639	an e x
+2642	an ha
+2643	bo he
+2644	ang g
+2645	ang l
+2646	a nin
+2647	ang s
+2648	bo gu
+2649	ang z
+2652	ao la
+2653	bo ke
+2654	bo li
+2655	an ll
+2656	an lo
+2657	an ls
+2658	an ju
+2659	an lw
+2662	an na
+2663	an ne
+2664	cong
+2665	an n l
+2666	an mo
+2667	an n s
+2668	an mu
+2669	an o y
+2672	bo sa
+2673	an se
+2674	bo qi
+2675	an sl
+2676	an po
+2677	an ss
+2678	bo qu
+2679	an sw
+2682	an ta
+2683	bo te
+2684	an ti
+2685	cou j
+2686	a nuo
+2687	cou r
+2688	ao tu
+2689	cou z
+2692	an ya
+2693	ao ye
+2694	bo zi
+2695	an wl
+2696	an wo
+2697	an ws
+2698	an xu
+2699	an ww
+2722	a pa a
+2723	a pa e
+2724	a pai
+2725	a sa j
+2726	a san
+2727	a pa q
+2728	a sa t
+2729	a pa z
+2732	a se a
+2733	a se e
+2734	a pei
+2735	a se l
+2736	a ren
+2737	a se s
+2738	a se t
+2739	a se w
+2742	a sha
+2743	a qie
+2744	a shi
+2745	a qi l
+2746	a qin
+2747	a si p
+2748	a shu
+2749	a si w
+2752	a sla
+2753	a sle
+2754	a slh
+2755	a sll
+2756	a sln
+2757	a sls
+2758	a slt
+2759	a slw
+2762	a po a
+2763	a po e
+2764	a po h
+2765	a po l
+2766	a po n
+2767	a po s
+2768	a rou
+2769	a po w
+2772	a ssa
+2773	a sse
+2774	a ssh
+2775	a ssl
+2776	a ssn
+2777	a sss
+2778	a sst
+2779	a ssw
+2782	a qu a
+2783	a que
+2784	a sui
+2785	a su l
+2786	a suo
+2787	a su s
+2788	a su t
+2789	a su w
+2792	a swa
+2793	a swe
+2794	a swh
+2795	a swl
+2796	a swn
+2797	a sws
+2798	a swt
+2799	a sww
+2822	bu ba
+2823	bu ce
+2824	bu bi
+2825	bu a l
+2826	bu an
+2827	bu a s
+2828	bu bu
+2829	bu a y
+2832	bu da
+2833	bu de
+2834	bu di
+2835	a te l
+2836	bu en
+2837	bu er
+2838	bu fu
+2839	bu e w
+2842	bu ha
+2843	bu he
+2844	cui h
+2845	cui j
+2846	cui n
+2847	cui r
+2848	bu gu
+2849	cui y
+2852	bu ka
+2853	bu ke
+2854	bu ji
+2855	bu ll
+2856	bu lo
+2857	bu ls
+2858	bu ju
+2859	bu lw
+2862	bu na
+2863	bu ne
+2864	bu ni
+2865	cun k
+2866	bu mo
+2867	cuo s
+2868	bu ou
+2869	cun z
+2872	bu pa
+2873	bu re
+2874	bu qi
+2875	bu sl
+2876	bu po
+2877	bu ss
+2878	bu ru
+2879	bu sw
+2882	bu ta
+2883	bu te
+2884	bu ti
+2885	a tu l
+2886	a tuo
+2887	a tu s
+2888	bu tu
+2889	a tu w
+2892	bu ya
+2893	bu ye
+2894	bu yi
+2895	bu wl
+2896	bu wo
+2897	bu ws
+2898	bu zu
+2899	bu ww
+2922	a ya a
+2923	a ya e
+2924	a zai
+2925	a ya l
+2926	a yao
+2927	a ya s
+2928	a ya t
+2929	a ya w
+2932	a ye a
+2933	a ye e
+2934	a wei
+2935	a ye j
+2936	a wen
+2937	a ye s
+2938	a ye t
+2939	a ye w
+2942	a xia
+2943	a zhe
+2944	a zhi
+2945	a yi l
+2946	a xin
+2947	a yi s
+2948	a zhu
+2949	a zi x
+2952	a wla
+2953	a wle
+2954	a wlh
+2955	a wll
+2956	a wln
+2957	a wls
+2958	a wlt
+2959	a wlw
+2962	a wo a
+2963	a yo e
+2964	a yo h
+2965	a yo l
+2966	a yo n
+2967	a yo s
+2968	a you
+2969	a yo w
+2972	a wsa
+2973	a wse
+2974	a wsh
+2975	a wsl
+2976	a wsn
+2977	a wss
+2978	a wst
+2979	a wsw
+2982	a yu a
+2983	a yue
+2984	a zui
+2985	a wu l
+2986	a zuo
+2987	a xu q
+2988	a wu t
+2989	a yu w
+2992	a wwa
+2993	a wwe
+2994	a wwh
+2995	a wwl
+2996	a wwn
+2997	a wws
+2998	a wwt
+2999	a www
+3222	da ba
+3223	da ce
+3224	da bi
+3225	e ba l
+3226	da an
+3227	e ba s
+3228	fa bu
+3229	e ba w
+3232	da da
+3233	da de
+3234	da di
+3235	da e l
+3236	da fo
+3237	da er
+3238	da fu
+3239	da e w
+3242	da ha
+3243	da ge
+3244	e chi
+3245	dai l
+3246	dai n
+3247	dai s
+3248	da hu
+3249	dai z
+3252	da ka
+3253	da ke
+3254	da ji
+3255	da ll
+3256	da lo
+3257	da ls
+3258	fa lv
+3259	da lw
+3262	da ma
+3263	da ne
+3264	dang
+3265	dao l
+3266	da mo
+3267	dan s
+3268	da nu
+3269	fan z
+3272	da pa
+3273	fa re
+3274	da pi
+3275	da sl
+3276	da po
+3277	da ss
+3278	da ru
+3279	da sw
+3282	da ta
+3283	da te
+3284	da ti
+3285	e bu l
+3286	e cuo
+3287	e bu s
+3288	da tu
+3289	e bu w
+3292	da ya
+3293	da ye
+3294	da zi
+3295	da wl
+3296	da wo
+3297	da ws
+3298	da yu
+3299	da ww
+3322	de ba
+3323	de ce
+3324	de ai
+3325	de a l
+3326	de an
+3327	de a s
+3328	de bu
+3329	de a y
+3332	de da
+3333	de de
+3334	de di
+3335	e de l
+3336	de en
+3337	de er
+3338	de fu
+3339	e de w
+3342	de ha
+3343	de ge
+3344	fei h
+3345	fei j
+3346	fei n
+3347	fei p
+3348	de gu
+3349	fei y
+3352	de la
+3353	de le
+3354	de li
+3355	de ll
+3356	de lo
+3357	de ls
+3358	de lu
+3359	de lw
+3362	de ma
+3363	fen e
+3364	deng
+3365	fen l
+3366	de mo
+3367	fen p
+3368	e dou
+3369	fen x
+3372	de pa
+3373	de re
+3374	de qi
+3375	e er l
+3376	de po
+3377	e er q
+3378	de qu
+3379	e er w
+3382	de ta
+3383	de te
+3384	de ti
+3385	e du l
+3386	e duo
+3387	e du s
+3388	de tu
+3389	e du w
+3392	de ya
+3393	de ye
+3394	de yi
+3395	de wl
+3396	de wo
+3397	de ws
+3398	de yu
+3399	de ww
+3422	di ba
+3423	di ce
+3424	di ai
+3425	dia l
+3426	dian
+3427	dia s
+3428	di bu
+3429	dia w
+3432	di da
+3433	di de
+3434	di di
+3435	die j
+3436	di en
+3437	di er
+3438	di fu
+3439	die z
+3442	di ha
+3443	di he
+3444	di hh
+3445	di hl
+3446	di hm
+3447	di hs
+3448	di gu
+3449	di hw
+3452	di la
+3453	di ke
+3454	di li
+3455	di ll
+3456	di lo
+3457	di ls
+3458	di ku
+3459	di lw
+3462	di na
+3463	di ne
+3464	ding
+3465	di n l
+3466	di mo
+3467	di n s
+3468	e gou
+3469	di o y
+3472	di pa
+3473	di se
+3474	di si
+3475	di sl
+3476	di po
+3477	di ss
+3478	di qu
+3479	di sw
+3482	e hua
+3483	di te
+3484	e gui
+3485	diu l
+3486	e guo
+3487	diu s
+3488	di tu
+3489	diu x
+3492	di ya
+3493	di ye
+3494	di yi
+3495	di wl
+3496	di wo
+3497	di ws
+3498	di yu
+3499	di ww
+3522	e la a
+3523	e la e
+3524	e lai
+3525	e la j
+3526	e kan
+3527	e ka p
+3528	e ka t
+3529	e la z
+3532	e le a
+3533	e le e
+3534	e lei
+3535	e ke j
+3536	e ken
+3537	e ke s
+3538	e ke t
+3539	e ke y
+3542	e jia
+3543	e lie
+3544	e ji h
+3545	e ji l
+3546	e jin
+3547	e ji s
+3548	e jiu
+3549	e ji w
+3552	e lla
+3553	e lle
+3554	e llh
+3555	e lll
+3556	e lln
+3557	e lls
+3558	e llt
+3559	e llw
+3562	e lo a
+3563	e lo e
+3564	e lo h
+3565	e lo l
+3566	e lo n
+3567	e lo s
+3568	e lou
+3569	e lo w
+3572	e lsa
+3573	e lse
+3574	e lsh
+3575	e lsl
+3576	e lsn
+3577	e lss
+3578	e lst
+3579	e lsw
+3582	e kua
+3583	e jue
+3584	e kui
+3585	e ju l
+3586	e jun
+3587	e ju r
+3588	e ju t
+3589	e ju y
+3592	e lwa
+3593	e lwe
+3594	e lwh
+3595	e lwl
+3596	e lwn
+3597	e lws
+3598	e lwt
+3599	e lww
+3622	en ba
+3623	en ce
+3624	en ai
+3625	en a l
+3626	e nan
+3627	en a s
+3628	en bu
+3629	en a w
+3632	fo fa
+3633	en de
+3634	e mei
+3635	en e l
+3636	en en
+3637	en er
+3638	en fu
+3639	en e x
+3642	en ha
+3643	en he
+3644	eng h
+3645	eng l
+3646	e nin
+3647	eng s
+3648	en gu
+3649	eng w
+3652	en la
+3653	en le
+3654	en li
+3655	en ll
+3656	en lo
+3657	en ls
+3658	en lu
+3659	en lw
+3662	en na
+3663	en ne
+3664	dong
+3665	e mo l
+3666	e o o o
+3667	e mo s
+3668	en ou
+3669	e mo w
+3672	en pa
+3673	en re
+3674	fo si
+3675	en sl
+3676	en po
+3677	en ss
+3678	fo ru
+3679	en sw
+3682	fo ta
+3683	dou e
+3684	en ti
+3685	dou j
+3686	e nuo
+3687	dou s
+3688	en tu
+3689	dou y
+3692	fo ya
+3693	en ye
+3694	en yi
+3695	en wl
+3696	en wo
+3697	en ws
+3698	fo zu
+3699	en ww
+3722	er ba
+3723	er ce
+3724	er ci
+3725	er a l
+3726	e ran
+3727	er a s
+3728	er bu
+3729	er a y
+3732	er da
+3733	er de
+3734	er di
+3735	er e l
+3736	e ren
+3737	er er
+3738	er du
+3739	er e x
+3742	e sha
+3743	er ge
+3744	e shi
+3745	e si l
+3746	e si n
+3747	e si s
+3748	er hu
+3749	e si w
+3752	er la
+3753	er ke
+3754	er ji
+3755	er ll
+3756	er lo
+3757	er ls
+3758	er lu
+3759	er lw
+3762	er na
+3763	er ne
+3764	er ni
+3765	er n l
+3766	er mo
+3767	er n s
+3768	er nv
+3769	er o y
+3772	er pa
+3773	er re
+3774	er qi
+3775	er sl
+3776	er po
+3777	er ss
+3778	er qu
+3779	er sw
+3782	er ta
+3783	er te
+3784	er ti
+3785	e su l
+3786	e suo
+3787	e su s
+3788	er tu
+3789	e su w
+3792	er ya
+3793	er ye
+3794	er yi
+3795	er wl
+3796	er wo
+3797	er ws
+3798	er wu
+3799	er ww
+3822	du ba
+3823	fu ce
+3824	fu bi
+3825	fu a l
+3826	duan
+3827	fu a s
+3828	fu bu
+3829	fu a y
+3832	fu fa
+3833	du de
+3834	fu di
+3835	du e l
+3836	fu en
+3837	fu er
+3838	fu du
+3839	du e w
+3842	dui a
+3843	fu he
+3844	dui h
+3845	dui l
+3846	dui n
+3847	dui s
+3848	fu gu
+3849	dui y
+3852	du la
+3853	fu ke
+3854	du li
+3855	fu ll
+3856	fu lo
+3857	fu ls
+3858	fu lu
+3859	fu lw
+3862	duo a
+3863	fu ne
+3864	fu ni
+3865	duo l
+3866	fu mo
+3867	duo s
+3868	fu mu
+3869	duo z
+3872	fu pa
+3873	fu se
+3874	fu qi
+3875	fu sl
+3876	fu po
+3877	fu ss
+3878	du qu
+3879	fu sw
+3882	fu ta
+3883	du te
+3884	fu ti
+3885	e tu l
+3886	e tuo
+3887	e tu s
+3888	fu tu
+3889	e tu w
+3892	fu za
+3893	fu ze
+3894	du zi
+3895	fu wl
+3896	fu wo
+3897	fu ws
+3898	fu wu
+3899	fu ww
+3922	e ya a
+3923	e ya e
+3924	e wai
+3925	e ya l
+3926	e wan
+3927	e ya s
+3928	e ya t
+3929	e za z
+3932	e ye a
+3933	e ye e
+3934	e zei
+3935	e ye j
+3936	e wen
+3937	e ye s
+3938	e ye t
+3939	e ye w
+3942	e zha
+3943	e zhe
+3944	e zhi
+3945	e yi l
+3946	e xin
+3947	e yi r
+3948	e zhu
+3949	e yi w
+3952	e wla
+3953	e wle
+3954	e wlh
+3955	e wll
+3956	e wln
+3957	e wls
+3958	e wlt
+3959	e wlw
+3962	e wo a
+3963	e wo e
+3964	e wo g
+3965	e wo j
+3966	e wo n
+3967	e wo s
+3968	e you
+3969	e wo y
+3972	e wsa
+3973	e wse
+3974	e wsh
+3975	e wsl
+3976	e wsn
+3977	e wss
+3978	e wst
+3979	e wsw
+3982	e yu a
+3983	e yue
+3984	e zui
+3985	e yu l
+3986	e yun
+3987	e yu s
+3988	e yu t
+3989	e yu w
+3992	e wwa
+3993	e wwe
+3994	e wwh
+3995	e wwl
+3996	e wwn
+3997	e wws
+3998	e wwt
+3999	e www
+4222	ha ba
+4223	ha ce
+4224	ha bi
+4225	ha a l
+4226	ha bo
+4227	ha a s
+4228	ha bu
+4229	ha a y
+4232	ha da
+4233	ha de
+4234	ha di
+4235	ha e l
+4236	ha fo
+4237	ha er
+4238	ha fu
+4239	ha e x
+4242	ha ha
+4243	ha he
+4244	hai h
+4245	gai j
+4246	hai n
+4247	hai s
+4248	ha gu
+4249	hai y
+4252	ha ka
+4253	ha le
+4254	ha li
+4255	ha ll
+4256	ha lo
+4257	ha ls
+4258	ha lu
+4259	ha lw
+4262	hao a
+4263	gao e
+4264	gang
+4265	gan j
+4266	hao o
+4267	gao s
+4268	ha mu
+4269	hao x
+4272	ha pa
+4273	ha re
+4274	ha si
+4275	ha sl
+4276	ha po
+4277	ha ss
+4278	ha qu
+4279	ha sw
+4282	ha ta
+4283	ha te
+4284	ha ti
+4285	ha tl
+4286	ha to
+4287	ha ts
+4288	ha tu
+4289	ha tw
+4292	ha ya
+4293	ha ye
+4294	ha yi
+4295	ha wl
+4296	ha wo
+4297	ha ws
+4298	ha yu
+4299	ha ww
+4322	he ba
+4323	he ce
+4324	ge ci
+4325	he a l
+4326	ge bo
+4327	he a s
+4328	he bu
+4329	he a y
+4332	he fa
+4333	he de
+4334	ge di
+4335	he e l
+4336	he en
+4337	ge er
+4338	he fu
+4339	he e z
+4342	he ha
+4343	he he
+4344	hei h
+4345	gei l
+4346	gei n
+4347	hei s
+4348	ge gu
+4349	gei w
+4352	he ka
+4353	ge ke
+4354	he li
+4355	he ll
+4356	he lo
+4357	he ls
+4358	ge ju
+4359	he lw
+4362	he ma
+4363	he ne
+4364	geng
+4365	gen j
+4366	ge mo
+4367	hen s
+4368	he mu
+4369	hen y
+4372	he pa
+4373	he se
+4374	he qi
+4375	he sl
+4376	he po
+4377	he ss
+4378	ge qu
+4379	he sw
+4382	he ta
+4383	ge te
+4384	ge ti
+4385	he tl
+4386	he to
+4387	he ts
+4388	he tu
+4389	he tw
+4392	he ya
+4393	he ye
+4394	ge zi
+4395	he wl
+4396	he wo
+4397	he ws
+4398	he zu
+4399	he ww
+4422	hhaa
+4423	hhae
+4424	hhah
+4425	hhal
+4426	hhan
+4427	hhas
+4428	hhat
+4429	hhaw
+4432	hhea
+4433	hhee
+4434	hheh
+4435	hhel
+4436	hhen
+4437	hhes
+4438	hhet
+4439	hhew
+4442	hhha
+4443	hhhe
+4444	hhhh
+4445	hhhl
+4446	hhhn
+4447	hhhs
+4448	hhht
+4449	hhhw
+4452	hhla
+4453	hhle
+4454	hhlh
+4455	hhll
+4456	hhln
+4457	hhls
+4458	hhlt
+4459	hhlw
+4462	hhna
+4463	hhne
+4464	hhnh
+4465	hhnl
+4466	hhnn
+4467	hhns
+4468	hhnt
+4469	hhnw
+4472	hhsa
+4473	hhse
+4474	hhsh
+4475	hhsl
+4476	hhsn
+4477	hhss
+4478	hhst
+4479	hhsw
+4482	hhta
+4483	hhte
+4484	hhth
+4485	hhtl
+4486	hhtn
+4487	hhts
+4488	hhtt
+4489	hhtw
+4492	hhwa
+4493	hhwe
+4494	hhwh
+4495	hhwl
+4496	hhwn
+4497	hhws
+4498	hhwt
+4499	hhww
+4522	hlaa
+4523	hlae
+4524	hlah
+4525	hlal
+4526	hlan
+4527	hlas
+4528	hlat
+4529	hlaw
+4532	hlea
+4533	hlee
+4534	hleh
+4535	hlel
+4536	hlen
+4537	hles
+4538	hlet
+4539	hlew
+4542	hlha
+4543	hlhe
+4544	hlhh
+4545	hlhl
+4546	hlhn
+4547	hlhs
+4548	hlht
+4549	hlhw
+4552	hlla
+4553	hlle
+4554	hllh
+4555	hlll
+4556	hlln
+4557	hlls
+4558	hllt
+4559	hllw
+4562	hlna
+4563	hlne
+4564	hlnh
+4565	hlnl
+4566	hlnn
+4567	hlns
+4568	hlnt
+4569	hlnw
+4572	hlsa
+4573	hlse
+4574	hlsh
+4575	hlsl
+4576	hlsn
+4577	hlss
+4578	hlst
+4579	hlsw
+4582	hlta
+4583	hlte
+4584	hlth
+4585	hltl
+4586	hltn
+4587	hlts
+4588	hltt
+4589	hltw
+4592	hlwa
+4593	hlwe
+4594	hlwh
+4595	hlwl
+4596	hlwn
+4597	hlws
+4598	hlwt
+4599	hlww
+4622	hm ba
+4623	hm ce
+4624	hm bi
+4625	hm a l
+4626	hm an
+4627	hm a s
+4628	hm bu
+4629	hm a y
+4632	hm da
+4633	hm de
+4634	hm di
+4635	hm e l
+4636	hm en
+4637	hm er
+4638	hm fu
+4639	hm e x
+4642	hng a
+4643	hng e
+4644	hng h
+4645	hng l
+4646	hng n
+4647	hng s
+4648	hm gu
+4649	hng w
+4652	hm la
+4653	hm le
+4654	hm li
+4655	hm ll
+4656	hm lo
+4657	hm ls
+4658	hm lu
+4659	hm lw
+4662	hm na
+4663	hm ne
+4664	hong
+4665	hm n l
+4666	hm mo
+4667	hm n s
+4668	hm ou
+4669	hm o y
+4672	hm pa
+4673	hm re
+4674	hm ri
+4675	hm sl
+4676	hm po
+4677	hm ss
+4678	hm qu
+4679	hm sw
+4682	hou a
+4683	hou e
+4684	hm ti
+4685	hou l
+4686	hou n
+4687	hou q
+4688	hm tu
+4689	gou w
+4692	hm ya
+4693	hm ye
+4694	hm yi
+4695	hm wl
+4696	hm wo
+4697	hm ws
+4698	hm yu
+4699	hm ww
+4722	hsaa
+4723	hsae
+4724	hsah
+4725	hsal
+4726	hsan
+4727	hsas
+4728	hsat
+4729	hsaw
+4732	hsea
+4733	hsee
+4734	hseh
+4735	hsel
+4736	hsen
+4737	hses
+4738	hset
+4739	hsew
+4742	hsha
+4743	hshe
+4744	hshh
+4745	hshl
+4746	hshn
+4747	hshs
+4748	hsht
+4749	hshw
+4752	hsla
+4753	hsle
+4754	hslh
+4755	hsll
+4756	hsln
+4757	hsls
+4758	hslt
+4759	hslw
+4762	hsna
+4763	hsne
+4764	hsnh
+4765	hsnl
+4766	hsnn
+4767	hsns
+4768	hsnt
+4769	hsnw
+4772	hssa
+4773	hsse
+4774	hssh
+4775	hssl
+4776	hssn
+4777	hsss
+4778	hsst
+4779	hssw
+4782	hsta
+4783	hste
+4784	hsth
+4785	hstl
+4786	hstn
+4787	hsts
+4788	hstt
+4789	hstw
+4792	hswa
+4793	hswe
+4794	hswh
+4795	hswl
+4796	hswn
+4797	hsws
+4798	hswt
+4799	hsww
+4822	gu ba
+4823	hua e
+4824	guai
+4825	hua l
+4826	huan
+4827	hua s
+4828	hu bu
+4829	hua y
+4832	hu fa
+4833	gu de
+4834	gu di
+4835	gu e l
+4836	gu en
+4837	gu er
+4838	gu du
+4839	gu e x
+4842	hui a
+4843	gu ge
+4844	gui h
+4845	hui l
+4846	hui n
+4847	hui q
+4848	hu hu
+4849	hui y
+4852	hu la
+4853	gu ke
+4854	gu ji
+4855	gu ll
+4856	gu lo
+4857	gu ls
+4858	gu lv
+4859	gu lw
+4862	gu ma
+4863	gu ne
+4864	gu ni
+4865	guo j
+4866	gu mo
+4867	guo q
+4868	gu mu
+4869	huo z
+4872	gu pa
+4873	gu re
+4874	gu qi
+4875	gu sl
+4876	hu po
+4877	gu ss
+4878	gu pu
+4879	gu sw
+4882	gu ta
+4883	gu te
+4884	gu ti
+4885	gu tl
+4886	gu to
+4887	gu ts
+4888	hu tu
+4889	gu tw
+4892	gu ya
+4893	gu ye
+4894	gu yi
+4895	gu wl
+4896	gu wo
+4897	gu ws
+4898	hu yu
+4899	gu ww
+4922	hwaa
+4923	hwae
+4924	hwah
+4925	hwal
+4926	hwan
+4927	hwas
+4928	hwat
+4929	hwaw
+4932	hwea
+4933	hwee
+4934	hweh
+4935	hwel
+4936	hwen
+4937	hwes
+4938	hwet
+4939	hwew
+4942	hwha
+4943	hwhe
+4944	hwhh
+4945	hwhl
+4946	hwhn
+4947	hwhs
+4948	hwht
+4949	hwhw
+4952	hwla
+4953	hwle
+4954	hwlh
+4955	hwll
+4956	hwln
+4957	hwls
+4958	hwlt
+4959	hwlw
+4962	hwna
+4963	hwne
+4964	hwnh
+4965	hwnl
+4966	hwnn
+4967	hwns
+4968	hwnt
+4969	hwnw
+4972	hwsa
+4973	hwse
+4974	hwsh
+4975	hwsl
+4976	hwsn
+4977	hwss
+4978	hwst
+4979	hwsw
+4982	hwta
+4983	hwte
+4984	hwth
+4985	hwtl
+4986	hwtn
+4987	hwts
+4988	hwtt
+4989	hwtw
+4992	hwwa
+4993	hwwe
+4994	hwwh
+4995	hwwl
+4996	hwwn
+4997	hwws
+4998	hwwt
+4999	hwww
+5222	la ba
+5223	la ce
+5224	la bi
+5225	la a l
+5226	la an
+5227	la a s
+5228	la bu
+5229	la a y
+5232	la da
+5233	la de
+5234	la di
+5235	la e l
+5236	ka en
+5237	ka er
+5238	la fu
+5239	la e x
+5242	lai a
+5243	la he
+5244	kai h
+5245	lai l
+5246	lai n
+5247	kai s
+5248	la gu
+5249	lai z
+5252	ka ka
+5253	ka le
+5254	la ji
+5255	la ll
+5256	la lo
+5257	la ls
+5258	la ju
+5259	la lw
+5262	la ma
+5263	la ne
+5264	lang
+5265	kan k
+5266	kan n
+5267	lao s
+5268	la mu
+5269	kan z
+5272	la sa
+5273	la re
+5274	la qi
+5275	la sl
+5276	la po
+5277	la ss
+5278	la qu
+5279	la sw
+5282	la ta
+5283	ka te
+5284	la ti
+5285	la tl
+5286	ka to
+5287	la ts
+5288	la tu
+5289	la tw
+5292	la wa
+5293	la ye
+5294	la xi
+5295	la wl
+5296	la wo
+5297	la ws
+5298	la yu
+5299	la ww
+5322	le ba
+5323	le ce
+5324	ke ai
+5325	le a l
+5326	ke bo
+5327	le a s
+5328	ke bu
+5329	le a y
+5332	ke da
+5333	le de
+5334	le di
+5335	le e l
+5336	le en
+5337	ke er
+5338	ke fu
+5339	le e x
+5342	le ha
+5343	le he
+5344	lei g
+5345	lei j
+5346	lei n
+5347	lei s
+5348	ke hu
+5349	lei x
+5352	ke la
+5353	ke le
+5354	ke ji
+5355	le ll
+5356	le lo
+5357	le ls
+5358	ke lu
+5359	le lw
+5362	le ma
+5363	le ne
+5364	leng
+5365	ken l
+5366	le mo
+5367	ken q
+5368	ke mu
+5369	ken z
+5372	ke pa
+5373	le re
+5374	ke qi
+5375	le sl
+5376	le po
+5377	le ss
+5378	le qu
+5379	le sw
+5382	ke ta
+5383	le te
+5384	ke ti
+5385	le tl
+5386	ke to
+5387	le ts
+5388	le tu
+5389	le tw
+5392	le ya
+5393	le ye
+5394	ke yi
+5395	le wl
+5396	ke wo
+5397	le ws
+5398	ke wu
+5399	le ww
+5422	ji ba
+5423	ji ce
+5424	ji ci
+5425	jia l
+5426	jiao
+5427	jia q
+5428	ji bu
+5429	jia z
+5432	ji da
+5433	ji de
+5434	ji di
+5435	jie j
+5436	li fo
+5437	ji er
+5438	li du
+5439	jie z
+5442	li ha
+5443	ji ge
+5444	li hh
+5445	li hl
+5446	li hm
+5447	li hs
+5448	ji hu
+5449	li hw
+5452	li la
+5453	ji ke
+5454	ji ji
+5455	li ll
+5456	li lo
+5457	li ls
+5458	ji lu
+5459	li lw
+5462	li ma
+5463	jin e
+5464	jing
+5465	jin l
+5466	ji mo
+5467	jin r
+5468	ji nv
+5469	jin x
+5472	li sa
+5473	li se
+5474	ji qi
+5475	li sl
+5476	ji po
+5477	li ss
+5478	li ru
+5479	li sw
+5482	ji ta
+5483	li te
+5484	ji ti
+5485	jiu j
+5486	jiu n
+5487	jiu s
+5488	li tu
+5489	jiu y
+5492	ji ya
+5493	ji ye
+5494	li yi
+5495	li wl
+5496	li wo
+5497	li ws
+5498	ji xu
+5499	li ww
+5522	llaa
+5523	llae
+5524	llah
+5525	llal
+5526	llan
+5527	llas
+5528	llat
+5529	llaw
+5532	llea
+5533	llee
+5534	lleh
+5535	llel
+5536	llen
+5537	lles
+5538	llet
+5539	llew
+5542	llha
+5543	llhe
+5544	llhh
+5545	llhl
+5546	llhn
+5547	llhs
+5548	llht
+5549	llhw
+5552	llla
+5553	llle
+5554	lllh
+5555	llll
+5556	llln
+5557	llls
+5558	lllt
+5559	lllw
+5562	llna
+5563	llne
+5564	llnh
+5565	llnl
+5566	llnn
+5567	llns
+5568	llnt
+5569	llnw
+5572	llsa
+5573	llse
+5574	llsh
+5575	llsl
+5576	llsn
+5577	llss
+5578	llst
+5579	llsw
+5582	llta
+5583	llte
+5584	llth
+5585	lltl
+5586	lltn
+5587	llts
+5588	lltt
+5589	lltw
+5592	llwa
+5593	llwe
+5594	llwh
+5595	llwl
+5596	llwn
+5597	llws
+5598	llwt
+5599	llww
+5622	lo ba
+5623	lo ce
+5624	lo bi
+5625	lo a l
+5626	lo an
+5627	lo a s
+5628	lo bu
+5629	lo a y
+5632	lo da
+5633	lo de
+5634	lo di
+5635	lo e l
+5636	lo en
+5637	lo er
+5638	lo fu
+5639	lo e x
+5642	lo ha
+5643	lo he
+5644	lo hh
+5645	lo hl
+5646	lo hm
+5647	lo hs
+5648	lo gu
+5649	lo hw
+5652	lo la
+5653	lo le
+5654	lo li
+5655	lo ll
+5656	lo lo
+5657	lo ls
+5658	lo lu
+5659	lo lw
+5662	lo na
+5663	lo ne
+5664	kong
+5665	lo n l
+5666	lo mo
+5667	lo n s
+5668	lo ou
+5669	lo o y
+5672	lo pa
+5673	lo re
+5674	lo ri
+5675	lo sl
+5676	lo po
+5677	lo ss
+5678	lo qu
+5679	lo sw
+5682	lo ta
+5683	lo te
+5684	lo ti
+5685	kou l
+5686	lou n
+5687	lou s
+5688	lo tu
+5689	lou z
+5692	lo ya
+5693	lo ye
+5694	lo yi
+5695	lo wl
+5696	lo wo
+5697	lo ws
+5698	lo yu
+5699	lo ww
+5722	lsaa
+5723	lsae
+5724	lsah
+5725	lsal
+5726	lsan
+5727	lsas
+5728	lsat
+5729	lsaw
+5732	lsea
+5733	lsee
+5734	lseh
+5735	lsel
+5736	lsen
+5737	lses
+5738	lset
+5739	lsew
+5742	lsha
+5743	lshe
+5744	lshh
+5745	lshl
+5746	lshn
+5747	lshs
+5748	lsht
+5749	lshw
+5752	lsla
+5753	lsle
+5754	lslh
+5755	lsll
+5756	lsln
+5757	lsls
+5758	lslt
+5759	lslw
+5762	lsna
+5763	lsne
+5764	lsnh
+5765	lsnl
+5766	lsnn
+5767	lsns
+5768	lsnt
+5769	lsnw
+5772	lssa
+5773	lsse
+5774	lssh
+5775	lssl
+5776	lssn
+5777	lsss
+5778	lsst
+5779	lssw
+5782	lsta
+5783	lste
+5784	lsth
+5785	lstl
+5786	lstn
+5787	lsts
+5788	lstt
+5789	lstw
+5792	lswa
+5793	lswe
+5794	lswh
+5795	lswl
+5796	lswn
+5797	lsws
+5798	lswt
+5799	lsww
+5822	ku ba
+5823	lu ce
+5824	kuai
+5825	kua j
+5826	luan
+5827	kua r
+5828	ju bu
+5829	kua z
+5832	ju da
+5833	ku de
+5834	lv di
+5835	jue j
+5836	lu en
+5837	ku er
+5838	ju du
+5839	jue x
+5842	lu ha
+5843	ju he
+5844	kui h
+5845	kui j
+5846	kui n
+5847	kui s
+5848	lu gu
+5849	kui y
+5852	lv ka
+5853	lv ke
+5854	ju li
+5855	lu ll
+5856	lu lo
+5857	lu ls
+5858	ku ku
+5859	lu lw
+5862	lu na
+5863	kun e
+5864	lu ni
+5865	luo j
+5866	ju mo
+5867	luo s
+5868	ju mu
+5869	lun w
+5872	ju pa
+5873	lv se
+5874	ku qi
+5875	lu sl
+5876	ku po
+5877	lu ss
+5878	lu qu
+5879	lu sw
+5882	lu ta
+5883	ku te
+5884	ju ti
+5885	lu tl
+5886	ju to
+5887	lu ts
+5888	lv tu
+5889	lu tw
+5892	ju ya
+5893	lv ye
+5894	ku zi
+5895	lu wl
+5896	ju wo
+5897	lu ws
+5898	lu xu
+5899	lu ww
+5922	lwaa
+5923	lwae
+5924	lwah
+5925	lwal
+5926	lwan
+5927	lwas
+5928	lwat
+5929	lwaw
+5932	lwea
+5933	lwee
+5934	lweh
+5935	lwel
+5936	lwen
+5937	lwes
+5938	lwet
+5939	lwew
+5942	lwha
+5943	lwhe
+5944	lwhh
+5945	lwhl
+5946	lwhn
+5947	lwhs
+5948	lwht
+5949	lwhw
+5952	lwla
+5953	lwle
+5954	lwlh
+5955	lwll
+5956	lwln
+5957	lwls
+5958	lwlt
+5959	lwlw
+5962	lwna
+5963	lwne
+5964	lwnh
+5965	lwnl
+5966	lwnn
+5967	lwns
+5968	lwnt
+5969	lwnw
+5972	lwsa
+5973	lwse
+5974	lwsh
+5975	lwsl
+5976	lwsn
+5977	lwss
+5978	lwst
+5979	lwsw
+5982	lwta
+5983	lwte
+5984	lwth
+5985	lwtl
+5986	lwtn
+5987	lwts
+5988	lwtt
+5989	lwtw
+5992	lwwa
+5993	lwwe
+5994	lwwh
+5995	lwwl
+5996	lwwn
+5997	lwws
+5998	lwwt
+5999	lwww
+6222	na ba
+6223	na ce
+6224	ma bi
+6225	na a l
+6226	ma an
+6227	na a s
+6228	na bu
+6229	na a y
+6232	ma da
+6233	ma de
+6234	na di
+6235	na e l
+6236	na en
+6237	na er
+6238	na fu
+6239	na e x
+6242	na ha
+6243	na ge
+6244	n chi
+6245	mai l
+6246	mai n
+6247	mai r
+6248	ma hu
+6249	nai x
+6252	ma la
+6253	ma ke
+6254	na li
+6255	na ll
+6256	na lo
+6257	na ls
+6258	ma lu
+6259	na lw
+6262	ma ma
+6263	na me
+6264	mang
+6265	nan j
+6266	na mo
+6267	nan r
+6268	ma mu
+6269	man z
+6272	na pa
+6273	na re
+6274	na qi
+6275	na sl
+6276	na po
+6277	na ss
+6278	na ru
+6279	na sw
+6282	na ta
+6283	ma te
+6284	ma ti
+6285	na tl
+6286	n cuo
+6287	na ts
+6288	na tu
+6289	na tw
+6292	ma ya
+6293	na ye
+6294	ma yi
+6295	na wl
+6296	ma wo
+6297	na ws
+6298	na yu
+6299	na ww
+6322	ne ba
+6323	ne ce
+6324	ne bi
+6325	ne a l
+6326	n dao
+6327	ne a s
+6328	ne bu
+6329	ne a y
+6332	ne da
+6333	ne de
+6334	ne di
+6335	ne e l
+6336	ne en
+6337	ne er
+6338	ne fu
+6339	ne e x
+6342	mei a
+6343	ne ge
+6344	mei g
+6345	mei l
+6346	mei n
+6347	nei r
+6348	ne gu
+6349	mei y
+6352	ne la
+6353	ne le
+6354	ne li
+6355	ne ll
+6356	ne lo
+6357	ne ls
+6358	ne lu
+6359	ne lw
+6362	ne na
+6363	me me
+6364	neng
+6365	men k
+6366	men n
+6367	men p
+6368	n dou
+6369	men w
+6372	ne pa
+6373	ne re
+6374	ne ri
+6375	ne sl
+6376	ne po
+6377	ne ss
+6378	ne qu
+6379	ne sw
+6382	ne ta
+6383	ne te
+6384	n dui
+6385	ne tl
+6386	n duo
+6387	ne ts
+6388	ne tu
+6389	ne tw
+6392	ne ya
+6393	ne ye
+6394	ne yi
+6395	ne wl
+6396	ne wo
+6397	ne ws
+6398	ne yu
+6399	ne ww
+6422	ni ba
+6423	ni ce
+6424	ni ai
+6425	ni a l
+6426	nian
+6427	ni a s
+6428	ni bu
+6429	ni a y
+6432	mi fa
+6433	ni de
+6434	mi di
+6435	mie j
+6436	ni en
+6437	mi er
+6438	mi du
+6439	mie w
+6442	ni ha
+6443	ni ge
+6444	ni hh
+6445	ni hl
+6446	ni hm
+6447	ni hs
+6448	mi hu
+6449	ni hw
+6452	mi la
+6453	ni ke
+6454	mi ji
+6455	ni ll
+6456	ni lo
+6457	ni ls
+6458	mi lu
+6459	ni lw
+6462	mi ma
+6463	ni ne
+6464	ming
+6465	min j
+6466	ni mo
+6467	min s
+6468	ni ou
+6469	min z
+6472	ni pa
+6473	mi se
+6474	ni si
+6475	ni sl
+6476	ni po
+6477	ni ss
+6478	ni qu
+6479	ni sw
+6482	ni ta
+6483	mi te
+6484	ni ti
+6485	niu j
+6486	n guo
+6487	niu s
+6488	ni tu
+6489	niu y
+6492	ni ya
+6493	ni ye
+6494	ni zi
+6495	ni wl
+6496	ni wo
+6497	ni ws
+6498	mi wu
+6499	ni ww
+6522	n la a
+6523	n la e
+6524	n lai
+6525	n la j
+6526	n kan
+6527	n ka p
+6528	n ka t
+6529	n la z
+6532	n le a
+6533	n le e
+6534	n lei
+6535	n ke j
+6536	n ken
+6537	n ke s
+6538	n ke t
+6539	n ke y
+6542	n jia
+6543	n jie
+6544	n ji g
+6545	n li j
+6546	n jin
+6547	n ji s
+6548	n jiu
+6549	n ji x
+6552	n lla
+6553	n lle
+6554	n llh
+6555	n lll
+6556	n lln
+6557	n lls
+6558	n llt
+6559	n llw
+6562	n lo a
+6563	n lo e
+6564	n lo h
+6565	n lo l
+6566	n lo n
+6567	n lo s
+6568	n lou
+6569	n lo w
+6572	n lsa
+6573	n lse
+6574	n lsh
+6575	n lsl
+6576	n lsn
+6577	n lss
+6578	n lst
+6579	n lsw
+6582	n kua
+6583	n jue
+6584	n kui
+6585	n ju l
+6586	n jun
+6587	n ju r
+6588	n ju t
+6589	n ju y
+6592	n lwa
+6593	n lwe
+6594	n lwh
+6595	n lwl
+6596	n lwn
+6597	n lws
+6598	n lwt
+6599	n lww
+6622	mo ca
+6623	mo ce
+6624	mo ai
+6625	mo a l
+6626	n nan
+6627	mo a s
+6628	mo bu
+6629	mo a y
+6632	mo fa
+6633	mo de
+6634	mo di
+6635	mo e l
+6636	n men
+6637	mo er
+6638	mo fu
+6639	mo e x
+6642	mo ha
+6643	mo he
+6644	mo hh
+6645	mo hl
+6646	n nin
+6647	mo hs
+6648	mo hu
+6649	mo hw
+6652	mo la
+6653	mo le
+6654	mo li
+6655	mo ll
+6656	mo lo
+6657	mo ls
+6658	mo ju
+6659	mo lw
+6662	o o o a
+6663	o o o e
+6664	nong
+6665	o o o l
+6666	mo mo
+6667	o o o s
+6668	mo nv
+6669	o o o w
+6672	mo pa
+6673	mo se
+6674	mo qi
+6675	mo sl
+6676	mo po
+6677	mo ss
+6678	mo qu
+6679	mo sw
+6682	mo ta
+6683	mo te
+6684	mo ti
+6685	mou l
+6686	mou n
+6687	mou r
+6688	mo tu
+6689	mou x
+6692	mo ya
+6693	mo ye
+6694	mo zi
+6695	mo wl
+6696	mo wo
+6697	mo ws
+6698	mo yu
+6699	mo ww
+6722	n pa a
+6723	n pa e
+6724	n pai
+6725	n sa j
+6726	n san
+6727	n pa s
+6728	n sa t
+6729	n pa z
+6732	n re a
+6733	n re e
+6734	n pei
+6735	n re l
+6736	n ren
+6737	n re q
+6738	n re t
+6739	n re x
+6742	n sha
+6743	n qie
+6744	n shi
+6745	n qi l
+6746	n qin
+6747	n qi s
+6748	n shu
+6749	n qi y
+6752	n sla
+6753	n sle
+6754	n slh
+6755	n sll
+6756	n sln
+6757	n sls
+6758	n slt
+6759	n slw
+6762	n po a
+6763	n po e
+6764	n po h
+6765	n po j
+6766	n po n
+6767	n po p
+6768	n rou
+6769	n po y
+6772	n ssa
+6773	n sse
+6774	n ssh
+6775	n ssl
+6776	n ssn
+6777	n sss
+6778	n sst
+6779	n ssw
+6782	n qu a
+6783	n que
+6784	n sui
+6785	n qu l
+6786	n suo
+6787	n su s
+6788	n pu t
+6789	n qu y
+6792	n swa
+6793	n swe
+6794	n swh
+6795	n swl
+6796	n swn
+6797	n sws
+6798	n swt
+6799	n sww
+6822	ou ba
+6823	mu ce
+6824	mu ai
+6825	ou a l
+6826	nuan
+6827	ou a s
+6828	mu bu
+6829	ou a y
+6832	ou da
+6833	nv de
+6834	mu di
+6835	nue j
+6836	ou en
+6837	nv er
+6838	mu du
+6839	nve y
+6842	ou ha
+6843	ou he
+6844	ou hh
+6845	ou hl
+6846	ou hm
+6847	ou hs
+6848	ou gu
+6849	ou hw
+6852	ou la
+6853	mu ke
+6854	nu li
+6855	ou ll
+6856	ou lo
+6857	ou ls
+6858	mu lu
+6859	ou lw
+6862	mu ma
+6863	mu ne
+6864	nv ni
+6865	nuo j
+6866	ou mo
+6867	nuo r
+6868	mu nv
+6869	nuo w
+6872	mu sa
+6873	mu se
+6874	nu qi
+6875	ou sl
+6876	ou po
+6877	ou ss
+6878	mu ru
+6879	ou sw
+6882	ou ta
+6883	ou te
+6884	mu ti
+6885	ou tl
+6886	n tuo
+6887	ou ts
+6888	ou tu
+6889	ou tw
+6892	nv wa
+6893	mu ye
+6894	nv zi
+6895	ou wl
+6896	ou wo
+6897	ou ws
+6898	nv zu
+6899	ou ww
+6922	n ya a
+6923	n ya e
+6924	n zai
+6925	n ya l
+6926	n yao
+6927	n ya s
+6928	n ya t
+6929	n za z
+6932	n ye a
+6933	n ye e
+6934	n wei
+6935	n ye j
+6936	n wen
+6937	n ye s
+6938	n ye t
+6939	n ye w
+6942	n xia
+6943	n zhe
+6944	n zhi
+6945	n zi j
+6946	n xin
+6947	n yi q
+6948	n zhu
+6949	n yi x
+6952	n wla
+6953	n wle
+6954	n wlh
+6955	n wll
+6956	n wln
+6957	n wls
+6958	n wlt
+6959	n wlw
+6962	o yo a
+6963	o yo e
+6964	o yo h
+6965	o yo l
+6966	o yo n
+6967	o yo s
+6968	n you
+6969	o yo w
+6972	n wsa
+6973	n wse
+6974	n wsh
+6975	n wsl
+6976	n wsn
+6977	n wss
+6978	n wst
+6979	n wsw
+6982	n yu a
+6983	n yue
+6984	n zui
+6985	n wu l
+6986	n zuo
+6987	n xu q
+6988	n wu t
+6989	n xu y
+6992	n wwa
+6993	n wwe
+6994	n wwh
+6995	n wwl
+6996	n wwn
+6997	n wws
+6998	n wwt
+6999	n www
+7222	pa ba
+7223	pa ce
+7224	pa bi
+7225	pa a l
+7226	sa bo
+7227	pa a s
+7228	sa bu
+7229	pa a y
+7232	pa da
+7233	pa de
+7234	pa di
+7235	pa e l
+7236	pa en
+7237	sa er
+7238	pa fu
+7239	pa e x
+7242	sa ha
+7243	pa he
+7244	pai h
+7245	sai j
+7246	pai n
+7247	pai s
+7248	pa gu
+7249	pai z
+7252	sa la
+7253	pa le
+7254	pa li
+7255	pa ll
+7256	pa lo
+7257	pa ls
+7258	pa lu
+7259	pa lw
+7262	pa na
+7263	pa ne
+7264	rang
+7265	pao l
+7266	san n
+7267	san s
+7268	pa ou
+7269	san x
+7272	pa pa
+7273	pa re
+7274	pa si
+7275	pa sl
+7276	sa po
+7277	pa ss
+7278	pa qu
+7279	pa sw
+7282	pa ta
+7283	sa te
+7284	pa ti
+7285	pa tl
+7286	pa to
+7287	pa ts
+7288	pa tu
+7289	pa tw
+7292	pa ya
+7293	sa ye
+7294	pa zi
+7295	pa wl
+7296	pa wo
+7297	pa ws
+7298	pa yu
+7299	pa ww
+7322	re ba
+7323	re ce
+7324	re ai
+7325	re a l
+7326	re bo
+7327	re a s
+7328	re bu
+7329	re a y
+7332	re da
+7333	re de
+7334	re di
+7335	re e l
+7336	re en
+7337	re er
+7338	re du
+7339	re e x
+7342	pei a
+7343	pei e
+7344	pei h
+7345	pei j
+7346	pei n
+7347	pei s
+7348	re hu
+7349	pei x
+7352	re la
+7353	re le
+7354	re li
+7355	re ll
+7356	re lo
+7357	re ls
+7358	re lu
+7359	re lw
+7362	ren a
+7363	ren e
+7364	reng
+7365	ren j
+7366	se mo
+7367	ren s
+7368	re ou
+7369	ren w
+7372	re pa
+7373	se se
+7374	re qi
+7375	re sl
+7376	re po
+7377	re ss
+7378	se su
+7379	re sw
+7382	re ta
+7383	re te
+7384	re ti
+7385	re tl
+7386	re to
+7387	re ts
+7388	re tu
+7389	re tw
+7392	re ya
+7393	se ze
+7394	re yi
+7395	re wl
+7396	re wo
+7397	re ws
+7398	re wu
+7399	re ww
+7422	qi ba
+7423	sha e
+7424	shai
+7425	sha l
+7426	qian
+7427	sha r
+7428	qi bu
+7429	sha z
+7432	si da
+7433	si de
+7434	shei
+7435	she j
+7436	shen
+7437	qi er
+7438	pi fu
+7439	she z
+7442	shi a
+7443	si ge
+7444	shi h
+7445	shi j
+7446	shi n
+7447	shi q
+7448	si hu
+7449	shi y
+7452	pi ka
+7453	si le
+7454	si ji
+7455	ri ll
+7456	ri lo
+7457	ri ls
+7458	si lu
+7459	ri lw
+7462	qi ma
+7463	ri ne
+7464	qing
+7465	pin l
+7466	qi mo
+7467	pin p
+7468	shou
+7469	pin z
+7472	pi pa
+7473	qi se
+7474	ri qi
+7475	ri sl
+7476	qi po
+7477	ri ss
+7478	qi su
+7479	ri sw
+7482	qi ta
+7483	shu e
+7484	shui
+7485	shu j
+7486	shuo
+7487	shu r
+7488	qi tu
+7489	shu y
+7492	si wa
+7493	qi ye
+7494	ri zi
+7495	ri wl
+7496	ri wo
+7497	ri ws
+7498	qi yu
+7499	ri ww
+7522	slaa
+7523	slae
+7524	slah
+7525	slal
+7526	slan
+7527	slas
+7528	slat
+7529	slaw
+7532	slea
+7533	slee
+7534	sleh
+7535	slel
+7536	slen
+7537	sles
+7538	slet
+7539	slew
+7542	slha
+7543	slhe
+7544	slhh
+7545	slhl
+7546	slhn
+7547	slhs
+7548	slht
+7549	slhw
+7552	slla
+7553	slle
+7554	sllh
+7555	slll
+7556	slln
+7557	slls
+7558	sllt
+7559	sllw
+7562	slna
+7563	slne
+7564	slnh
+7565	slnl
+7566	slnn
+7567	slns
+7568	slnt
+7569	slnw
+7572	slsa
+7573	slse
+7574	slsh
+7575	slsl
+7576	slsn
+7577	slss
+7578	slst
+7579	slsw
+7582	slta
+7583	slte
+7584	slth
+7585	sltl
+7586	sltn
+7587	slts
+7588	sltt
+7589	sltw
+7592	slwa
+7593	slwe
+7594	slwh
+7595	slwl
+7596	slwn
+7597	slws
+7598	slwt
+7599	slww
+7622	po ba
+7623	po ce
+7624	po bi
+7625	po a l
+7626	po an
+7627	po a s
+7628	po bu
+7629	po a y
+7632	po da
+7633	po de
+7634	po di
+7635	po e l
+7636	po en
+7637	po er
+7638	po fu
+7639	po e x
+7642	po ha
+7643	po ge
+7644	po hh
+7645	po hl
+7646	po hm
+7647	po hs
+7648	po gu
+7649	po hw
+7652	po la
+7653	po le
+7654	po li
+7655	po ll
+7656	po lo
+7657	po ls
+7658	po ju
+7659	po lw
+7662	po na
+7663	po ne
+7664	song
+7665	po n l
+7666	po mo
+7667	po n s
+7668	po mu
+7669	po o y
+7672	po sa
+7673	po re
+7674	po pi
+7675	po sl
+7676	po po
+7677	po ss
+7678	po qu
+7679	po sw
+7682	po ta
+7683	rou e
+7684	po ti
+7685	sou j
+7686	rou n
+7687	sou s
+7688	po tu
+7689	sou x
+7692	po ya
+7693	po ye
+7694	po yi
+7695	po wl
+7696	po wo
+7697	po ws
+7698	po yu
+7699	po ww
+7722	ssaa
+7723	ssae
+7724	ssah
+7725	ssal
+7726	ssan
+7727	ssas
+7728	ssat
+7729	ssaw
+7732	ssea
+7733	ssee
+7734	sseh
+7735	ssel
+7736	ssen
+7737	sses
+7738	sset
+7739	ssew
+7742	ssha
+7743	sshe
+7744	sshh
+7745	sshl
+7746	sshn
+7747	sshs
+7748	ssht
+7749	sshw
+7752	ssla
+7753	ssle
+7754	sslh
+7755	ssll
+7756	ssln
+7757	ssls
+7758	sslt
+7759	sslw
+7762	ssna
+7763	ssne
+7764	ssnh
+7765	ssnl
+7766	ssnn
+7767	ssns
+7768	ssnt
+7769	ssnw
+7772	sssa
+7773	ssse
+7774	sssh
+7775	sssl
+7776	sssn
+7777	ssss
+7778	ssst
+7779	sssw
+7782	ssta
+7783	sste
+7784	ssth
+7785	sstl
+7786	sstn
+7787	ssts
+7788	sstt
+7789	sstw
+7792	sswa
+7793	sswe
+7794	sswh
+7795	sswl
+7796	sswn
+7797	ssws
+7798	sswt
+7799	ssww
+7822	qu ba
+7823	qu ce
+7824	ru ci
+7825	qu a l
+7826	suan
+7827	qu a s
+7828	pu bu
+7829	qu a w
+7832	pu fa
+7833	qu de
+7834	qu di
+7835	que l
+7836	qu en
+7837	pu er
+7838	su du
+7839	que x
+7842	qu ha
+7843	ru he
+7844	sui h
+7845	sui j
+7846	sui n
+7847	sui r
+7848	ru gu
+7849	sui z
+7852	qu la
+7853	qu le
+7854	pu ji
+7855	qu ll
+7856	qu lo
+7857	qu ls
+7858	ru ku
+7859	qu lw
+7862	qu na
+7863	qu ne
+7864	ru ni
+7865	qun l
+7866	ru mo
+7867	sun s
+7868	qu mu
+7869	suo y
+7872	pu sa
+7873	su se
+7874	qu si
+7875	qu sl
+7876	qu po
+7877	qu ss
+7878	pu su
+7879	qu sw
+7882	qu ta
+7883	pu te
+7884	pu ti
+7885	qu tl
+7886	pu to
+7887	qu ts
+7888	ru tu
+7889	qu tw
+7892	ru ya
+7893	ru ye
+7894	ru yi
+7895	qu wl
+7896	qu wo
+7897	qu ws
+7898	qu yu
+7899	qu ww
+7922	swaa
+7923	swae
+7924	swah
+7925	swal
+7926	swan
+7927	swas
+7928	swat
+7929	swaw
+7932	swea
+7933	swee
+7934	sweh
+7935	swel
+7936	swen
+7937	swes
+7938	swet
+7939	swew
+7942	swha
+7943	swhe
+7944	swhh
+7945	swhl
+7946	swhn
+7947	swhs
+7948	swht
+7949	swhw
+7952	swla
+7953	swle
+7954	swlh
+7955	swll
+7956	swln
+7957	swls
+7958	swlt
+7959	swlw
+7962	swna
+7963	swne
+7964	swnh
+7965	swnl
+7966	swnn
+7967	swns
+7968	swnt
+7969	swnw
+7972	swsa
+7973	swse
+7974	swsh
+7975	swsl
+7976	swsn
+7977	swss
+7978	swst
+7979	swsw
+7982	swta
+7983	swte
+7984	swth
+7985	swtl
+7986	swtn
+7987	swts
+7988	swtt
+7989	swtw
+7992	swwa
+7993	swwe
+7994	swwh
+7995	swwl
+7996	swwn
+7997	swws
+7998	swwt
+7999	swww
+8222	ta ba
+8223	ta ce
+8224	ta bi
+8225	ta a l
+8226	ta an
+8227	ta a s
+8228	ta bu
+8229	ta a y
+8232	ta da
+8233	ta de
+8234	ta di
+8235	ta e l
+8236	ta en
+8237	ta er
+8238	ta fu
+8239	ta e x
+8242	ta ha
+8243	ta he
+8244	tai h
+8245	tai k
+8246	tai n
+8247	tai s
+8248	ta gu
+8249	tai w
+8252	ta la
+8253	ta le
+8254	ta li
+8255	ta ll
+8256	ta lo
+8257	ta ls
+8258	ta lu
+8259	ta lw
+8262	ta ma
+8263	ta ne
+8264	tang
+8265	tao l
+8266	ta mo
+8267	tan s
+8268	ta ou
+8269	tao y
+8272	ta pa
+8273	ta re
+8274	ta ri
+8275	ta sl
+8276	ta po
+8277	ta ss
+8278	ta ru
+8279	ta sw
+8282	ta ta
+8283	ta te
+8284	ta ti
+8285	ta tl
+8286	ta to
+8287	ta ts
+8288	ta tu
+8289	ta tw
+8292	ta ya
+8293	ta ye
+8294	ta yi
+8295	ta wl
+8296	ta wo
+8297	ta ws
+8298	ta yu
+8299	ta ww
+8322	te ba
+8323	te ce
+8324	te ci
+8325	te a l
+8326	te ao
+8327	te a s
+8328	te bu
+8329	te a y
+8332	te da
+8333	te de
+8334	te di
+8335	te e l
+8336	te en
+8337	te er
+8338	te fu
+8339	te e x
+8342	te ha
+8343	te he
+8344	tei h
+8345	tei l
+8346	tei n
+8347	tei s
+8348	te gu
+8349	tei w
+8352	te la
+8353	te ke
+8354	te ji
+8355	te ll
+8356	te lo
+8357	te ls
+8358	te lu
+8359	te lw
+8362	te ma
+8363	te ne
+8364	teng
+8365	te n l
+8366	te mo
+8367	te n s
+8368	te ou
+8369	te o y
+8372	te pa
+8373	te se
+8374	te pi
+8375	te sl
+8376	te po
+8377	te ss
+8378	te qu
+8379	te sw
+8382	te ta
+8383	te te
+8384	te ti
+8385	te tl
+8386	te to
+8387	te ts
+8388	te tu
+8389	te tw
+8392	te ya
+8393	te ye
+8394	te yi
+8395	te wl
+8396	te wo
+8397	te ws
+8398	te wu
+8399	te ww
+8422	ti ba
+8423	ti ce
+8424	ti ci
+8425	ti a l
+8426	tian
+8427	ti a s
+8428	ti bu
+8429	ti a y
+8432	ti fa
+8433	ti de
+8434	ti di
+8435	tie l
+8436	ti en
+8437	ti er
+8438	ti du
+8439	tie z
+8442	ti ha
+8443	ti ge
+8444	ti hh
+8445	ti hl
+8446	ti hm
+8447	ti hs
+8448	ti hu
+8449	ti hw
+8452	ti la
+8453	ti ke
+8454	ti li
+8455	ti ll
+8456	ti lo
+8457	ti ls
+8458	ti ku
+8459	ti lw
+8462	ti na
+8463	ti ne
+8464	ting
+8465	ti n l
+8466	ti mo
+8467	ti n s
+8468	ti mu
+8469	ti o y
+8472	ti pa
+8473	ti se
+8474	ti qi
+8475	ti sl
+8476	ti po
+8477	ti ss
+8478	ti qu
+8479	ti sw
+8482	ti ta
+8483	ti te
+8484	ti ti
+8485	ti tl
+8486	ti to
+8487	ti ts
+8488	ti tu
+8489	ti tw
+8492	ti ya
+8493	ti ye
+8494	ti xi
+8495	ti wl
+8496	ti wo
+8497	ti ws
+8498	ti yu
+8499	ti ww
+8522	tlaa
+8523	tlae
+8524	tlah
+8525	tlal
+8526	tlan
+8527	tlas
+8528	tlat
+8529	tlaw
+8532	tlea
+8533	tlee
+8534	tleh
+8535	tlel
+8536	tlen
+8537	tles
+8538	tlet
+8539	tlew
+8542	tlha
+8543	tlhe
+8544	tlhh
+8545	tlhl
+8546	tlhn
+8547	tlhs
+8548	tlht
+8549	tlhw
+8552	tlla
+8553	tlle
+8554	tllh
+8555	tlll
+8556	tlln
+8557	tlls
+8558	tllt
+8559	tllw
+8562	tlna
+8563	tlne
+8564	tlnh
+8565	tlnl
+8566	tlnn
+8567	tlns
+8568	tlnt
+8569	tlnw
+8572	tlsa
+8573	tlse
+8574	tlsh
+8575	tlsl
+8576	tlsn
+8577	tlss
+8578	tlst
+8579	tlsw
+8582	tlta
+8583	tlte
+8584	tlth
+8585	tltl
+8586	tltn
+8587	tlts
+8588	tltt
+8589	tltw
+8592	tlwa
+8593	tlwe
+8594	tlwh
+8595	tlwl
+8596	tlwn
+8597	tlws
+8598	tlwt
+8599	tlww
+8622	tnaa
+8623	tnae
+8624	tnah
+8625	tnal
+8626	tnan
+8627	tnas
+8628	tnat
+8629	tnaw
+8632	tnea
+8633	tnee
+8634	tneh
+8635	tnel
+8636	tnen
+8637	tnes
+8638	tnet
+8639	tnew
+8642	tnha
+8643	tnhe
+8644	tnhh
+8645	tnhl
+8646	tnhn
+8647	tnhs
+8648	tnht
+8649	tnhw
+8652	tnla
+8653	tnle
+8654	tnlh
+8655	tnll
+8656	tnln
+8657	tnls
+8658	tnlt
+8659	tnlw
+8662	tnna
+8663	tnne
+8664	tong
+8665	tnnl
+8666	tnnn
+8667	tnns
+8668	tnnt
+8669	tnnw
+8672	tnsa
+8673	tnse
+8674	tnsh
+8675	tnsl
+8676	tnsn
+8677	tnss
+8678	tnst
+8679	tnsw
+8682	tou a
+8683	tou e
+8684	tou g
+8685	tou l
+8686	tou n
+8687	tou r
+8688	tou t
+8689	tou z
+8692	tnwa
+8693	tnwe
+8694	tnwh
+8695	tnwl
+8696	tnwn
+8697	tnws
+8698	tnwt
+8699	tnww
+8722	tsaa
+8723	tsae
+8724	tsah
+8725	tsal
+8726	tsan
+8727	tsas
+8728	tsat
+8729	tsaw
+8732	tsea
+8733	tsee
+8734	tseh
+8735	tsel
+8736	tsen
+8737	tses
+8738	tset
+8739	tsew
+8742	tsha
+8743	tshe
+8744	tshh
+8745	tshl
+8746	tshn
+8747	tshs
+8748	tsht
+8749	tshw
+8752	tsla
+8753	tsle
+8754	tslh
+8755	tsll
+8756	tsln
+8757	tsls
+8758	tslt
+8759	tslw
+8762	tsna
+8763	tsne
+8764	tsnh
+8765	tsnl
+8766	tsnn
+8767	tsns
+8768	tsnt
+8769	tsnw
+8772	tssa
+8773	tsse
+8774	tssh
+8775	tssl
+8776	tssn
+8777	tsss
+8778	tsst
+8779	tssw
+8782	tsta
+8783	tste
+8784	tsth
+8785	tstl
+8786	tstn
+8787	tsts
+8788	tstt
+8789	tstw
+8792	tswa
+8793	tswe
+8794	tswh
+8795	tswl
+8796	tswn
+8797	tsws
+8798	tswt
+8799	tsww
+8822	tu ba
+8823	tu ce
+8824	tu bi
+8825	tu a l
+8826	tuan
+8827	tu a s
+8828	tu bu
+8829	tu a y
+8832	tu fa
+8833	tu de
+8834	tu di
+8835	tu e l
+8836	tu en
+8837	tu er
+8838	tu fu
+8839	tu e x
+8842	tu ha
+8843	tu ge
+8844	tui g
+8845	tui j
+8846	tui n
+8847	tui s
+8848	tu hu
+8849	tui x
+8852	tu la
+8853	tu le
+8854	tu ji
+8855	tu ll
+8856	tu lo
+8857	tu ls
+8858	tu ku
+8859	tu lw
+8862	tu na
+8863	tu ne
+8864	tu ni
+8865	tuo l
+8866	tu mo
+8867	tuo q
+8868	tu mu
+8869	tuo z
+8872	tu pa
+8873	tu se
+8874	tu qi
+8875	tu sl
+8876	tu po
+8877	tu ss
+8878	tu pu
+8879	tu sw
+8882	tu ta
+8883	tu te
+8884	tu ti
+8885	tu tl
+8886	tu to
+8887	tu ts
+8888	tu tu
+8889	tu tw
+8892	tu ya
+8893	tu ye
+8894	tu zi
+8895	tu wl
+8896	tu wo
+8897	tu ws
+8898	tu wu
+8899	tu ww
+8922	twaa
+8923	twae
+8924	twah
+8925	twal
+8926	twan
+8927	twas
+8928	twat
+8929	twaw
+8932	twea
+8933	twee
+8934	tweh
+8935	twel
+8936	twen
+8937	twes
+8938	twet
+8939	twew
+8942	twha
+8943	twhe
+8944	twhh
+8945	twhl
+8946	twhn
+8947	twhs
+8948	twht
+8949	twhw
+8952	twla
+8953	twle
+8954	twlh
+8955	twll
+8956	twln
+8957	twls
+8958	twlt
+8959	twlw
+8962	twna
+8963	twne
+8964	twnh
+8965	twnl
+8966	twnn
+8967	twns
+8968	twnt
+8969	twnw
+8972	twsa
+8973	twse
+8974	twsh
+8975	twsl
+8976	twsn
+8977	twss
+8978	twst
+8979	twsw
+8982	twta
+8983	twte
+8984	twth
+8985	twtl
+8986	twtn
+8987	twts
+8988	twtt
+8989	twtw
+8992	twwa
+8993	twwe
+8994	twwh
+8995	twwl
+8996	twwn
+8997	twws
+8998	twwt
+8999	twww
+9222	ya ba
+9223	ya ce
+9224	ya bi
+9225	ya a l
+9226	ya an
+9227	ya a s
+9228	ya bu
+9229	ya a y
+9232	ya da
+9233	ya de
+9234	ya di
+9235	ya e l
+9236	ya en
+9237	wa er
+9238	ya fu
+9239	ya e x
+9242	zai a
+9243	za ge
+9244	wai g
+9245	zai j
+9246	zai n
+9247	zai s
+9248	ya hu
+9249	zai x
+9252	wa la
+9253	za le
+9254	ya li
+9255	ya ll
+9256	ya lo
+9257	ya ls
+9258	wa ku
+9259	ya lw
+9262	ya ma
+9263	wan e
+9264	wang
+9265	yan j
+9266	yao n
+9267	yao q
+9268	ya ou
+9269	yan z
+9272	ya pa
+9273	ya se
+9274	ya si
+9275	ya sl
+9276	ya po
+9277	ya ss
+9278	ya su
+9279	ya sw
+9282	za ta
+9283	wa te
+9284	ya ti
+9285	ya tl
+9286	ya to
+9287	ya ts
+9288	wa tu
+9289	ya tw
+9292	wa wa
+9293	ya ye
+9294	ya yi
+9295	ya wl
+9296	ya wo
+9297	ya ws
+9298	ya yu
+9299	ya ww
+9322	ye ba
+9323	ye ce
+9324	ye bi
+9325	ye a l
+9326	ye an
+9327	ye a s
+9328	ye bu
+9329	ye a y
+9332	ye da
+9333	ye de
+9334	ye di
+9335	ye e l
+9336	ye en
+9337	ye er
+9338	ye fu
+9339	ye e w
+9342	ye ha
+9343	wei e
+9344	wei h
+9345	wei l
+9346	wei n
+9347	wei s
+9348	ye hu
+9349	wei z
+9352	ye la
+9353	ye ke
+9354	ye ji
+9355	ye ll
+9356	ye lo
+9357	ye ls
+9358	ye lv
+9359	ye lw
+9362	ye ma
+9363	ye ne
+9364	zeng
+9365	wen j
+9366	ye mo
+9367	wen r
+9368	ye mu
+9369	wen z
+9372	ye pa
+9373	ye se
+9374	ze ri
+9375	ye sl
+9376	ye po
+9377	ye ss
+9378	ye su
+9379	ye sw
+9382	ye ta
+9383	ye te
+9384	ye ti
+9385	ye tl
+9386	ye to
+9387	ye ts
+9388	ye tu
+9389	ye tw
+9392	ye ya
+9393	ye ye
+9394	ye zi
+9395	ye wl
+9396	ye wo
+9397	ye ws
+9398	ye wu
+9399	ye ww
+9422	yi ba
+9423	yi ce
+9424	yi ci
+9425	xia l
+9426	xiao
+9427	xia q
+9428	yi bu
+9429	xia z
+9432	yi fa
+9433	xie e
+9434	zhei
+9435	zhe l
+9436	zhen
+9437	yi er
+9438	yi fu
+9439	zhe y
+9442	xi ha
+9443	yi ge
+9444	zhi h
+9445	zhi j
+9446	zhi n
+9447	zhi s
+9448	yi gu
+9449	zhi y
+9452	xi la
+9453	yi ke
+9454	zi ji
+9455	yi ll
+9456	yi lo
+9457	yi ls
+9458	yi ju
+9459	yi lw
+9462	xi na
+9463	yin e
+9464	xing
+9465	xin l
+9466	yi mo
+9467	yin q
+9468	zhou
+9469	yin w
+9472	xi sa
+9473	zi se
+9474	yi qi
+9475	yi sl
+9476	xi po
+9477	yi ss
+9478	xi qu
+9479	yi sw
+9482	zhua
+9483	yi te
+9484	zhui
+9485	zhu j
+9486	zhun
+9487	zhu r
+9488	yi tu
+9489	zhu y
+9492	xi ya
+9493	yi ye
+9494	yi yi
+9495	yi wl
+9496	zi wo
+9497	yi ws
+9498	yi wu
+9499	yi ww
+9522	wlaa
+9523	wlae
+9524	wlah
+9525	wlal
+9526	wlan
+9527	wlas
+9528	wlat
+9529	wlaw
+9532	wlea
+9533	wlee
+9534	wleh
+9535	wlel
+9536	wlen
+9537	wles
+9538	wlet
+9539	wlew
+9542	wlha
+9543	wlhe
+9544	wlhh
+9545	wlhl
+9546	wlhn
+9547	wlhs
+9548	wlht
+9549	wlhw
+9552	wlla
+9553	wlle
+9554	wllh
+9555	wlll
+9556	wlln
+9557	wlls
+9558	wllt
+9559	wllw
+9562	wlna
+9563	wlne
+9564	wlnh
+9565	wlnl
+9566	wlnn
+9567	wlns
+9568	wlnt
+9569	wlnw
+9572	wlsa
+9573	wlse
+9574	wlsh
+9575	wlsl
+9576	wlsn
+9577	wlss
+9578	wlst
+9579	wlsw
+9582	wlta
+9583	wlte
+9584	wlth
+9585	wltl
+9586	wltn
+9587	wlts
+9588	wltt
+9589	wltw
+9592	wlwa
+9593	wlwe
+9594	wlwh
+9595	wlwl
+9596	wlwn
+9597	wlws
+9598	wlwt
+9599	wlww
+9622	wo ba
+9623	wo ce
+9624	wo ai
+9625	wo a l
+9626	wo an
+9627	wo a s
+9628	wo bu
+9629	wo a w
+9632	wo da
+9633	wo de
+9634	wo di
+9635	wo e l
+9636	wo en
+9637	wo er
+9638	wo fu
+9639	wo e x
+9642	wo ha
+9643	wo he
+9644	wo hh
+9645	wo hl
+9646	wo hm
+9647	wo hs
+9648	wo gu
+9649	wo hw
+9652	wo la
+9653	wo ke
+9654	wo li
+9655	wo ll
+9656	wo lo
+9657	wo ls
+9658	wo ju
+9659	wo lw
+9662	wo ma
+9663	wo ne
+9664	yong
+9665	wo n l
+9666	wo mo
+9667	wo n s
+9668	wo ou
+9669	wo o y
+9672	wo pa
+9673	wo re
+9674	wo ri
+9675	wo sl
+9676	wo po
+9677	wo ss
+9678	wo qu
+9679	wo sw
+9682	you a
+9683	wo te
+9684	wo ti
+9685	you j
+9686	you n
+9687	you r
+9688	wo tu
+9689	you y
+9692	wo ya
+9693	wo ye
+9694	wo yi
+9695	wo wl
+9696	wo wo
+9697	wo ws
+9698	wo yu
+9699	wo ww
+9722	wsaa
+9723	wsae
+9724	wsah
+9725	wsal
+9726	wsan
+9727	wsas
+9728	wsat
+9729	wsaw
+9732	wsea
+9733	wsee
+9734	wseh
+9735	wsel
+9736	wsen
+9737	wses
+9738	wset
+9739	wsew
+9742	wsha
+9743	wshe
+9744	wshh
+9745	wshl
+9746	wshn
+9747	wshs
+9748	wsht
+9749	wshw
+9752	wsla
+9753	wsle
+9754	wslh
+9755	wsll
+9756	wsln
+9757	wsls
+9758	wslt
+9759	wslw
+9762	wsna
+9763	wsne
+9764	wsnh
+9765	wsnl
+9766	wsnn
+9767	wsns
+9768	wsnt
+9769	wsnw
+9772	wssa
+9773	wsse
+9774	wssh
+9775	wssl
+9776	wssn
+9777	wsss
+9778	wsst
+9779	wssw
+9782	wsta
+9783	wste
+9784	wsth
+9785	wstl
+9786	wstn
+9787	wsts
+9788	wstt
+9789	wstw
+9792	wswa
+9793	wswe
+9794	wswh
+9795	wswl
+9796	wswn
+9797	wsws
+9798	wswt
+9799	wsww
+9822	yu ba
+9823	yu ce
+9824	wu bi
+9825	yu a l
+9826	yuan
+9827	yu a s
+9828	wu bu
+9829	yu a y
+9832	wu fa
+9833	wu de
+9834	wu di
+9835	yue l
+9836	yu en
+9837	yu er
+9838	zu fu
+9839	xue x
+9842	yu ha
+9843	zu he
+9844	zui h
+9845	zui j
+9846	zui n
+9847	zui s
+9848	wu gu
+9849	zui z
+9852	wu la
+9853	yu le
+9854	yu ji
+9855	yu ll
+9856	yu lo
+9857	yu ls
+9858	yu ju
+9859	yu lw
+9862	wu ma
+9863	zuo e
+9864	yu mi
+9865	zuo l
+9866	zuo n
+9867	zuo p
+9868	xu mu
+9869	zuo w
+9872	wu sa
+9873	zu se
+9874	wu qi
+9875	yu sl
+9876	wu po
+9877	yu ss
+9878	wu ru
+9879	yu sw
+9882	yu ta
+9883	yu te
+9884	wu ti
+9885	yu tl
+9886	wu to
+9887	yu ts
+9888	zu tu
+9889	yu tw
+9892	wu ya
+9893	wu ye
+9894	wu yi
+9895	yu wl
+9896	yu wo
+9897	yu ws
+9898	wu yu
+9899	yu ww
+9922	wwaa
+9923	wwae
+9924	wwah
+9925	wwal
+9926	wwan
+9927	wwas
+9928	wwat
+9929	wwaw
+9932	wwea
+9933	wwee
+9934	wweh
+9935	wwel
+9936	wwen
+9937	wwes
+9938	wwet
+9939	wwew
+9942	wwha
+9943	wwhe
+9944	wwhh
+9945	wwhl
+9946	wwhn
+9947	wwhs
+9948	wwht
+9949	wwhw
+9952	wwla
+9953	wwle
+9954	wwlh
+9955	wwll
+9956	wwln
+9957	wwls
+9958	wwlt
+9959	wwlw
+9962	wwna
+9963	wwne
+9964	wwnh
+9965	wwnl
+9966	wwnn
+9967	wwns
+9968	wwnt
+9969	wwnw
+9972	wwsa
+9973	wwse
+9974	wwsh
+9975	wwsl
+9976	wwsn
+9977	wwss
+9978	wwst
+9979	wwsw
+9982	wwta
+9983	wwte
+9984	wwth
+9985	wwtl
+9986	wwtn
+9987	wwts
+9988	wwtt
+9989	wwtw
+9992	wwwa
+9993	wwwe
+9994	wwwh
+9995	wwwl
+9996	wwwn
+9997	wwws
+9998	wwwt
+9999	wwww

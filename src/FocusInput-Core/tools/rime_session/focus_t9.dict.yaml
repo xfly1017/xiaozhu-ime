@@ -1,0 +1,23 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 九键编码：2abc 3def 4ghi 5jkl 6mno 7pqrs 8tuv 9wxyz
+# yin=946 zhong=94664 yinzhong=94694664
+---
+name: focus_t9
+version: "2026.12.08"
+sort: by_weight
+use_preset_vocabulary: false
+...
+因	946	100
+音	946	90
+阴	946	80
+殷	946	70
+一	94	100
+以	94	90
+已	94	80
+中	94664	100
+重	94664	90
+种	94664	80
+银中	94694664	40
+因中	94694664	30

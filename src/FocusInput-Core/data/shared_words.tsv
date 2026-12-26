@@ -1,0 +1,15 @@
+# word<TAB>pinyin<TAB>weight; shared by Android and Windows.
+专注输入法	zhuan zhu shu ru fa	20000
+专注生活	zhuan zhu sheng huo	20000
+小注同学	xiao zhu tong xue	20000
+# Reviewed conversational expressions; editorial weights, not measured frequencies.
+是的	shi de	50000
+好的	hao de	50000
+可以的	ke yi de	10000
+没问题	mei wen ti	20000
+知道了	zhi dao le	20000
+收到了	shou dao le	10000
+不用了	bu yong le	10000
+没关系	mei guan xi	20000
+不客气	bu ke qi	10000
+辛苦了	xin ku le	10000

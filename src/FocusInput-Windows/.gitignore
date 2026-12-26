@@ -1,0 +1,24 @@
+# 构建产物
+build/
+build-*/
+out/
+dist/
+.vs/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+
+# librime 源码（由 scripts/fetch-rime.sh 拉取，不入库）
+third_party/librime/
+
+# 第三方许可全文（由分发阶段收集）
+licenses/generated/
+
+# 编辑器
+.vscode/
+.idea/

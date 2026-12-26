@@ -1,0 +1,6 @@
+# 网址原文。不改雾凇上游文件。
+# 分段器放在最前，避免拼音和标点把 xiaomi.com 切成「小米。」。
+patch:
+  engine/processors/@before 5: lua_processor@*url_literal
+  engine/segmentors/@before 0: lua_segmentor@*url_literal_seg
+  engine/translators/@before 0: lua_translator@*url_literal_tr
